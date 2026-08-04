@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light dark;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-brand-paper text-brand-ink font-sans antialiased overflow-x-hidden;
+    background-color: #F3F4EF;
+  }
+
+  /* Force tabular numbers on all mono data elements */
+  .font-mono, [class*="font-mono"] {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Hero Motion & Scrim Utilities */
+.hero-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(10, 19, 15, 0.94) 0%,
+    rgba(10, 19, 15, 0.72) 30%,
+    rgba(10, 19, 15, 0.20) 62%,
+    rgba(10, 19, 15, 0.45) 100%
+  );
+}
+
+@keyframes hero-zoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.045);
+  }
+}
+
+.animate-hero-zoom {
+  animation: hero-zoom 20s infinite alternate ease-in-out;
+}
+
+/* Technical Hairline Tick Pattern for Base Ruler */
+.ruler-hairline {
+  border-top: 1px solid rgba(198, 255, 61, 0.35);
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(198, 255, 61, 0.25) 0,
+    rgba(198, 255, 61, 0.25) 1px,
+    transparent 1px,
+    transparent 40px
+  );
+}
+
+/* Technical Millimeter Grid */
+.technical-grid {
+  background-image: 
+    linear-gradient(to right, rgba(10, 19, 15, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 19, 15, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.technical-grid-dark {
+  background-image: 
+    linear-gradient(to right, rgba(198, 255, 61, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(198, 255, 61, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Crosshair Technical Calibration Corners */
+.crosshair-corner {
+  position: relative;
+}
+
+.crosshair-corner::before,
+.crosshair-corner::after {
+  content: '';
+  position: absolute;
+  background-color: currentColor;
+  opacity: 0.4;
+  z-index: 10;
+}
+
+.crosshair-corner::before {
+  top: 8px;
+  left: 8px;
+  width: 8px;
+  height: 1.5px;
+}
+
+.crosshair-corner::after {
+  top: 8px;
+  left: 8px;
+  width: 1.5px;
+  height: 8px;
+}
+
+/* Custom Ticker LED Animation */
+@keyframes signal-tick {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: scale(0.9);
+  }
+}
+
+.animate-signal-tick {
+  animation: signal-tick 1.5s infinite ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3F4EF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0A130F;
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #059669;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-hero-zoom {
+    animation: none !important;
+    transform: scale(1) !important;
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none">
+  <rect width="240" height="60" rx="12" fill="#111827" stroke="rgba(255, 255, 255, 0.1)"/>
+  <rect x="2" y="2" width="236" height="56" rx="10" stroke="url(#gold-grad)" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="gold-grad" x1="0" y1="0" x2="240" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="0.5" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="36" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="20" fill="#FFFFFF" letter-spacing="-0.5">wellhub</text>
+  <rect x="135" y="18" width="80" height="24" rx="12" fill="url(#gold-grad)"/>
+  <text x="175" y="34" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="12" fill="#000000" text-anchor="middle" letter-spacing="1">GOLD</text>
+</svg>

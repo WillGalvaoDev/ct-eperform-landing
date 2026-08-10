@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Phone, MessageSquare, MapPin } from 'lucide-react';
+import { Menu, X, Phone, MessageSquare } from 'lucide-react';
 import { CLIENT_INFO } from '../data/mockData';
 
 export const Header: React.FC = () => {
@@ -77,11 +77,6 @@ export const Header: React.FC = () => {
 
           {/* Right Header Action */}
           <div className="hidden md:flex items-center gap-4">
-            <div className="hidden xl:flex items-center gap-1.5 text-xs text-slate-400 font-mono">
-              <MapPin className="w-3.5 h-3.5 text-brand-signal" />
-              <span>Jd. Campos Elíseos</span>
-            </div>
-
             <a
               href={CLIENT_INFO.whatsappUrl}
               target="_blank"

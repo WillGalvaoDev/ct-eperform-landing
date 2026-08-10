@@ -46,7 +46,7 @@ export const TargetAudience: React.FC = () => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div className="space-y-2 max-w-xl">
             <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-              02 / ESCAULAÇÃO DE ATENDIMENTO
+              ESCAULAÇÃO DE ATENDIMENTO
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
               Para Quem É o <span className="text-emerald-700">CT E Perform?</span>

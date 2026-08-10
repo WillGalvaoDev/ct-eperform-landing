@@ -45,7 +45,7 @@ export const Team: React.FC = () => {
           {/* Leader Info Column */}
           <div className="lg:col-span-7 space-y-6">
             <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-              07 / LIDERANÇA TÉCNICA E RESPONSABILIDADE
+              LIDERANÇA TÉCNICA E RESPONSABILIDADE
             </span>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">

@@ -17,7 +17,7 @@ export const FAQ: React.FC = () => {
         <div className="max-w-2xl space-y-2 mb-16">
           <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold inline-flex items-center gap-1.5">
             <HelpCircle className="w-4 h-4 text-emerald-700" />
-            <span>08 / ESPECIFICAÇÕES E DÚVIDAS FREQUENTES</span>
+            <span>ESPECIFICAÇÕES E DÚVIDAS FREQUENTES</span>
           </span>
           <h2 className="text-3xl sm:text-4xl font-display uppercase font-bold text-slate-900">
             Perguntas <span className="text-emerald-700">Frequentes</span>

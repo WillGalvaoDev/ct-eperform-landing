@@ -9,7 +9,7 @@ export const BrandPositioning: React.FC = () => {
         {/* Technical Section Header */}
         <div className="max-w-3xl space-y-3 mb-16">
           <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-            01 / POSICIONAMENTO E CONCEITO
+            POSICIONAMENTO E CONCEITO
           </span>
           
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight leading-tight">

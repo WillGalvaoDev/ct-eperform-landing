@@ -37,7 +37,7 @@ export const FacilityGallery: React.FC = () => {
         {/* Technical Section Header */}
         <div className="max-w-3xl space-y-2 mb-16">
           <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-            06 / INFRAESTRUTURA FÍSICA E COMODIDADES
+            INFRAESTRUTURA FÍSICA E COMODIDADES
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
             Espaço Projetado para o <span className="text-emerald-700">Seu Desempenho</span>

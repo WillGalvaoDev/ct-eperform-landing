@@ -38,7 +38,7 @@ export const Technology: React.FC = () => {
           {/* Left Text & Technical Spec Sheet */}
           <div className="lg:col-span-6 space-y-6">
             <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-              04 / TECNOLOGIA E DIAGNÓSTICO
+              TECNOLOGIA E DIAGNÓSTICO
             </span>
             
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight leading-tight">

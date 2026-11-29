@@ -46,7 +46,7 @@ export const Header: React.FC = () => {
           {/* Brand Logo - Scoreboard Tabular Mark */}
           <a
             href="#"
-            className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-brand-signal p-1"
+            className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-brand-signal p-1 min-h-[44px]"
           >
             <div aria-hidden="true" className="w-8 h-8 bg-brand-signal text-brand-ink font-mono font-extrabold text-base flex items-center justify-center border-b-2 border-emerald-900">
               E
@@ -63,12 +63,12 @@ export const Header: React.FC = () => {
           </a>
 
           {/* Desktop Technical Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-6 font-mono text-xs" aria-label="Navegação Principal">
+          <nav className={`${isScrolled && !mobileMenuOpen ? 'hidden xl:flex' : 'hidden'} items-center gap-4 font-mono text-xs`} aria-label="Navegação Principal">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-slate-300 hover:text-brand-signal transition-colors focus:outline-none focus:ring-2 focus:ring-brand-signal px-1 py-1"
+                className="inline-flex items-center min-h-[44px] text-slate-300 hover:text-brand-signal transition-colors focus:outline-none focus:ring-2 focus:ring-brand-signal px-1 py-1"
               >
                 {link.name}
               </a>
@@ -76,7 +76,7 @@ export const Header: React.FC = () => {
           </nav>
 
           {/* Right Header Action */}
-          <div className="hidden md:flex items-center gap-4">
+          <div className={`${isScrolled ? 'hidden md:flex' : 'hidden'} items-center gap-4`}>
             <a
               href={CLIENT_INFO.whatsappUrl}
               target="_blank"
@@ -91,7 +91,7 @@ export const Header: React.FC = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2.5 bg-slate-900 border border-slate-700 text-slate-200 hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-signal min-w-[44px] min-h-[44px] flex items-center justify-center"
+            className={`${isScrolled && !mobileMenuOpen ? 'xl:hidden' : ''} p-2.5 bg-slate-900 border border-slate-700 text-slate-200 hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-signal min-w-[44px] min-h-[44px] flex items-center justify-center`}
             aria-label={mobileMenuOpen ? 'Fechar Menu' : 'Abrir Menu'}
             aria-expanded={mobileMenuOpen}
           >
@@ -102,7 +102,7 @@ export const Header: React.FC = () => {
 
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-brand-ink border-b border-brand-border-dark px-4 pt-4 pb-6 space-y-4 animate-fadeIn font-mono">
+        <div className="bg-brand-ink border-b border-brand-border-dark px-4 pt-4 pb-6 space-y-4 animate-fadeIn font-mono">
           <nav className="flex flex-col space-y-1">
             {navLinks.map((link) => (
               <a

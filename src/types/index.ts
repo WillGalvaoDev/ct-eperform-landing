@@ -18,16 +18,6 @@ export interface PillarItem {
   iconName: string;
 }
 
-export interface TestimonialItem {
-  id: string;
-  author: string;
-  role: string;
-  modality: string;
-  quote: string;
-  rating: number;
-  highlight: string;
-}
-
 export interface FAQItem {
   question: string;
   answer: string;

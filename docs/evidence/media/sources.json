@@ -1,0 +1,57 @@
+[
+  {
+    "source": "INFRAESTRUTURA FÍSICA E COMODIDADES 1.jpg",
+    "sha256": "5c49fa04751f3dfa9a084ef9eefd22637c45e9c8bef9dbdffac3b0218506fd22",
+    "asset": "facility-1"
+  },
+  {
+    "source": "INFRAESTRUTURA FÍSICA E COMODIDADES 2.jpg",
+    "sha256": "a9cbff72f9183cd1e24ddd1f2932c8eafdc94036192baff3901e92bc594450df",
+    "asset": "facility-2"
+  },
+  {
+    "source": "INFRAESTRUTURA FÍSICA E COMODIDADES 3.jpg",
+    "sha256": "bcd592360547739a83e89124a3cf6a794f82862c1a8283c28da2c94a3fd18a02",
+    "asset": "facility-3"
+  },
+  {
+    "source": "PROGRAMAS E MODALIDADES DE TREINO 1.jpg",
+    "sha256": "e4d2febc44f95ffed3fe600b0d69eec50b8783df94383d9c0224b25387648068",
+    "asset": "service-1"
+  },
+  {
+    "source": "PROGRAMAS E MODALIDADES DE TREINO 2.jpg",
+    "sha256": "120975e9071ec6418cdec2381631f1411c2ea644d05303181ced5cfb21a4dce2",
+    "asset": "service-2"
+  },
+  {
+    "source": "PROGRAMAS E MODALIDADES DE TREINO 3.jpg",
+    "sha256": "1a6d7a93a955dd2aa9756b2d989717c601a56d202cda69ac42e9435d21047868",
+    "asset": "service-3"
+  },
+  {
+    "source": "PROGRAMAS E MODALIDADES DE TREINO 4.jpg",
+    "sha256": "6123a0b02045db78434b41426cafe03bc220f1d1224bdf89258c625631976b56",
+    "asset": "service-4"
+  },
+  {
+    "source": "PROGRAMAS E MODALIDADES DE TREINO 5.jpg",
+    "sha256": "0627321a496b7cee467303d661ae230b4f3cfc862ba914d80410700cd259f179",
+    "asset": "service-5"
+  },
+  {
+    "source": "LIDERANÇA TÉCNICA E RESPONSABILIDADE.jpg",
+    "sha256": "43eeaa10654c2b5277d9e2b9b1031facf050ed6c3cbcd5c403ca5ded976647ea",
+    "asset": "team"
+  },
+  {
+    "source": "TECNOLOGIA E DIAGNÓSTICO.jpg",
+    "sha256": "c0e5e3ef30da12d4a1faa05c58a32f4f50872ed97427d499cc3129b46b779d50",
+    "asset": "technology"
+  },
+  {
+    "source": "hero-section.mp4",
+    "sha256": "059fce6e7f098a62b98d329264fcee530d3947f10b52e2ea2b063d0e022f5816",
+    "asset": "hero.mp4"
+  }
+]

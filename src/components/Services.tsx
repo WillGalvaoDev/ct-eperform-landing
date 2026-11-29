@@ -1,26 +1,71 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useLayoutEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import { SERVICES, CLIENT_INFO } from '../data/mockData';
 import { ServiceItem } from '../types';
 import { CheckCircle2, ArrowRight, X, MessageSquare } from 'lucide-react';
 
 export const Services: React.FC = () => {
   const [selectedService, setSelectedService] = useState<ServiceItem | null>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const triggerRef = useRef<HTMLButtonElement | null>(null);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
+    const dialog = dialogRef.current;
+    if (!selectedService || !dialog) return;
+
+    const trigger = triggerRef.current;
+    const previousOverflow = document.body.style.getPropertyValue('overflow');
+    const previousOverflowPriority = document.body.style.getPropertyPriority('overflow');
+    // The portal is a body sibling, so the entire page can be isolated without
+    // making the dialog itself inert. Restore preexisting state on every close.
+    const background = Array.from(document.body.children)
+      .filter((element): element is HTMLElement => element instanceof HTMLElement && element !== dialog)
+      .map(element => ({ element, inert: element.getAttribute('inert') }));
+    background.forEach(({ element }) => { element.inert = true; });
+    document.body.style.setProperty('overflow', 'hidden');
+
+    const controls = () => Array.from(dialog.querySelectorAll<HTMLElement>(
+      'button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+    )).filter(element => element.tabIndex >= 0 && element.getClientRects().length > 0
+      && getComputedStyle(element).visibility !== 'hidden');
+    const focusFirst = () => (controls()[0] ?? dialog).focus({ preventScroll: true });
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
+        e.preventDefault();
         setSelectedService(null);
+      } else if (e.key === 'Tab') {
+        const available = controls();
+        const first = available[0];
+        const last = available[available.length - 1];
+        if (!first || !last) {
+          e.preventDefault();
+          dialog.focus();
+        } else if (e.shiftKey && (document.activeElement === first || !dialog.contains(document.activeElement))) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && (document.activeElement === last || !dialog.contains(document.activeElement))) {
+          e.preventDefault();
+          first.focus();
+        }
       }
     };
-    if (selectedService) {
-      document.body.style.overflow = 'hidden';
-      window.addEventListener('keydown', handleKeyDown);
-    } else {
-      document.body.style.overflow = '';
-    }
+    const handleFocus = (event: FocusEvent) => {
+      if (event.target instanceof Node && !dialog.contains(event.target)) focusFirst();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    document.addEventListener('focusin', handleFocus);
+    focusFirst();
+
     return () => {
-      document.body.style.overflow = '';
       window.removeEventListener('keydown', handleKeyDown);
+      document.removeEventListener('focusin', handleFocus);
+      background.forEach(({ element, inert }) => {
+        if (inert === null) element.removeAttribute('inert');
+        else element.setAttribute('inert', inert);
+      });
+      if (previousOverflow) document.body.style.setProperty('overflow', previousOverflow, previousOverflowPriority);
+      else document.body.style.removeProperty('overflow');
+      if (trigger?.isConnected) trigger.focus({ preventScroll: true });
     };
   }, [selectedService]);
 
@@ -31,13 +76,13 @@ export const Services: React.FC = () => {
         {/* Section Header */}
         <div className="max-w-3xl space-y-2 mb-16">
           <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-            PROGRAMAS E MODALIDADES DE TREINO
+            MODALIDADES DE TREINO
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
-            Programas Específicos para a <span className="text-emerald-700">Sua Necessidade</span>
+            Programas de <span className="text-emerald-700">preparação física</span>
           </h2>
           <p className="text-base sm:text-lg font-sans text-slate-600 leading-relaxed">
-            Conheça as modalidades oferecidas no CT E Perform em Campinas. Cada programa possui rotina própria e supervisão presencial contínua.
+            Conheça as modalidades e as capacidades trabalhadas em cada programa.
           </p>
         </div>
 
@@ -52,6 +97,8 @@ export const Services: React.FC = () => {
               <div className="relative h-60 overflow-hidden bg-slate-900">
                 <img
                   src={service.image}
+                    srcSet={`${service.image?.replace("1280", "640")} 640w, ${service.image} 1280w`}
+                    sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   alt={service.title}
                   loading="lazy"
                   width="800"
@@ -98,7 +145,10 @@ export const Services: React.FC = () => {
                 {/* Actions */}
                 <div className="pt-4 flex items-center justify-between gap-3 border-t border-slate-100 font-mono">
                   <button
-                    onClick={() => setSelectedService(service)}
+                    onClick={(event) => {
+                      triggerRef.current = event.currentTarget;
+                      setSelectedService(service);
+                    }}
                     className="text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center"
                   >
                     VER DETALHES
@@ -123,12 +173,10 @@ export const Services: React.FC = () => {
       </div>
 
       {/* Modal for Service Details */}
-      {selectedService && (
+      {selectedService && createPortal(
         <div
+          ref={dialogRef}
           onClick={() => setSelectedService(null)}
-          onKeyDown={(e) => {
-            if (e.key === 'Escape') setSelectedService(null);
-          }}
           tabIndex={-1}
           className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md animate-fadeIn"
           role="dialog"
@@ -144,7 +192,6 @@ export const Services: React.FC = () => {
               onClick={() => setSelectedService(null)}
               className="absolute top-4 right-4 p-2.5 bg-slate-100 text-slate-700 hover:text-slate-950 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 min-w-[44px] min-h-[44px] flex items-center justify-center"
               aria-label="Fechar Modal"
-              autoFocus
             >
               <X className="w-5 h-5" />
             </button>
@@ -205,7 +252,8 @@ export const Services: React.FC = () => {
             </div>
 
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
 
     </section>

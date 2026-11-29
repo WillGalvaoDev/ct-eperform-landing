@@ -1,65 +1,65 @@
-import React from 'react';
-import { ArrowRight } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { ArrowRight, Pause, Play } from 'lucide-react';
 import { CLIENT_INFO } from '../data/mockData';
 
 export const Hero: React.FC = () => {
-  // Largest candidate. Also reused by the decorative trace layers below so they
-  // resolve to the same cache entry the <img> already downloaded on desktop.
-  // Query-parameter ORDER must match index.html's rel=preload imagesrcset exactly.
-  // A different ordering is a different cache key and the browser downloads the
-  // hero twice (measured: 2x 137 KB) while the preload goes unused.
-  const heroSrc = (w: number) =>
-    `https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=${w}&auto=format&fit=crop`;
-  const imageUrl = heroSrc(1920);
-  const imageSrcSet = [640, 828, 1280, 1920].map((w) => `${heroSrc(w)} ${w}w`).join(', ');
+  const poster = '/images/content/hero-poster.webp';
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [reducedMotion, setReducedMotion] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const [paused, setPaused] = useState(true);
+  useEffect(() => {
+    const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => setReducedMotion(preference.matches);
+    preference.addEventListener('change', update);
+    return () => preference.removeEventListener('change', update);
+  }, []);
+  const togglePlayback = async () => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (video.paused) {
+      try { await video.play(); } catch { setPaused(true); }
+    } else video.pause();
+  };
 
   return (
     <section className="relative min-h-[88vh] lg:min-h-[92vh] flex flex-col justify-between bg-brand-ink text-white overflow-hidden select-none">
       
-      {/* Layer 0: Base Full-Bleed Image */}
       <img
-        src={imageUrl}
-        srcSet={imageSrcSet}
-        sizes="100vw"
-        alt="Atleta em movimento e treinamento de alta performance no CT E Perform"
+        src={poster}
+        alt=""
+        aria-hidden="true"
         fetchPriority="high"
-        width="1920"
-        height="1080"
-        className="absolute inset-0 w-full h-full object-cover object-[65%_center] md:object-center grayscale-[0.35] contrast-[1.12] saturate-[0.9] animate-hero-zoom pointer-events-none"
+        width="1600"
+        height="900"
+        className="absolute inset-0 w-full h-full object-cover object-[60%_center] md:object-center pointer-events-none"
       />
-
-      {/* Layer 1: Stroboscopic Motion Trace Layers (Desktop ≥ md) */}
-      <div aria-hidden="true" className="hidden md:block absolute inset-0 pointer-events-none overflow-hidden">
-        <div
-          className="absolute inset-0 -left-[5%] opacity-20 mix-blend-screen grayscale contrast-125 transform scale-105 pointer-events-none"
-          style={{ backgroundImage: `url(${imageUrl})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
-        />
-        <div
-          className="absolute inset-0 -left-[10%] opacity-[0.12] mix-blend-screen grayscale contrast-125 transform scale-105 pointer-events-none"
-          style={{ backgroundImage: `url(${imageUrl})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
-        />
-        <div
-          className="absolute inset-0 -left-[16%] opacity-[0.06] mix-blend-screen grayscale contrast-125 transform scale-105 pointer-events-none"
-          style={{ backgroundImage: `url(${imageUrl})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
-        />
-      </div>
+      {!reducedMotion && <video
+        ref={videoRef}
+        src="/video/hero.mp4"
+        poster={poster}
+        autoPlay muted loop playsInline preload="metadata"
+        aria-hidden="true"
+        onPlay={() => setPaused(false)}
+        onPause={() => setPaused(true)}
+        className="absolute inset-0 w-full h-full object-cover object-[60%_center] md:object-center pointer-events-none grayscale-[0.15] contrast-[1.05]"
+      />}
 
       {/* Layer 2: Scrim Gradient Overlay */}
       <div className="absolute inset-0 hero-scrim pointer-events-none z-10" />
 
       {/* Layer 3: Main Content Layer */}
-      <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-36 pb-16 w-full flex-1 flex flex-col justify-end">
-        <div className="max-w-[16ch] lg:max-w-2xl space-y-4">
+      <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-36 pb-16 w-full min-h-[100svh] flex-1 flex flex-col justify-end">
+        <div className="max-w-full space-y-4">
           
           {/* Monumental Headline */}
-          <h1 className="text-[clamp(2.75rem,9.5vw,8.5rem)] font-display uppercase font-extrabold text-white leading-[0.86] tracking-[-0.025em]">
+          <h1 className="text-[clamp(2.4rem,8.5vw,8rem)] font-display uppercase font-extrabold text-white leading-[0.86] tracking-[-0.025em]">
             <span className="block">A CIÊNCIA</span>
             <span className="block">DO <span className="text-brand-signal">MOVIMENTO</span></span>
           </h1>
 
           {/* Support Line */}
-          <p className="font-mono text-[clamp(0.75rem,1.1vw,0.9375rem)] uppercase tracking-[0.22em] text-slate-300 font-bold">
-            APLICADA À SUA MÁXIMA PERFORMANCE
+          <p className="max-w-[38ch] font-mono text-[clamp(0.75rem,1.1vw,0.9375rem)] uppercase tracking-[0.22em] text-slate-300 font-bold">
+            FORÇA, CONDICIONAMENTO E PREPARAÇÃO ESPORTIVA
           </p>
 
           {/* Single CTA Button */}
@@ -77,6 +77,15 @@ export const Hero: React.FC = () => {
 
         </div>
       </div>
+
+      {!reducedMotion && <button
+        type="button"
+        onClick={() => void togglePlayback()}
+        aria-label={paused ? 'Reproduzir vídeo' : 'Pausar vídeo'}
+        className="absolute z-30 right-4 top-28 flex items-center justify-center w-11 h-11 text-white hover:text-brand-signal focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-signal"
+      >
+        {paused ? <Play size={18} aria-hidden="true" /> : <Pause size={18} aria-hidden="true" />}
+      </button>}
 
       {/* Layer 4: Technical Base Ruler */}
       <div className="relative z-20 w-full ruler-hairline bg-brand-ink/90 backdrop-blur-sm border-t border-brand-signal/30 font-mono text-[10px] sm:text-xs uppercase tracking-[0.18em] text-slate-400">

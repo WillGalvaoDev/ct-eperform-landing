@@ -4,7 +4,18 @@ Esta pasta registra a evolução completa do projeto: pesquisa, estratégia, dir
 
 Os documentos estão organizados em **duas gerações**. A primeira versão da página foi entregue e depois **redesenhada** — os artefatos da v1 foram preservados porque contam a evolução do projeto e explicam *por que* a v2 existe. Eles estão marcados abaixo.
 
-> **Leitura recomendada para quem chega agora:** [`development-methodology.md`](development-methodology.md) → [`implementation.md`](implementation.md) → [`06-performance-audit.md`](06-performance-audit.md).
+> **Leitura recomendada para quem chega agora:** [`AGENTS.md`](../AGENTS.md) → [`project-state.md`](project-state.md) → [`PRODUCT.md`](../PRODUCT.md) → [`agent-governance.md`](agent-governance.md). Consulte metodologia e especificações conforme o escopo. “Atual” nas tabelas abaixo identifica relevância documental, não validação independente do HEAD.
+
+### Governança e continuidade
+
+| Documento | Responsabilidade |
+|---|---|
+| [`AGENTS.md`](../AGENTS.md) | Entrada para agentes e limites da intervenção |
+| [`agent-governance.md`](agent-governance.md) | Papéis, gates, autonomia, segurança e operação |
+| [`project-state.md`](project-state.md) | Diagnóstico, riscos e ponto de retomada após R1 |
+| [`tasks/R1.md`](tasks/R1.md) | Contrato autorizado, resultados e aceite bloqueado |
+| [`evidence/R1/README.md`](evidence/R1/README.md) | Instalação, testes, medições, capturas e parecer independente |
+| [`operations.md`](operations.md) | Publicação no host existente, verificação, recuperação e monitoramento; pendências explicitadas |
 
 ---
 
@@ -47,7 +58,7 @@ Os documentos estão organizados em **duas gerações**. A primeira versão da p
 
 | Documento | Conteúdo | Status |
 |---|---|---|
-| [`06-performance-audit.md`](06-performance-audit.md) | Auditoria de performance e acessibilidade: ambiente, metodologia, baseline, evidências, correções, antes/depois, limitações | ✅ Atual |
+| [`06-performance-audit.md`](06-performance-audit.md) | Auditoria de performance e acessibilidade: ambiente, metodologia, baseline, evidências, correções, antes/depois, limitações | Histórico; medições não revalidadas no HEAD |
 
 ### Manutenção do repositório
 

@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-28T16:22:33.665Z",
+  "head": "b35d88d9ec9ed67cd4df2fd0e7a4822634f67dc9",
+  "trackedDiffSha256": "168632adb567e538c21ed3a88f440b1047e9bfc14c7a70c025afef32a4bc6dac",
+  "distMatchesMeasuredArtifact": true,
+  "files": [
+    {
+      "path": ".eslintrc.cjs",
+      "sha256": "af08a6b3a6d7eefd86013cdf5b6f79893676176d274b648394811b5b613866db"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "a454ff3c023ab5a302d3236f00a8f50cb06b1b78a2b3b7044d8ab2811be6bff0"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "2549b5510abe6ee37fc023e63404c43dc870b5778fad92f38623169966c8bd21"
+    },
+    {
+      "path": ".node-version",
+      "sha256": "2722b61f414f07f08be7f1f1316012813818f26f1c40d6a24a748686cec7d2ff"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "c05f6a93d43c71f7e90feb992eae215cf16e008c49f35aff7da0ceb9060bdd3e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "07ba2de3cc1fa33858c76e6aa9ff7f1f261f311ae7ad4428f337746dac2f4edb"
+    },
+    {
+      "path": "docs/agent-governance.md",
+      "sha256": "b383c33437481fddc6241cb9d65ba5f06799a7949f0c6262fad21364a320ac28"
+    },
+    {
+      "path": "docs/project-state.md",
+      "sha256": "79f25bea8d2a25fcdbd5b35b19d963f1e166076f8f6ba318f4f1fa72c868d775"
+    },
+    {
+      "path": "docs/tasks/R1.md",
+      "sha256": "f09e36798011b01bc6741e4e62813830d545572767f7dbf6783ba902314e9a45"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "bf9d828906d3189ebb51d36f06ef645c92a6910a142681910ff398b049391d8e"
+    },
+    {
+      "path": "package.json",
+      "sha256": "33405bcf5c46ef3a30594d59688bda2b1286a19949e6ff677cab8374fb3e10d1"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "ba33a47b4b23081b33064454a5eb554e3772646bc4ae6d69e95f3b4ffd2537b3"
+    },
+    {
+      "path": "scripts/baseline-gates.mjs",
+      "sha256": "9d02e7ec67db39c968d94416eba5465fb5ed1fd1ccfa54d5626c31eb4dca514d"
+    },
+    {
+      "path": "scripts/baseline-gates.test.mjs",
+      "sha256": "b1033ba522779ef4ad7b2329d4fde3ff2f7a6d79f6c1ff2178b3d9fc83d88a0f"
+    },
+    {
+      "path": "scripts/check-toolchain.mjs",
+      "sha256": "e25ff9cbd209105e38b7153621b6d00ba1313946470750d43cb4ffeed7bfc2a7"
+    },
+    {
+      "path": "scripts/measure-baseline.mjs",
+      "sha256": "9fb6a8c64355a03920f64334316ad841c45133e626b43d76116d4993e83d1b9f"
+    },
+    {
+      "path": "scripts/serve-build.mjs",
+      "sha256": "d86def950d41d1a284a477aa4fde71739f46bbc30ccedbf00a48420fc1ee7bb2"
+    },
+    {
+      "path": "scripts/serve-build.test.mjs",
+      "sha256": "53873c2f7ac693830c07bdd6ab54f6db0d68f1bf84f93f6da2f5979a23aebd7b"
+    },
+    {
+      "path": "tests/landing.spec.ts",
+      "sha256": "35a5da74192068fe65f137fd296c0528a86c3edbc7aba0edea7d394c49d22769"
+    },
+    {
+      "path": "tsconfig.tests.json",
+      "sha256": "43c50bff5486a95ad25838fa4ce6fa687042b7439fe82f50a8480346e605f0e4"
+    }
+  ]
+}

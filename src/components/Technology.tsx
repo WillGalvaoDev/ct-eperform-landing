@@ -4,26 +4,26 @@ import { Cpu, Gauge, ShieldAlert, BarChart3 } from 'lucide-react';
 export const Technology: React.FC = () => {
   const techFeatures = [
     {
-      title: "Controle de Carga Exclusivo",
-      description: "Monitoramento constante do volume e intensidade para evitar o excesso de treino e otimizar adaptação muscular.",
+      title: "Volume e intensidade",
+      description: "Cargas, repetições e intervalos ajudam a acompanhar a demanda de cada sessão.",
       icon: Gauge,
       code: "SPEC-01"
     },
     {
-      title: "Análise de Amplitude & Mobilidade",
-      description: "Identificação de restrições de amplitude que afetam a mecânica da corrida, do agachamento e dos saltos.",
+      title: "Amplitude de movimento",
+      description: "Observamos a mobilidade necessária para movimentos como agachamentos, corridas e saltos.",
       icon: BarChart3,
       code: "SPEC-02"
     },
     {
-      title: "Avaliação Biomecânica de Início",
-      description: "Mapeamento neuromuscular para definir vetores de força e estabilização articular antes de prescrever.",
+      title: "Padrões de execução",
+      description: "Analisamos o controle corporal durante a realização dos exercícios.",
       icon: Cpu,
       code: "SPEC-03"
     },
     {
-      title: "Prevenção de Assimetrias",
-      description: "Protocolos para equilibrar a produção de força entre o lado direito e esquerdo do corpo.",
+      title: "Diferenças entre os lados",
+      description: "Observamos assimetrias funcionais que podem orientar a seleção de exercícios.",
       icon: ShieldAlert,
       code: "SPEC-04"
     }
@@ -38,15 +38,15 @@ export const Technology: React.FC = () => {
           {/* Left Text & Technical Spec Sheet */}
           <div className="lg:col-span-6 space-y-6">
             <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-              TECNOLOGIA E DIAGNÓSTICO
+              PARÂMETROS DE AVALIAÇÃO
             </span>
             
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight leading-tight">
-              Ciência e Dados a Favor dos Seus <span className="text-emerald-700">Resultados</span>
+              O que acompanha <span className="text-emerald-700">sua evolução</span>
             </h2>
             
             <p className="text-base sm:text-lg font-sans text-slate-600 leading-relaxed">
-              No CT E Perform, o treino deixa de ser adivinhação. Utilizamos critérios técnicos objetivos para mensurar sua evolução, ajustar cargas e garantir máxima eficiência mecânica.
+              A observação de variáveis físicas permite comparar o desempenho ao longo do programa e orientar os ajustes do treino.
             </p>
 
             {/* Technical Specification List (Linhas de Especificação com Régua) */}
@@ -77,7 +77,9 @@ export const Technology: React.FC = () => {
           <div className="lg:col-span-6">
             <div className="relative crosshair-corner border border-slate-300 bg-slate-900 text-white shadow-elevated group">
               <img
-                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop"
+                src="/images/content/technology-1280.webp"
+                srcSet="/images/content/technology-640.webp 640w, /images/content/technology-1280.webp 1280w"
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 alt="Avaliação Biomecânica e Monitoramento de Carga"
                 loading="lazy"
                 width="1000"
@@ -87,13 +89,13 @@ export const Technology: React.FC = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-brand-ink via-brand-ink/20 to-transparent"></div>
               
               <div className="absolute top-4 right-4 px-3 py-1 bg-brand-ink text-brand-signal text-xs font-mono font-bold uppercase">
-                CALIBRATION / 04
+                ANÁLISE / 04
               </div>
 
               <div className="absolute bottom-6 left-6 right-6 p-4 bg-brand-ink/95 border border-slate-800 space-y-1 font-mono">
-                <p className="text-[10px] text-brand-signal font-bold uppercase tracking-wider">Mapeamento Inicial</p>
-                <p className="text-sm font-bold text-white uppercase font-display">Avaliação Biomecânica de Início</p>
-                <p className="text-xs text-slate-400 font-sans">Diagnóstico preciso de movimento antes da prescrição</p>
+                <p className="text-[10px] text-brand-signal font-bold uppercase tracking-wider">REFERÊNCIA INICIAL</p>
+                <p className="text-sm font-bold text-white uppercase font-display">Análise de movimento</p>
+                <p className="text-xs text-slate-400 font-sans">Registro das condições físicas de partida.</p>
               </div>
             </div>
           </div>

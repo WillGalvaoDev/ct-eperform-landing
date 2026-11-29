@@ -1,10 +1,18 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { CLIENT_INFO } from '../data/mockData';
 import { MessageSquare } from 'lucide-react';
 
 export const QuickWhatsAppFloat: React.FC = () => {
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const hero = document.querySelector('main > section');
+    if (!hero) return;
+    const observer = new IntersectionObserver(([entry]) => setVisible(!entry.isIntersecting));
+    observer.observe(hero);
+    return () => observer.disconnect();
+  }, []);
   return (
-    <div className="fixed bottom-5 right-5 z-40 sm:hidden">
+    <div className={`${visible ? 'fixed' : 'hidden'} bottom-5 right-5 z-40 sm:hidden`}>
       <a
         href={CLIENT_INFO.whatsappUrl}
         target="_blank"

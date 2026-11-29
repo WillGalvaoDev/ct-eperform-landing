@@ -17,13 +17,13 @@ export const FAQ: React.FC = () => {
         <div className="max-w-2xl space-y-2 mb-16">
           <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold inline-flex items-center gap-1.5">
             <HelpCircle className="w-4 h-4 text-emerald-700" />
-            <span>ESPECIFICAÇÕES E DÚVIDAS FREQUENTES</span>
+            <span>INFORMAÇÕES PRÁTICAS</span>
           </span>
           <h2 className="text-3xl sm:text-4xl font-display uppercase font-bold text-slate-900">
-            Perguntas <span className="text-emerald-700">Frequentes</span>
+            Perguntas <span className="text-emerald-700">frequentes</span>
           </h2>
           <p className="text-slate-600 text-base font-sans leading-relaxed">
-            Tire suas dúvidas sobre o funcionamento do CT E Perform, agendamentos, Wellhub e treinos presenciais em Campinas.
+            Saiba como reservar seu horário, utilizar o Wellhub e iniciar os treinos.
           </p>
         </div>
 

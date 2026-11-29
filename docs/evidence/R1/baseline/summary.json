@@ -1,0 +1,1120 @@
+{
+  "date": "2026-11-28T10:43:01.573Z",
+  "sha": "b35d88d9ec9ed67cd4df2fd0e7a4822634f67dc9",
+  "lockSha256": "bf9d828906d3189ebb51d36f06ef645c92a6910a142681910ff398b049391d8e",
+  "node": "v24.16.0",
+  "browserVersion": "159.0.8154.6",
+  "lighthouse": "13.6.0",
+  "url": "http://127.0.0.1:4173/",
+  "distManifest": [
+    {
+      "path": "dist/assets/index-CvZW_9OP.css",
+      "sha256": "d847c37e67d1b14a326a9fbcbf043931eb88625f1b8c92c20874c6555d3c7e52"
+    },
+    {
+      "path": "dist/assets/index-DmsgBfnw.js",
+      "sha256": "b0d0686f7a6f037b2395b9493d368018cc0f9a144fbe09213a99fd1629297987"
+    },
+    {
+      "path": "dist/images/wellhub-gold-badge.svg",
+      "sha256": "d42b13dcb7d7649f8eae4b36eae50a98c43840457d2210414c1b4e7584d696d1"
+    },
+    {
+      "path": "dist/index.html",
+      "sha256": "3c37ebf75ad2c0b9c94c260373bb7589cfb3f1cbe7d1688a7c3022be145e4a18"
+    }
+  ],
+  "validationManifest": [
+    {
+      "path": "scripts/check-toolchain.mjs",
+      "sha256": "e25ff9cbd209105e38b7153621b6d00ba1313946470750d43cb4ffeed7bfc2a7"
+    },
+    {
+      "path": "scripts/measure-baseline.mjs",
+      "sha256": "5d568a4d899ea22c69528f9535c05eb9a0acdfc50703c279d28d745bbc5e9998"
+    },
+    {
+      "path": "scripts/serve-build.mjs",
+      "sha256": "d86def950d41d1a284a477aa4fde71739f46bbc30ccedbf00a48420fc1ee7bb2"
+    },
+    {
+      "path": "scripts/serve-build.test.mjs",
+      "sha256": "53873c2f7ac693830c07bdd6ab54f6db0d68f1bf84f93f6da2f5979a23aebd7b"
+    },
+    {
+      "path": "tests/landing.spec.ts",
+      "sha256": "35a5da74192068fe65f137fd296c0528a86c3edbc7aba0edea7d394c49d22769"
+    },
+    {
+      "path": "package.json",
+      "sha256": "fe978f7475c2c10ba72a1b4c3eb2b24d72807271677a1c15f5678fb3af6cb55f"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "bf9d828906d3189ebb51d36f06ef645c92a6910a142681910ff398b049391d8e"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "ba33a47b4b23081b33064454a5eb554e3772646bc4ae6d69e95f3b4ffd2537b3"
+    },
+    {
+      "path": "tsconfig.tests.json",
+      "sha256": "43c50bff5486a95ad25838fa4ce6fa687042b7439fe82f50a8480346e605f0e4"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "1fa700bd2916a908ac86ae45e65fa2059cb48b65f6d5b64e03689f91e0e76fda"
+    }
+  ],
+  "trackedDiffSha256": "8b6a239e5d92b553829e41707ecad118d257954d4384d389222e28a524025980",
+  "limitations": "Local static server with negotiated gzip for text, no field INP. Screenshots DPR1; Lighthouse mobile DPR3. New browser/Lighthouse versions differ from historical report. No prior approved visual golden.",
+  "observations": [
+    {
+      "width": 360,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 360,
+          "height": 844
+        },
+        "scrollWidth": 360,
+        "heroHeadingWidth": 161.5,
+        "heroCTAHeight": 66,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "hero-zoom",
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "APLICADA",
+          "À",
+          "SUA",
+          "MÁXIMA",
+          "PERFORMANCE",
+          "AGENDAR",
+          "AVALIAÇÃO",
+          "CAMPINAS",
+          "SP",
+          "SEG–SEX",
+          "06–12",
+          "17–20",
+          "SOB",
+          "AGENDAMENTO",
+          "ATENDIMENTO",
+          "100%",
+          "Por",
+          "Agendamento",
+          "DIAGNÓSTICO",
+          "Avaliação",
+          "Biomecânica",
+          "SUPERVISÃO",
+          "CONVÊNIO",
+          "Agendar",
+          "Avaliação"
+        ],
+        "smallTargets": [
+          {
+            "text": "ECT E PERFORMCampinas • SP",
+            "width": 175.765625,
+            "height": 43
+          },
+          {
+            "text": "Posicionamento",
+            "width": 100.8125,
+            "height": 16
+          },
+          {
+            "text": "Metodologia",
+            "width": 79.203125,
+            "height": 16
+          },
+          {
+            "text": "Modalidades de Treino",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Estrutura em Campinas",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Corpo Técnico",
+            "width": 93.609375,
+            "height": 16
+          },
+          {
+            "text": "Localização & Wellhub",
+            "width": 151.203125,
+            "height": 16
+          }
+        ],
+        "images": [
+          {
+            "src": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=640&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "heroHeadingWidth": 161.5,
+        "heroCTAHeight": 66,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "hero-zoom",
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "APLICADA",
+          "À",
+          "SUA",
+          "MÁXIMA",
+          "PERFORMANCE",
+          "AGENDAR",
+          "AVALIAÇÃO",
+          "CAMPINAS",
+          "SP",
+          "SEG–SEX",
+          "06–12",
+          "17–20",
+          "SOB",
+          "AGENDAMENTO",
+          "ATENDIMENTO",
+          "100%",
+          "Por",
+          "Agendamento",
+          "DIAGNÓSTICO",
+          "Avaliação",
+          "Biomecânica",
+          "SUPERVISÃO",
+          "CONVÊNIO",
+          "Agendar",
+          "Avaliação"
+        ],
+        "smallTargets": [
+          {
+            "text": "ECT E PERFORMCampinas • SP",
+            "width": 175.765625,
+            "height": 43
+          },
+          {
+            "text": "Posicionamento",
+            "width": 100.8125,
+            "height": 16
+          },
+          {
+            "text": "Metodologia",
+            "width": 79.203125,
+            "height": 16
+          },
+          {
+            "text": "Modalidades de Treino",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Estrutura em Campinas",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Corpo Técnico",
+            "width": 93.609375,
+            "height": 16
+          },
+          {
+            "text": "Localização & Wellhub",
+            "width": 151.203125,
+            "height": 16
+          }
+        ],
+        "images": [
+          {
+            "src": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=640&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "width": 768,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 900
+        },
+        "scrollWidth": 768,
+        "heroHeadingWidth": 161.5,
+        "heroCTAHeight": 66,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "hero-zoom",
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "Agendar",
+          "Avaliação",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "APLICADA",
+          "À",
+          "SUA",
+          "MÁXIMA",
+          "PERFORMANCE",
+          "AGENDAR",
+          "AVALIAÇÃO",
+          "CAMPINAS",
+          "SP",
+          "SEG–SEX",
+          "06–12",
+          "17–20",
+          "SOB",
+          "AGENDAMENTO",
+          "ATENDIMENTO",
+          "100%",
+          "Por",
+          "Agendamento",
+          "DIAGNÓSTICO",
+          "Avaliação",
+          "Biomecânica",
+          "SUPERVISÃO",
+          "Eduardo",
+          "Junior",
+          "(Head",
+          "Coach)",
+          "CONVÊNIO",
+          "Wellhub",
+          "Gold",
+          "Partner"
+        ],
+        "smallTargets": [
+          {
+            "text": "ECT E PERFORMCampinas • SP",
+            "width": 175.765625,
+            "height": 43
+          },
+          {
+            "text": "Posicionamento",
+            "width": 100.8125,
+            "height": 16
+          },
+          {
+            "text": "Metodologia",
+            "width": 79.203125,
+            "height": 16
+          },
+          {
+            "text": "Modalidades de Treino",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Estrutura em Campinas",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Corpo Técnico",
+            "width": 93.609375,
+            "height": 16
+          },
+          {
+            "text": "Localização & Wellhub",
+            "width": 151.203125,
+            "height": 16
+          }
+        ],
+        "images": [
+          {
+            "src": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=828&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "width": 1024,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 900
+        },
+        "scrollWidth": 1024,
+        "heroHeadingWidth": 672,
+        "heroCTAHeight": 52,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "hero-zoom",
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "POSICIONAMENTO",
+          "METODOLOGIA",
+          "MODALIDADES",
+          "ESTRUTURA",
+          "EQUIPE",
+          "CONTATO",
+          "FAQ",
+          "Agendar",
+          "Avaliação",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "APLICADA",
+          "À",
+          "SUA",
+          "MÁXIMA",
+          "PERFORMANCE",
+          "AGENDAR",
+          "AVALIAÇÃO",
+          "CAMPINAS",
+          "SP",
+          "SEG–SEX",
+          "06–12",
+          "17–20",
+          "SOB",
+          "AGENDAMENTO",
+          "ATENDIMENTO",
+          "100%",
+          "Por",
+          "Agendamento",
+          "DIAGNÓSTICO",
+          "Avaliação",
+          "Biomecânica",
+          "SUPERVISÃO",
+          "Eduardo",
+          "Junior",
+          "(Head",
+          "Coach)",
+          "CONVÊNIO",
+          "Wellhub",
+          "Gold",
+          "Partner"
+        ],
+        "smallTargets": [
+          {
+            "text": "POSICIONAMENTO",
+            "width": 108.8125,
+            "height": 24
+          },
+          {
+            "text": "METODOLOGIA",
+            "width": 87.203125,
+            "height": 24
+          },
+          {
+            "text": "MODALIDADES",
+            "width": 87.203125,
+            "height": 24
+          },
+          {
+            "text": "ESTRUTURA",
+            "width": 72.8125,
+            "height": 24
+          },
+          {
+            "text": "EQUIPE",
+            "width": 51.203125,
+            "height": 24
+          },
+          {
+            "text": "CONTATO & FAQ",
+            "width": 80.40625,
+            "height": 40
+          },
+          {
+            "text": "Posicionamento",
+            "width": 100.8125,
+            "height": 16
+          },
+          {
+            "text": "Metodologia",
+            "width": 79.203125,
+            "height": 16
+          },
+          {
+            "text": "Modalidades de Treino",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Estrutura em Campinas",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Corpo Técnico",
+            "width": 93.609375,
+            "height": 16
+          },
+          {
+            "text": "Localização & Wellhub",
+            "width": 151.203125,
+            "height": 16
+          }
+        ],
+        "images": [
+          {
+            "src": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1280&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "width": 1440,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "heroHeadingWidth": 672,
+        "heroCTAHeight": 52,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "hero-zoom",
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "POSICIONAMENTO",
+          "METODOLOGIA",
+          "MODALIDADES",
+          "ESTRUTURA",
+          "EQUIPE",
+          "CONTATO",
+          "FAQ",
+          "Agendar",
+          "Avaliação",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "APLICADA",
+          "À",
+          "SUA",
+          "MÁXIMA",
+          "PERFORMANCE",
+          "AGENDAR",
+          "AVALIAÇÃO",
+          "CAMPINAS",
+          "SP",
+          "SEG–SEX",
+          "06–12",
+          "17–20",
+          "SOB",
+          "AGENDAMENTO",
+          "ATENDIMENTO",
+          "100%",
+          "Por",
+          "Agendamento",
+          "DIAGNÓSTICO",
+          "Avaliação",
+          "Biomecânica",
+          "SUPERVISÃO",
+          "Eduardo",
+          "Junior",
+          "(Head",
+          "Coach)",
+          "CONVÊNIO",
+          "Wellhub",
+          "Gold",
+          "Partner"
+        ],
+        "smallTargets": [
+          {
+            "text": "ECT E PERFORMCampinas • SP",
+            "width": 175.765625,
+            "height": 43
+          },
+          {
+            "text": "POSICIONAMENTO",
+            "width": 108.8125,
+            "height": 24
+          },
+          {
+            "text": "METODOLOGIA",
+            "width": 87.203125,
+            "height": 24
+          },
+          {
+            "text": "MODALIDADES",
+            "width": 87.203125,
+            "height": 24
+          },
+          {
+            "text": "ESTRUTURA",
+            "width": 72.8125,
+            "height": 24
+          },
+          {
+            "text": "EQUIPE",
+            "width": 51.203125,
+            "height": 24
+          },
+          {
+            "text": "CONTATO & FAQ",
+            "width": 101.609375,
+            "height": 24
+          },
+          {
+            "text": "Posicionamento",
+            "width": 100.8125,
+            "height": 16
+          },
+          {
+            "text": "Metodologia",
+            "width": 79.203125,
+            "height": 16
+          },
+          {
+            "text": "Modalidades de Treino",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Estrutura em Campinas",
+            "width": 151.203125,
+            "height": 16
+          },
+          {
+            "text": "Corpo Técnico",
+            "width": 93.609375,
+            "height": 16
+          },
+          {
+            "text": "Localização & Wellhub",
+            "width": 151.203125,
+            "height": 16
+          }
+        ],
+        "images": [
+          {
+            "src": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1920&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=1000&auto=format&fit=crop",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "profile": "mobile",
+      "iteration": 1,
+      "performance": 92,
+      "accessibility": 100,
+      "lcp": 3372.0491999999995,
+      "cls": 0.0030539499078222378,
+      "tbt": 6,
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.67
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.93
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "iteration": 2,
+      "performance": 98,
+      "accessibility": 100,
+      "lcp": 2480.1933,
+      "cls": 0.005048467476310516,
+      "tbt": 52.43949999999995,
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.9
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.89
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.98
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "iteration": 3,
+      "performance": 98,
+      "accessibility": 100,
+      "lcp": 2498.5009499999996,
+      "cls": 0.005048467476310516,
+      "tbt": 47.6105,
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.9
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.88
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.98
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "iteration": 1,
+      "performance": 99,
+      "accessibility": 100,
+      "lcp": 1003.95145,
+      "cls": 0.005866422448321421,
+      "tbt": 0,
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.94
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "iteration": 2,
+      "performance": 99,
+      "accessibility": 100,
+      "lcp": 934.4934000000001,
+      "cls": 0.005866422448321421,
+      "tbt": 0,
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.96
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "iteration": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 756.5654,
+      "cls": 0.005298693938202876,
+      "tbt": 0,
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.98
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ]
+    }
+  ],
+  "medians": {
+    "mobile": {
+      "performance": 98,
+      "accessibility": 100,
+      "lcp": 2498.5009499999996,
+      "cls": 0.005048467476310516,
+      "tbt": 47.6105
+    },
+    "desktop": {
+      "performance": 99,
+      "accessibility": 100,
+      "lcp": 934.4934000000001,
+      "cls": 0.005866422448321421,
+      "tbt": 0
+    }
+  },
+  "automatedGatesPassed": false,
+  "manualVisualReviewRequired": true
+}

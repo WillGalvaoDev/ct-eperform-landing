@@ -6,35 +6,35 @@ export const TargetAudience: React.FC = () => {
   const audiences = [
     {
       num: "01",
-      title: "Atletas & Praticantes de Esportes",
-      subtitle: "Futebol, Lutas, Corrida & Endurance",
-      description: "Aceleração, mudança de direção estável e redução de lesões musculares recorrentes em campo ou pista.",
+      title: "Atletas e esportistas",
+      subtitle: "Futebol, lutas e corrida",
+      description: "Para quem precisa desenvolver capacidades físicas exigidas pela sua modalidade e se preparar para treinos e competições.",
       icon: Trophy,
-      tag: "Futebol Funcional & Potência",
+      tag: "PREPARAÇÃO ESPORTIVA",
     },
     {
       num: "02",
-      title: "Adultos & Praticantes Exigentes",
-      subtitle: "Saúde, Composição Corporal & Força",
-      description: "Treino técnico orientado com acompanhamento direto, longe de academias cheias e rotinas genéricas.",
+      title: "Adultos ativos",
+      subtitle: "Saúde, força e composição corporal",
+      description: "Para quem deseja ganhar força, melhorar o condicionamento ou retomar uma rotina regular de exercícios.",
       icon: Activity,
-      tag: "Strength & Conditioning",
+      tag: "APTIDÃO FÍSICA",
     },
     {
       num: "03",
-      title: "Pós-Reabilitação & Dores Crônicas",
-      subtitle: "Joelho, Coluna, Ombro & Tornozelo",
-      description: "Fortalecimento pós-fisioterapia e transição segura para treinar sem incômodos nem limitações.",
+      title: "Pós-reabilitação",
+      subtitle: "Joelho, coluna, ombro e tornozelo",
+      description: "Para quem recebeu liberação profissional após uma lesão e precisa retomar os exercícios de forma gradual.",
       icon: HeartPulse,
-      tag: "Reconstrução Biomecânica",
+      tag: "RETORNO AO TREINO",
     },
     {
       num: "04",
       title: "Alunos Wellhub Gold+",
-      subtitle: "Acesso Premium em Campinas",
-      description: "Check-in na plataforma Wellhub (Gympass Gold) para agendar atendimento individualizado presencial.",
+      subtitle: "Acesso pelo Wellhub",
+      description: "Para beneficiários que desejam utilizar seu plano no CT. Consulte a elegibilidade e os horários disponíveis.",
       icon: ShieldCheck,
-      tag: "Wellhub Gold Partner",
+      tag: "BENEFÍCIO CORPORATIVO",
     },
   ];
 
@@ -46,14 +46,14 @@ export const TargetAudience: React.FC = () => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div className="space-y-2 max-w-xl">
             <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-              ESCAULAÇÃO DE ATENDIMENTO
+              PERFIS DE ATENDIMENTO
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
-              Para Quem É o <span className="text-emerald-700">CT E Perform?</span>
+              Para quem é o <span className="text-emerald-700">CT E Perform?</span>
             </h2>
           </div>
           <p className="text-slate-600 max-w-md text-sm font-sans leading-relaxed">
-            Desenvolvido para pessoas que exigem supervisão profissional qualificada focada em performance real e proteção articular.
+            Da preparação para competições à retomada da atividade física, atendemos pessoas em diferentes estágios de treinamento.
           </p>
         </div>
 

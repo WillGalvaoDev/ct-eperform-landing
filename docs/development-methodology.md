@@ -1,5 +1,7 @@
 # Metodologia de Desenvolvimento
 
+> Registro do método anterior, cujos critérios de qualidade permanecem vigentes. A [governança de agentes](agent-governance.md) complementa responsabilidades, permissões e aceite; o [estado atual](project-state.md) distingue verificações executadas de relatos históricos. A existência dos controles descritos aqui não comprova sua execução na sessão atual.
+
 Como este projeto foi construído, do primeiro contato com a marca até a validação final. O objetivo deste documento é duplo: registrar o método aplicado aqui e servir de referência reaproveitável em projetos futuros.
 
 O princípio que atravessa todas as fases: **nenhuma decisão relevante existe apenas na cabeça de quem executa.** Cada fase produz um artefato escrito, versionado junto ao código.

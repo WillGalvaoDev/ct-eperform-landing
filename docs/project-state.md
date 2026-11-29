@@ -1,6 +1,6 @@
 # Estado do projeto e ponto seguro de retomada
 
-Atualizado em **2026-11-28**. Estado: **pré-etapa e R2–R6 autorizadas, em execução, sem aceite final**. O usuário autorizou mídia/copy fornecidas em Downloads, remoção dos depoimentos e continuidade autônoma até publicação no host existente; consultar apenas mudança de escopo. Performance: alvo ≥95, piso ≥90 expressamente aceito para preservar estética; demais critérios mantidos. Entrada: [AGENTS.md](../AGENTS.md); [contrato vigente](tasks/R2-R6.md); [histórico R1](tasks/R1.md).
+Atualizado em **2026-11-29**. Estado: **pré-etapa e R2–R5 aceitas; R6 publicada e verificada, com limpeza de alias de ensaio aguardando confirmação exigida pela Vercel**. Site: https://ct-eperform-landing.vercel.app/. O usuário autorizou mídia/copy, remoção dos depoimentos e execução até publicação. Performance: alvo ≥95, piso ≥90 aprovado; resultados local, CI e host com mediana 100/100 Performance/Accessibility. Entrada: [AGENTS.md](../AGENTS.md), [evidência atual](evidence/R2-R6/README.md), [contrato](tasks/R2-R6.md), [operação](operations.md). Histórico G0/R1 abaixo não representa pendências ainda abertas.
 
 ## Base e escopo de G0 (histórico)
 
@@ -89,21 +89,32 @@ O índice e README passam a apontar o estado atual; informações de licença, c
 
 **Encaminhamento histórico ao fechar R1:** foco, dependências, visual e operação aguardavam autorização. Essa restrição foi superada pela autorização R2–R6 abaixo; as falhas de R1 permanecem evidência de partida.
 
-## Continuidade atual — pré-etapa e R2–R6
+## Continuidade atual — entrega publicada
 
-Branch de trabalho: `codex/media-governance-r2-r6`, criada a partir de `b35d88d`. G0/R1 e a implementação foram mantidos no workspace para integração rastreável. A tarefa preexistente de remoção de numeração/navbar permanece não rastreada, intacta e fora da entrega.
+Produto integrado pela [PR #1](https://github.com/WillGalvaoDev/ct-eperform-landing/pull/1), merge `49c7043576f7b3d2bba7e06a4d3b62f72af0b181`. Fonte funcional `40ac87d`; `ee172f5` corrige a execução Linux do Lighthouse sem modificar o produto. Baseline comercial segura: deployment `ct-eperform-landing-9bq9lomi4-willgalvao.vercel.app`, alias público https://ct-eperform-landing.vercel.app/. Alterações posteriores de evidência não modificam essa fonte funcional.
 
-- Pré-etapa: dez fotos fornecidas convertidas em WebP 640/1280, vídeo de 7,65 MB convertido em MP4 de 1,76 MB, pôster local de 67 kB; originais preservados. Textos aplicados, depoimentos e citação sem fonte removidos. Manifesto em `evidence/media/sources.json`.
-- R2: 28 testes integrados passaram nos dois perfis, incluindo os seis casos de foco antes reprovados, quatro fechamentos e restauração de inert/overflow/foco. Revisão independente de controls_audit sem bloqueante.
-- R3: instalação limpa, lock estável, typecheck/lint/toolchain/infra passaram; audit completo e produção com zero advisories. Vite 6.4.6, ESLint 10 e regras anteriores preservadas, auditadas independentemente. Dependências de runtime mantidas.
-- R4: cinco larguras sem overflow/alvos pequenos; hero legível em duas linhas, menu compacto inicial, CTA flutuante somente após a hero. Lighthouse mediana 100/100 Performance e Accessibility, LCP 757/207 ms, CLS 0,0008/0,0040 na medição anterior à inclusão da CSP. Revalidação final com CSP em andamento. Detector: somente aviso heurístico slate950/amber500 (contraste adequado) e grade decorativa já prevista; nenhuma supressão nova.
-- R5: procedência fornecida pelo usuário registrada, sem presumir retrato/local autêntico; equipe/estrutura identificadas como ilustrativas, alt neutro e ausência de citação inventada. PRODUCT reconciliado. Fatos comerciais previamente confirmados e Wellhub preservados.
-- R6: canonical/OG/robots/sitemap para alias existente, headers e CSP implementados; 28 E2E também passaram com a política aplicada pelo servidor local. CI remota, preview com headers reais e capacidade de recuperação no host ainda pendentes. Não publicar antes desses controles.
+| Etapa | Aceite do orquestrador e evidência |
+|---|---|
+| Pré-etapa | Dez fotos em WebP 640/1280; vídeo original 7,65 MB convertido para 1,76 MB, pôster 67 kB. Originais preservados. Copy aplicada; depoimentos e citação sem fonte removidos. Manifesto de procedência em `evidence/media/sources.json` |
+| R2 | 28 E2E PASS mobile/desktop, incluindo os seis RED anteriores de foco, quatro fechamentos e restauração de inert/overflow/foco. Auditor independente controls_audit: sem bloqueante |
+| R3 | Instalação limpa e lock estável; typecheck/lint/toolchain/4 testes de infraestrutura/build PASS; audit completo e runtime zero advisories. Vite 6.4.6/ESLint 10, regras anteriores preservadas e auditoria independente |
+| R4 | Cinco larguras sem overflow/alvos pequenos; hero legível, pausa/reduced motion, menu compacto inicial, CTA flutuante após hero e mapa real renderizado. Revisão visual independente architecture_audit e regressão integradas PASS |
+| R5 | Conteúdo fornecido e fatos previamente confirmados preservados, Wellhub mantido; fotos de equipe/estrutura identificadas como ilustrativas. Identidade/local da fotografia não presumidos; ausência de ficção comprovada. PRODUCT reconciliado |
+| R6 | CI remota verde, preview e host verificados, main protegida, publicação e recuperação por alias exercitadas. Credencial temporária revogada. Resta apenas a remoção do alias exclusivo de ensaio, bloqueada pelo CLI até aprovação humana específica |
 
-Mapa: screenshot dedicado `artifacts/map-current.png` comprova mapa renderizado no endereço 65. Captura full-page com iframe fora do viewport pode ficar branca; não substitui captura dedicada. A medição foi estendida para aguardar o link real do Maps e preservar uma captura do iframe por largura.
+Medições de três execuções por perfil:
+- Local com CSP: Performance/Accessibility 100/100; LCP 755/204 ms mobile/desktop.
+- CI Linux: Performance/Accessibility 100/100; LCP 1275/346 ms, CLS 0/0. [Execução verde](https://github.com/WillGalvaoDev/ct-eperform-landing/actions/runs/46252013845).
+- Preview hospedado: Performance/Accessibility 100/100; LCP 1285/336 ms, CLS 0,0008/0,0039. Perf mobile individual 94/100/100, mediana 100. São medições de laboratório, não INP de campo.
 
-Auditores: architecture_audit revisou mídia/R4 (não seu patch R2); controls_audit revisou R2/R3/CSP (não autoria desses patches). O orquestrador executou os checks acima e inspecionou screenshots, código e diff. Resultados de agentes não substituíram execução própria.
+Primeira CI falhou porque o Chromium Playwright não ativou sandbox sob AppArmor Ubuntu26. Corrigido usando Chrome do sistema no Lighthouse, com versão/UA registrados; nenhuma flag no-sandbox ou redução de gate. O mapa foi capturado antes dos tiles em uma medição inicial; a ferramenta agora aguarda tiles decodificados e conserva screenshots dedicados. Não se declarou imagem vazia aprovada.
 
-Operação: alias público atual ainda serve a versão antiga com relatos fictícios; esse deployment não é rollback comercial elegível. Runbook em `operations.md`. GitHub CLI com admin/push; nenhum push em main nesta intervenção. Integração por branch/PR/CI e preview antes de promoção. Acesso Vercel/recuperação ainda em verificação; não há alegação de publicação concluída.
+Produção verificada sem cookies/autenticação: cinco larguras, vídeo/pausa, modal, mapa, console sem erros; HTML/JS gzip, cinco headers de segurança, robots/sitemap/social HTTP200, vídeo Range HTTP206 e rota inexistente HTTP404. [HTTP](evidence/R2-R6/public-http.json), [smoke](evidence/R2-R6/public-smoke.json). O build hospedado usa o mesmo JS `index-DwWPLPJr.js` validado localmente.
 
-Próxima ação: concluir evidência final com CSP, integrar em PR e executar CI remota; só promover após preview e recuperação operacional comprovados. A autorização já concedida não exige nova confirmação do escopo.
+Proteção de main: PR obrigatório; quality/dependencies vinculados ao GitHub Actions e branch atualizada; enforce_admins; sem force push/exclusão. Zero aprovações humanas obrigatórias em repositório de um responsável, com auditorias de agentes documentadas; não se apresentam como aprovação humana.
+
+Recuperação: alias exclusivo `ct-eperform-recovery-check.vercel.app`, A→B→A entre deployments comerciais idênticos, HTTP200/hash idêntico. É recuperação por reassociação, não Instant Rollback. [Registro](evidence/R2-R6/recovery.json). Não usar b35d88d e releases antigas com relatos fictícios como fallback. O CLI recusou a limpeza do alias e exigiu confirmação humana específica; pergunta foi apresentada, nenhuma tentativa de contornar o bloqueio foi feita. O alias continua protegido; a credencial temporária foi revogada e o projeto confirmou zero bypasses restantes.
+
+Pendências e riscos residuais: confirmar remoção do alias de ensaio; disponibilidade de Maps/fontes continua dependência externa monitorada; identidade das fotos não verificada e corretamente ilustrativa; métricas de campo dependem de tráfego real. Não há correção de produto conhecida bloqueante. Próxima ação após confirmação: remover apenas o alias de ensaio pelo comando autorizado pelo CLI e registrar a limpeza.
+
+Continuidade Git: fonte/evidências integradas por PR, sem reescrever histórico. A tarefa preexistente `docs/task-remove-section-numbering-and-navbar-location.md` permanece intacta e não rastreada (SHA256 `31F4AB8522CD589D1679C42D98C598F580738036CC89FBCAB0FA3CD395469E07`). O fechamento documental pode avançar HEAD sem alterar a versão funcional acima. Não incluir credenciais, cookies, `.env.local` ou `.vercel` em commits.

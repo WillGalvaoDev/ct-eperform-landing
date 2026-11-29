@@ -1,0 +1,69 @@
+{
+  "url": "https://ct-eperform-landing-nm6ysglee-willgalvao.vercel.app/",
+  "sourceCommit": "40ac87db26113681bd4030f626347272a24ecc15",
+  "authentication": "domain-scoped preview cookie; fresh browser profile per run; no cookie values in this summary",
+  "results": [
+    {
+      "profile": "mobile",
+      "iteration": 1,
+      "performance": 94,
+      "accessibility": 100,
+      "lcp": 1344.3784999999998,
+      "cls": 0.000780325360720006
+    },
+    {
+      "profile": "mobile",
+      "iteration": 2,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 1161.4115000000002,
+      "cls": 0.000780325360720006
+    },
+    {
+      "profile": "mobile",
+      "iteration": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 1285.0639999999999,
+      "cls": 0.000780325360720006
+    },
+    {
+      "profile": "desktop",
+      "iteration": 1,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 335.96500000000003,
+      "cls": 0.0039355803564252185
+    },
+    {
+      "profile": "desktop",
+      "iteration": 2,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 336.4395,
+      "cls": 0.0039355803564252185
+    },
+    {
+      "profile": "desktop",
+      "iteration": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 314.659,
+      "cls": 0.003938600466378922
+    }
+  ],
+  "medians": {
+    "mobile": {
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 1285.0639999999999,
+      "cls": 0.000780325360720006
+    },
+    "desktop": {
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 335.96500000000003,
+      "cls": 0.0039355803564252185
+    }
+  }
+}

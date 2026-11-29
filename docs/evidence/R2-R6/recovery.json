@@ -1,0 +1,27 @@
+{
+  "mechanism": "Vercel alias reassignment, not production Instant Rollback",
+  "alias": "ct-eperform-recovery-check.vercel.app",
+  "initialAndRestored": "ct-eperform-landing-nm6ysglee-willgalvao.vercel.app",
+  "alternate": "ct-eperform-landing-rijyiw5ws-willgalvao.vercel.app",
+  "sourceCommit": "40ac87db26113681bd4030f626347272a24ecc15",
+  "checks": [
+    {
+      "phase": "a",
+      "http": "HTTP/1.1 200 OK",
+      "sha256": "aa5ef299bcd643fe43806d8f26ec1c3eea67c3fb4d3a6dbfbf9462561bc76ad0",
+      "containsSite": true
+    },
+    {
+      "phase": "b",
+      "http": "HTTP/1.1 200 OK",
+      "sha256": "aa5ef299bcd643fe43806d8f26ec1c3eea67c3fb4d3a6dbfbf9462561bc76ad0",
+      "containsSite": true
+    },
+    {
+      "phase": "restored",
+      "http": "HTTP/1.1 200 OK",
+      "sha256": "aa5ef299bcd643fe43806d8f26ec1c3eea67c3fb4d3a6dbfbf9462561bc76ad0",
+      "containsSite": true
+    }
+  ]
+}

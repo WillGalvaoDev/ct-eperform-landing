@@ -6,7 +6,8 @@ Destino existente: **https://ct-eperform-landing.vercel.app/**, projeto associad
 
 - Implementado no repositório: workflow de validação, `vercel.json` (Vite, `npm run build`, `dist/`, cinco headers incluindo CSP), canonical/OG e imagem social local, robots/sitemap. O servidor estático local aplica a política de headers para testes.
 - A CSP restringe scripts locais, permite somente o hash do handler de fontes, origens de Google Fonts/Maps e mídia local. `style-src 'unsafe-inline'` mantém os estilos dinâmicos atuais; não adicionar `unsafe-inline` a scripts. Alterar o handler `onload` exige recalcular seu hash e repetir testes.
-- Pendente até evidência registrada: CI e preview remotos do SHA final, equivalência do build hospedado, headers/cache/compressão reais, acesso operacional Vercel, mecanismo de recuperação e promoção. Login CLI isolado não comprova acesso ao projeto; registro histórico de deployment também não.
+- Primeira release verificada em 2026-11-29: CI [46252013845](https://github.com/WillGalvaoDev/ct-eperform-landing/actions/runs/46252013845), preview correspondente, Lighthouse hospedado 3×2, CSP/headers reais e cinco larguras. Fonte de produto `40ac87d`, integração `49c7043576f7b3d2bba7e06a4d3b62f72af0b181`; deployment comercial seguro `ct-eperform-landing-9bq9lomi4-willgalvao.vercel.app`. Evidências em [R2–R6](evidence/R2-R6/README.md).
+- Acesso ao projeto comprovado pelo CLI 68 autenticado como `willgalvaodev`. Recuperação por reassociação de alias exercitada entre dois deployments idênticos e retorno ao inicial; não foi um ensaio de Instant Rollback. Credencial temporária de automação revogada e ausência confirmada. Remoção do alias exclusivo de ensaio aguarda confirmação humana solicitada pelo CLI.
 
 ## Sequência de release
 
@@ -36,6 +37,8 @@ Substituir o alias pela URL de preview antes de promover. Conferir os cinco head
 **`b35d88d` e seus deployments não são baseline comercial segura:** contêm depoimentos fictícios e atribuições indevidas. Não restaurá-los automaticamente. O primeiro artefato comercial validado nesta sequência deve ser preservado como baseline de recuperação, com fonte/lock/build/hashes e deployment identificados. Cópia local é backup, não prova de restauração no host.
 
 Antes da primeira promoção, comprovar acesso ao projeto e capacidade de restaurar uma versão elegível ou suspender a publicação. Registrar operador, comando/ação exatos disponíveis nessa conta/plano e resultado do ensaio em preview/ambiente seguro. Sem essa capacidade comprovada, manter a promoção pendente; não alegar rollback ensaiado.
+
+Ensaio realizado: `vercel alias set <deployment-validado> ct-eperform-recovery-check.vercel.app --scope willgalvao`, alternância A→B→A, respostas HTTP 200 e SHA256 do HTML idêntico. [Registro](evidence/R2-R6/recovery.json). Em incidente, o mesmo mecanismo pode reassociar o alias principal a uma baseline comercial segura após confirmar seu ID/conteúdo; validar novamente HTTP, hashes e fluxos. A operação de remoção de alias é distinta: o CLI exige aprovação humana específica, inclusive com `--yes`. Não contornar esse bloqueio por API.
 
 Gatilhos: indisponibilidade, conversão quebrada, conteúdo fictício/incorreto, incidente de segurança ou regressão bloqueante. O operador interrompe a promoção, restaura o deployment comercial elegível e confirma alias/headers/fluxos; se não existir versão elegível, executa suspensão pelo mecanismo previamente comprovado. Não inventar comando de suspensão nem mudar host como alternativa automática.
 

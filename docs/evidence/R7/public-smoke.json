@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-11-29T16:10:48.327Z",
+  "url": "https://ct-eperform-landing.vercel.app",
+  "status": 200,
+  "scripts": [
+    "/assets/index-DkqFDQvO.js"
+  ],
+  "widths": [
+    {
+      "width": 360,
+      "scrollWidth": 360
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440
+    }
+  ],
+  "headings": [
+    "Além da academia convencional. Um centro de treinamento.",
+    "Para quem é o CT E Perform?",
+    "Da avaliação à evolução física",
+    "Programas de preparação física",
+    "Estrutura pensada para maximizar seu desempenho",
+    "Quem conduz seu treinamento",
+    "Agende suaavaliação inicial"
+  ],
+  "errors": [],
+  "failed": []
+}

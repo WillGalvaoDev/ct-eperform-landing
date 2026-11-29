@@ -1,0 +1,883 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\playwright.config.ts",
+    "rootDir": "C:/Users/wsgon/OneDrive/Desktop/AI Hive/eperform-ct/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/wsgon/OneDrive/Desktop/AI Hive/eperform-ct/artifacts/playwright/results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "C:/Users/wsgon/OneDrive/Desktop/AI Hive/eperform-ct/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/wsgon/OneDrive/Desktop/AI Hive/eperform-ct/artifacts/playwright/results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "C:/Users/wsgon/OneDrive/Desktop/AI Hive/eperform-ct/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "mobile",
+        "testDir": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests",
+        "snapshotDir": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173",
+          "browserName": "chromium",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "isMobile": true,
+          "deviceScaleFactor": 3,
+          "hasTouch": true
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "mobile"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desktop",
+        "testDir": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests",
+        "snapshotDir": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173",
+          "browserName": "chromium",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "deviceScaleFactor": 1
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "artifacts/playwright/results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "artifacts/playwright/html",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "node scripts/serve-build.mjs",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false,
+      "timeout": 15000
+    }
+  },
+  "suites": [
+    {
+      "title": "landing.spec.ts",
+      "file": "landing.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "menu por largura navega até uma seção e o menu móvel fecha com Escape ou ao escolher um link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1412,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:45:40.867Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 792,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:46:05.814Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4e5b49d369fd48ca0656-e78feb1cefe9e8d8f2bc",
+          "file": "landing.spec.ts",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "links internos apontam para seções com IDs únicos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 694,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:45:42.349Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 441,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:46:06.717Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4e5b49d369fd48ca0656-130bc0b30494425e6f2c",
+          "file": "landing.spec.ts",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "FAQ abre, alterna e fecha respostas com estado e região acessíveis",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 586,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:45:43.053Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 691,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:46:07.169Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4e5b49d369fd48ca0656-99ee880d3b70a1d7ea6a",
+          "file": "landing.spec.ts",
+          "line": 79,
+          "column": 1
+        },
+        {
+          "title": "modal exibe os detalhes da modalidade e fecha com Escape ou pelo botão",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1163,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:45:43.646Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1085,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:46:07.868Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4e5b49d369fd48ca0656-1e7860ae6ee4f89a1e20",
+          "file": "landing.spec.ts",
+          "line": 109,
+          "column": 1
+        },
+        {
+          "title": "links de conversão usam o número e os atributos de WhatsApp aprovados",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1200,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:46:04.214Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1023,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:46:27.399Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4e5b49d369fd48ca0656-80b11c9e96f22b4b6c68",
+          "file": "landing.spec.ts",
+          "line": 156,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "foco no modal",
+          "file": "landing.spec.ts",
+          "line": 128,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Tab circula do último controle ao primeiro dentro do modal",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5706,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to <button aria-label=\"Fechar Modal\" class=\"absolute top-4 right-4 p-2.5 bg-slate-100 text-slate-700 hover:text-slate-950 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 min-w-[44px] min-h-[44px] flex items-center justify-center\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to <button aria-label=\"Fechar Modal\" class=\"absolute top-4 right-4 p-2.5 bg-slate-100 text-slate-700 hover:text-slate-950 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 min-w-[44px] min-h-[44px] flex items-center justify-center\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:141:85",
+                        "location": {
+                          "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                          "column": 85,
+                          "line": 141
+                        },
+                        "snippet": " \u001b[90m 139 |\u001b[39m     \u001b[36mawait\u001b[39m expect(dialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/^agendar no whatsapp$/i\u001b[39m }))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m 140 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Tab'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 141 |\u001b[39m     \u001b[36mawait\u001b[39m expect(dialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Fechar Modal'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 142 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 143 |\u001b[39m\n \u001b[90m 144 |\u001b[39m   test(\u001b[32m'Shift+Tab circula do primeiro controle ao último dentro do modal'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                            "column": 85,
+                            "line": 141
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to <button aria-label=\"Fechar Modal\" class=\"absolute top-4 right-4 p-2.5 bg-slate-100 text-slate-700 hover:text-slate-950 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 min-w-[44px] min-h-[44px] flex items-center justify-center\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  139 |     await expect(dialog.getByRole('link', { name: /^agendar no whatsapp$/i })).toBeFocused();\n  140 |     await page.keyboard.press('Tab');\n> 141 |     await expect(dialog.getByRole('button', { name: 'Fechar Modal', exact: true })).toBeFocused();\n      |                                                                                     ^\n  142 |   });\n  143 |\n  144 |   test('Shift+Tab circula do primeiro controle ao último dentro do modal', async ({ page }) => {\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:141:85"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T10:45:44.824Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-mobile\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-mobile\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-mobile\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                        "column": 85,
+                        "line": 141
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5526,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to <button aria-label=\"Fechar Modal\" class=\"absolute top-4 right-4 p-2.5 bg-slate-100 text-slate-700 hover:text-slate-950 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 min-w-[44px] min-h-[44px] flex items-center justify-center\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to <button aria-label=\"Fechar Modal\" class=\"absolute top-4 right-4 p-2.5 bg-slate-100 text-slate-700 hover:text-slate-950 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 min-w-[44px] min-h-[44px] flex items-center justify-center\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:141:85",
+                        "location": {
+                          "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                          "column": 85,
+                          "line": 141
+                        },
+                        "snippet": " \u001b[90m 139 |\u001b[39m     \u001b[36mawait\u001b[39m expect(dialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/^agendar no whatsapp$/i\u001b[39m }))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m 140 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Tab'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 141 |\u001b[39m     \u001b[36mawait\u001b[39m expect(dialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Fechar Modal'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 142 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 143 |\u001b[39m\n \u001b[90m 144 |\u001b[39m   test(\u001b[32m'Shift+Tab circula do primeiro controle ao último dentro do modal'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                            "column": 85,
+                            "line": 141
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to <button aria-label=\"Fechar Modal\" class=\"absolute top-4 right-4 p-2.5 bg-slate-100 text-slate-700 hover:text-slate-950 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 min-w-[44px] min-h-[44px] flex items-center justify-center\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  139 |     await expect(dialog.getByRole('link', { name: /^agendar no whatsapp$/i })).toBeFocused();\n  140 |     await page.keyboard.press('Tab');\n> 141 |     await expect(dialog.getByRole('button', { name: 'Fechar Modal', exact: true })).toBeFocused();\n      |                                                                                     ^\n  142 |   });\n  143 |\n  144 |   test('Shift+Tab circula do primeiro controle ao último dentro do modal', async ({ page }) => {\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:141:85"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T10:46:08.959Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-desktop\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-desktop\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                        "column": 85,
+                        "line": 141
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4e5b49d369fd48ca0656-1cf8c5401bd49b5cb55d",
+              "file": "landing.spec.ts",
+              "line": 134,
+              "column": 3
+            },
+            {
+              "title": "Shift+Tab circula do primeiro controle ao último dentro do modal",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5702,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\u001b[22m\n\u001b[2m    14 × locator resolved to <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wa.me/5519995971292?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\" class=\"w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-ink text-brand-signal hover:bg-slate-900 text-xs font-bold uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px]\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\u001b[22m\n\u001b[2m    14 × locator resolved to <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wa.me/5519995971292?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\" class=\"w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-ink text-brand-signal hover:bg-slate-900 text-xs font-bold uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px]\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:146:93",
+                        "location": {
+                          "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                          "column": 93,
+                          "line": 146
+                        },
+                        "snippet": " \u001b[90m 144 |\u001b[39m   test(\u001b[32m'Shift+Tab circula do primeiro controle ao último dentro do modal'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 145 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Shift+Tab'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 146 |\u001b[39m     \u001b[36mawait\u001b[39m expect(serviceDialog(page)\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/^agendar no whatsapp$/i\u001b[39m }))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 147 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 148 |\u001b[39m\n \u001b[90m 149 |\u001b[39m   test(\u001b[32m'Escape devolve o foco ao botão que abriu o modal'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                            "column": 93,
+                            "line": 146
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\u001b[22m\n\u001b[2m    14 × locator resolved to <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wa.me/5519995971292?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\" class=\"w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-ink text-brand-signal hover:bg-slate-900 text-xs font-bold uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px]\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  144 |   test('Shift+Tab circula do primeiro controle ao último dentro do modal', async ({ page }) => {\n  145 |     await page.keyboard.press('Shift+Tab');\n> 146 |     await expect(serviceDialog(page).getByRole('link', { name: /^agendar no whatsapp$/i })).toBeFocused();\n      |                                                                                             ^\n  147 |   });\n  148 |\n  149 |   test('Escape devolve o foco ao botão que abriu o modal', async ({ page }) => {\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:146:93"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T10:45:51.174Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-mobile\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-mobile\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-mobile\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                        "column": 93,
+                        "line": 146
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5507,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\u001b[22m\n\u001b[2m    14 × locator resolved to <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wa.me/5519995971292?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\" class=\"w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-ink text-brand-signal hover:bg-slate-900 text-xs font-bold uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px]\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\u001b[22m\n\u001b[2m    14 × locator resolved to <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wa.me/5519995971292?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\" class=\"w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-ink text-brand-signal hover:bg-slate-900 text-xs font-bold uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px]\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:146:93",
+                        "location": {
+                          "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                          "column": 93,
+                          "line": 146
+                        },
+                        "snippet": " \u001b[90m 144 |\u001b[39m   test(\u001b[32m'Shift+Tab circula do primeiro controle ao último dentro do modal'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 145 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Shift+Tab'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 146 |\u001b[39m     \u001b[36mawait\u001b[39m expect(serviceDialog(page)\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/^agendar no whatsapp$/i\u001b[39m }))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 147 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 148 |\u001b[39m\n \u001b[90m 149 |\u001b[39m   test(\u001b[32m'Escape devolve o foco ao botão que abriu o modal'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                            "column": 93,
+                            "line": 146
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })\u001b[22m\n\u001b[2m    14 × locator resolved to <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wa.me/5519995971292?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\" class=\"w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-ink text-brand-signal hover:bg-slate-900 text-xs font-bold uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px]\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  144 |   test('Shift+Tab circula do primeiro controle ao último dentro do modal', async ({ page }) => {\n  145 |     await page.keyboard.press('Shift+Tab');\n> 146 |     await expect(serviceDialog(page).getByRole('link', { name: /^agendar no whatsapp$/i })).toBeFocused();\n      |                                                                                             ^\n  147 |   });\n  148 |\n  149 |   test('Escape devolve o foco ao botão que abriu o modal', async ({ page }) => {\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:146:93"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T10:46:14.989Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-desktop\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-desktop\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                        "column": 93,
+                        "line": 146
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4e5b49d369fd48ca0656-f28ddcad64894c1d1ebb",
+              "file": "landing.spec.ts",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "Escape devolve o foco ao botão que abriu o modal",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6016,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\u001b[22m\n\u001b[2m    14 × locator resolved to <button class=\"text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center\">VER DETALHES</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\u001b[22m\n\u001b[2m    14 × locator resolved to <button class=\"text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center\">VER DETALHES</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:152:40",
+                        "location": {
+                          "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                          "column": 40,
+                          "line": 152
+                        },
+                        "snippet": " \u001b[90m 150 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Escape'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m     \u001b[36mawait\u001b[39m expect(serviceDialog(page))\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m     \u001b[36mawait\u001b[39m expect(serviceDetails(page))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 155 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                            "column": 40,
+                            "line": 152
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\u001b[22m\n\u001b[2m    14 × locator resolved to <button class=\"text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center\">VER DETALHES</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  150 |     await page.keyboard.press('Escape');\n  151 |     await expect(serviceDialog(page)).toBeHidden();\n> 152 |     await expect(serviceDetails(page)).toBeFocused();\n      |                                        ^\n  153 |   });\n  154 | });\n  155 |\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:152:40"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T10:45:57.497Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-mobile\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-mobile\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-mobile\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                        "column": 40,
+                        "line": 152
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5655,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\u001b[22m\n\u001b[2m    14 × locator resolved to <button class=\"text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center\">VER DETALHES</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\u001b[22m\n\u001b[2m    14 × locator resolved to <button class=\"text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center\">VER DETALHES</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:152:40",
+                        "location": {
+                          "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                          "column": 40,
+                          "line": 152
+                        },
+                        "snippet": " \u001b[90m 150 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Escape'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m     \u001b[36mawait\u001b[39m expect(serviceDialog(page))\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m     \u001b[36mawait\u001b[39m expect(serviceDetails(page))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 155 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                            "column": 40,
+                            "line": 152
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()\u001b[22m\n\u001b[2m    14 × locator resolved to <button class=\"text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center\">VER DETALHES</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  150 |     await page.keyboard.press('Escape');\n  151 |     await expect(serviceDialog(page)).toBeHidden();\n> 152 |     await expect(serviceDetails(page)).toBeFocused();\n      |                                        ^\n  153 |   });\n  154 | });\n  155 |\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts:152:40"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T10:46:21.096Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-desktop\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\playwright\\results\\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-desktop\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\tests\\landing.spec.ts",
+                        "column": 40,
+                        "line": 152
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4e5b49d369fd48ca0656-157352510d11f575c8d4",
+              "file": "landing.spec.ts",
+              "line": 149,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T10:45:40.412Z",
+    "duration": 48237.98,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  }
+}

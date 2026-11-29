@@ -20,13 +20,13 @@ export const Methodology: React.FC = () => {
         {/* Technical Section Header */}
         <div className="max-w-3xl space-y-2 mb-20">
           <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-            PROTOCOLO E SEQUÊNCIA TÉCNICA
+            ETAPAS DO TREINAMENTO
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
-            Como Funciona a <span className="text-emerald-700">Metodologia E Perform</span>
+            Da avaliação à <span className="text-emerald-700">evolução física</span>
           </h2>
           <p className="text-base sm:text-lg text-slate-600 font-sans leading-relaxed">
-            Um sistema estruturado em 4 etapas sequenciais que transforma a maneira como seu corpo produz força, estabilidade e aceleração.
+            O programa segue quatro etapas que orientam a escolha dos exercícios, a progressão e os períodos de recuperação.
           </p>
         </div>
 

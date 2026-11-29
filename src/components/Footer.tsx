@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
             </div>
 
             <p className="text-sm font-sans text-slate-300 max-w-sm leading-relaxed">
-              Ciência do movimento, treinamento de força, condicionamento funcional e futebol funcional sob medida em Campinas - SP.
+              Centro de treinamento físico e preparação esportiva em Campinas, com atendimento mediante agendamento.
             </p>
 
             <div className="flex items-center gap-4 pt-2 font-mono">
@@ -56,15 +56,15 @@ export const Footer: React.FC = () => {
           {/* Quick Links */}
           <div className="lg:col-span-3 space-y-3 font-mono">
             <h3 className="text-xs font-bold text-white uppercase tracking-wider">
-              NAVEGAÇÃO TÉCNICA
+              LINKS RÁPIDOS
             </h3>
             <ul className="space-y-2 text-xs">
-              <li><a href="#posicionamento" className="text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Posicionamento</a></li>
-              <li><a href="#metodologia" className="text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Metodologia</a></li>
-              <li><a href="#servicos" className="text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Modalidades de Treino</a></li>
-              <li><a href="#estrutura" className="text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Estrutura em Campinas</a></li>
-              <li><a href="#equipe" className="text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Corpo Técnico</a></li>
-              <li><a href="#contato" className="text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Localização & Wellhub</a></li>
+              <li><a href="#posicionamento" className="inline-flex items-center min-h-[44px] text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Posicionamento</a></li>
+              <li><a href="#metodologia" className="inline-flex items-center min-h-[44px] text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Metodologia</a></li>
+              <li><a href="#servicos" className="inline-flex items-center min-h-[44px] text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Modalidades de Treino</a></li>
+              <li><a href="#estrutura" className="inline-flex items-center min-h-[44px] text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Estrutura em Campinas</a></li>
+              <li><a href="#equipe" className="inline-flex items-center min-h-[44px] text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Corpo Técnico</a></li>
+              <li><a href="#contato" className="inline-flex items-center min-h-[44px] text-slate-400 hover:text-brand-signal transition-colors focus:outline-none focus:underline">Localização & Wellhub</a></li>
             </ul>
           </div>
 

@@ -1,0 +1,74 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version-file: .node-version
+      - run: npm install --global npm@11.13.0 --ignore-scripts
+      - run: npm run check:toolchain
+      - run: npm ci --ignore-scripts
+      - run: npm exec -- playwright install --with-deps chromium
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run test:infra
+      - id: build
+        run: npm run build
+      - run: npm test
+      - name: Production baseline (preserve failing gates)
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: npm run measure
+      - name: Upload diagnostics
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: validation-${{ github.sha }}
+          path: artifacts/
+          if-no-files-found: warn
+          retention-days: 30
+
+  dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version-file: .node-version
+      - run: npm install --global npm@11.13.0 --ignore-scripts
+      - run: npm ci --ignore-scripts
+      - name: Audit all dependencies (high and critical block)
+        run: |
+          mkdir -p artifacts/security
+          npm audit --json --ignore-scripts --audit-level=high > artifacts/security/npm-audit.json
+      - name: Audit runtime separately
+        if: ${{ !cancelled() }}
+        run: npm audit --omit=dev --json --ignore-scripts > artifacts/security/npm-audit-production.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: ${{ !cancelled() }}
+        with:
+          name: security-${{ github.sha }}
+          path: artifacts/security/
+          if-no-files-found: error
+          retention-days: 30

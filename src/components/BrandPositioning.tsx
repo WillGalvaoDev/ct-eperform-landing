@@ -9,16 +9,15 @@ export const BrandPositioning: React.FC = () => {
         {/* Technical Section Header */}
         <div className="max-w-3xl space-y-3 mb-16">
           <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-            POSICIONAMENTO E CONCEITO
+            MODELO DE ATENDIMENTO
           </span>
           
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight leading-tight">
-            Não Somos uma Academia Comercial.{' '}
-            <span className="text-emerald-700">Somos um Centro de Performance.</span>
+            Além da academia convencional. <span className="text-emerald-700">Um centro de treinamento.</span>
           </h2>
           
           <p className="text-base sm:text-lg text-slate-600 font-sans leading-relaxed max-w-2xl">
-            Fugimos do modelo de salas cheias, disputas por aparelhos e fichas genéricas. No CT E Perform, cada sessão possui propósito biomecânico e supervisão técnica presencial.
+            Horários reservados e grupos reduzidos permitem que o treinador acompanhe de perto a execução dos exercícios e os ajustes necessários em cada sessão.
           </p>
         </div>
 
@@ -29,22 +28,22 @@ export const BrandPositioning: React.FC = () => {
           <div className="lg:col-span-5 p-8 bg-white border border-slate-300 space-y-6 shadow-subtle">
             <div className="flex items-center justify-between border-b border-slate-200 pb-4">
               <span className="text-xs font-mono font-bold uppercase tracking-wider text-rose-700">
-                PARÂMETRO: ACADEMIA CONVENCIONAL
+                ACADEMIA CONVENCIONAL
               </span>
-              <span className="text-xs font-mono text-slate-500">MODELO EM MASSA</span>
+              <span className="text-xs font-mono text-slate-500">TREINO AUTÔNOMO</span>
             </div>
             
             <h3 className="text-lg font-bold text-slate-900 font-sans">
-              Foco em volume de alunos e rotação de catraca
+              Rotina de treino com maior autonomia do aluno
             </h3>
 
             <div className="space-y-4 text-sm font-sans text-slate-600 divide-y divide-slate-100">
               {[
-                'Filas e disputa por aparelhos nos horários de pico',
-                'Fichas padronizadas que ignoram restrições biomecânicas',
-                'Treinadores divididos entre dezenas de alunos simultâneos',
-                'Ausência de testes e reavaliações periódicas de carga',
-                'Foco apenas em estética rápida, ignorando a saúde articular'
+                'Possibilidade de espera por equipamentos nos horários de pico',
+                'Rotinas de exercícios frequentemente padronizadas',
+                'Orientação compartilhada entre vários praticantes',
+                'Frequência de reavaliação variável',
+                'Organização do treino a cargo do próprio aluno'
               ].map((item, idx) => (
                 <div key={idx} className="pt-3 flex items-start gap-3">
                   <span className="w-4 h-4 bg-rose-100 text-rose-700 flex items-center justify-center font-bold text-xs shrink-0 mt-0.5" aria-hidden="true">
@@ -60,22 +59,22 @@ export const BrandPositioning: React.FC = () => {
           <div className="lg:col-span-7 p-8 sm:p-10 bg-brand-ink text-white border border-brand-border-dark technical-grid-dark shadow-elevated space-y-6">
             <div className="flex items-center justify-between border-b border-slate-800 pb-4">
               <span className="text-xs font-mono font-bold uppercase tracking-wider text-brand-signal">
-                PARÂMETRO: METODOLOGIA CT E PERFORM
+                CT E PERFORM
               </span>
-              <span className="text-xs font-mono text-emerald-400">PADRÃO CIENTÍFICO</span>
+              <span className="text-xs font-mono text-emerald-400">TREINO ORIENTADO</span>
             </div>
             
             <h3 className="text-2xl font-display uppercase font-bold text-white leading-snug">
-              Treinamento Individualizado sob Critério Científico
+              Sessões planejadas e acompanhadas
             </h3>
 
             <div className="space-y-4 text-sm sm:text-base font-sans text-slate-200 divide-y divide-slate-800/80">
               {[
-                'Ambiente exclusivo por agendamento prévio (sem filas nem espera)',
-                'Avaliação biomecânica inicial completa antes da primeira prescrição',
-                'Planejamento de força, mobilidade e potência individualizado',
-                'Acompanhamento presencial contínuo durante a execução',
-                'Foco em prevenção de lesões, longevidade e alto rendimento'
+                'Vagas organizadas por horário de atendimento',
+                'Avaliação física antes da definição do programa',
+                'Exercícios selecionados conforme a necessidade do aluno',
+                'Orientação presencial sobre técnica e execução',
+                'Ajustes de acordo com a resposta ao treinamento'
               ].map((item, idx) => (
                 <div key={idx} className="pt-3 flex items-start gap-3">
                   <span className="w-5 h-5 bg-brand-signal text-brand-ink flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">

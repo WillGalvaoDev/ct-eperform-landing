@@ -1,0 +1,201 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "artifacts/probe/config.ts",
+      "--grep",
+      "links de conversão"
+    ],
+    "configFile": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\config.ts",
+    "rootDir": "C:/Users/wsgon/OneDrive/Desktop/AI Hive/eperform-ct/artifacts/probe",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/wsgon/OneDrive/Desktop/AI Hive/eperform-ct/artifacts/probe/output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "C:/Users/wsgon/OneDrive/Desktop/AI Hive/eperform-ct/artifacts/probe",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desktop",
+        "testDir": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe",
+        "snapshotDir": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173",
+          "browserName": "chromium",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "deviceScaleFactor": 1
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "artifacts/probe/result.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "node scripts/serve-build.mjs",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false,
+      "timeout": 15000,
+      "cwd": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct"
+    }
+  },
+  "suites": [
+    {
+      "title": "landing.spec.ts",
+      "file": "landing.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "links de conversão usam o número e os atributos de WhatsApp aprovados",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5818,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true }).or(locator('a[href*=\"wa.me\" i], a[href*=\"whatsapp\" i]')).first()\nExpected pattern: \u001b[32m/^https:\\/\\/wa\\.me\\/5519995971292\\?/\u001b[39m\nReceived string:  \u001b[31m\"https://wa.me/5519995971293?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true }).or(locator('a[href*=\"wa.me\" i], a[href*=\"whatsapp\" i]')).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true }).or(locator('a[href*=\"wa.me\" i], a[href*=\"whatsapp\" i]')).first()\u001b[22m\n\u001b[2m    14 × locator resolved to <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wa.me/5519995971293?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\" class=\"inline-flex items-center gap-2 px-4 py-2.5 bg-brand-signal text-brand-ink font-mono font-bold text-xs uppercase tracking-wider hover:bg-emerald-400 transition-all focus:outline-none focus:ring-2 focus:ring-brand-signal min-h-[44px] border-b-2 border-emerald-900\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"https://wa.me/5519995971293?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true }).or(locator('a[href*=\"wa.me\" i], a[href*=\"whatsapp\" i]')).first()\nExpected pattern: \u001b[32m/^https:\\/\\/wa\\.me\\/5519995971292\\?/\u001b[39m\nReceived string:  \u001b[31m\"https://wa.me/5519995971293?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true }).or(locator('a[href*=\"wa.me\" i], a[href*=\"whatsapp\" i]')).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true }).or(locator('a[href*=\"wa.me\" i], a[href*=\"whatsapp\" i]')).first()\u001b[22m\n\u001b[2m    14 × locator resolved to <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wa.me/5519995971293?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\" class=\"inline-flex items-center gap-2 px-4 py-2.5 bg-brand-signal text-brand-ink font-mono font-bold text-xs uppercase tracking-wider hover:bg-emerald-400 transition-all focus:outline-none focus:ring-2 focus:ring-brand-signal min-h-[44px] border-b-2 border-emerald-900\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"https://wa.me/5519995971293?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\"\u001b[22m\n\n    at expectWhatsAppLink (C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\landing.spec.ts:29:22)\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\landing.spec.ts:172:11",
+                    "location": {
+                      "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\landing.spec.ts",
+                      "column": 22,
+                      "line": 29
+                    },
+                    "snippet": " \u001b[90m 27 |\u001b[39m\n \u001b[90m 28 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m expectWhatsAppLink(link\u001b[33m:\u001b[39m \u001b[33mLocator\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m   \u001b[36mawait\u001b[39m expect(link)\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'href'\u001b[39m\u001b[33m,\u001b[39m \u001b[35m/^https:\\/\\/wa\\.me\\/5519995971292\\?/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36mawait\u001b[39m expect(link)\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'target'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'_blank'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m   \u001b[36mconst\u001b[39m rel \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m link\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'rel'\u001b[39m))\u001b[33m?.\u001b[39msplit(\u001b[35m/\\s+/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m   expect(rel)\u001b[33m.\u001b[39mtoEqual(expect\u001b[33m.\u001b[39marrayContaining([\u001b[32m'noopener'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'noreferrer'\u001b[39m]))\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\landing.spec.ts",
+                        "column": 22,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true }).or(locator('a[href*=\"wa.me\" i], a[href*=\"whatsapp\" i]')).first()\nExpected pattern: \u001b[32m/^https:\\/\\/wa\\.me\\/5519995971292\\?/\u001b[39m\nReceived string:  \u001b[31m\"https://wa.me/5519995971293?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true }).or(locator('a[href*=\"wa.me\" i], a[href*=\"whatsapp\" i]')).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true }).or(locator('a[href*=\"wa.me\" i], a[href*=\"whatsapp\" i]')).first()\u001b[22m\n\u001b[2m    14 × locator resolved to <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wa.me/5519995971293?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\" class=\"inline-flex items-center gap-2 px-4 py-2.5 bg-brand-signal text-brand-ink font-mono font-bold text-xs uppercase tracking-wider hover:bg-emerald-400 transition-all focus:outline-none focus:ring-2 focus:ring-brand-signal min-h-[44px] border-b-2 border-emerald-900\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"https://wa.me/5519995971293?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform.\"\u001b[22m\n\n\n  27 |\n  28 | async function expectWhatsAppLink(link: Locator) {\n> 29 |   await expect(link).toHaveAttribute('href', /^https:\\/\\/wa\\.me\\/5519995971292\\?/);\n     |                      ^\n  30 |   await expect(link).toHaveAttribute('target', '_blank');\n  31 |   const rel = (await link.getAttribute('rel'))?.split(/\\s+/);\n  32 |   expect(rel).toEqual(expect.arrayContaining(['noopener', 'noreferrer']));\n    at expectWhatsAppLink (C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\landing.spec.ts:29:22)\n    at C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\landing.spec.ts:172:11"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T10:44:24.981Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\output\\landing-links-de-conversão-3e344-butos-de-WhatsApp-aprovados-desktop\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\output\\landing-links-de-conversão-3e344-butos-de-WhatsApp-aprovados-desktop\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\output\\landing-links-de-conversão-3e344-butos-de-WhatsApp-aprovados-desktop\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\wsgon\\OneDrive\\Desktop\\AI Hive\\eperform-ct\\artifacts\\probe\\landing.spec.ts",
+                    "column": 22,
+                    "line": 29
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "4e5b49d369fd48ca0656-574ee019d14bd5e18644",
+          "file": "landing.spec.ts",
+          "line": 167,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T10:44:24.408Z",
+    "duration": 6924.241999999999,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

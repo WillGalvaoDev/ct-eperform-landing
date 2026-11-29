@@ -25,6 +25,11 @@ lerna-debug.log*
 .eslintcache
 *.tsbuildinfo
 
+# Reproducible validation outputs; curated evidence lives under docs/evidence.
+artifacts/
+test-results/
+playwright-report/
+
 # --- Environment / secrets ---
 .env
 .env.*

@@ -1,0 +1,21 @@
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+await mkdir('artifacts/probe', { recursive: true });
+const source = await readFile('tests/landing.spec.ts', 'utf8');
+const injection = `
+test.beforeEach(async ({ page }) => {
+  await page.route('**/assets/*.js', async route => {
+    const response = await route.fetch();
+    const original = await response.text();
+    const mutated = original.replaceAll('https://wa.me/5519995971292?', 'https://wa.me/5519995971293?');
+    if (mutated === original) throw new Error('Probe did not find the WhatsApp URL');
+    await route.fulfill({ response, body: mutated });
+  });
+});
+`;
+await writeFile('artifacts/probe/landing.spec.ts', source.replace("const sectionFragments", injection + '\nconst sectionFragments'));
+await writeFile('artifacts/probe/config.ts', `import { defineConfig } from '@playwright/test';
+import original from '../../playwright.config';
+export default defineConfig({ ...original, testDir: '.', projects: original.projects?.filter(p => p.name === 'desktop'),
+  webServer: { ...original.webServer, cwd: process.cwd() },
+  outputDir: 'output', reporter: [['list'], ['json', { outputFile: 'artifacts/probe/result.json' }]] });
+`);

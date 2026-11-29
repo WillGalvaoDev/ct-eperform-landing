@@ -4,30 +4,30 @@ import { MapPin, Wifi, ShowerHead as Shower, Lock } from 'lucide-react';
 export const FacilityGallery: React.FC = () => {
   const galleryItems = [
     {
-      title: "Pista Sintética (Turf Track)",
-      category: "ÁREA FUNCIONAL INDOOR",
-      image: "https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=1000&auto=format&fit=crop",
-      description: "Pista sintética especial para tiros curtos, aceleração, trenó de carga (sled) e futebol funcional."
+      title: "Pista sintética",
+      category: "ÁREA FUNCIONAL",
+      image: "/images/content/facility-1-1280.webp",
+      description: "Espaço para arrancadas, deslocamentos curtos, exercícios com bola e trenó de carga."
     },
     {
-      title: "Área de Peso Livre & Racks",
-      category: "STRENGTH ZONE",
-      image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop",
-      description: "Racks profissionais, barras olímpicas, anilhas emborrachadas e halteres de alta precisão."
+      title: "Pesos livres e racks",
+      category: "ÁREA DE FORÇA",
+      image: "/images/content/facility-2-1280.webp",
+      description: "Racks, barras, anilhas e halteres para exercícios resistidos."
     },
     {
-      title: "Espaço de Recovery & Prevenção",
-      category: "RECUPERAÇÃO MUSCULAR",
-      image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop",
-      description: "Área voltada para soltura miofascial, mobilidade pós-treino e recuperação muscular."
+      title: "Mobilidade e recuperação",
+      category: "ÁREA DE RECUPERAÇÃO",
+      image: "/images/content/facility-3-1280.webp",
+      description: "Espaço para exercícios de mobilidade e liberação miofascial."
     }
   ];
 
   const amenities = [
-    { icon: Shower, name: "Vestiários com Chuveiro Quente" },
-    { icon: Lock, name: "Armários Individuais Seguros" },
-    { icon: Wifi, name: "Wi-Fi de Alta Velocidade" },
-    { icon: MapPin, name: "Estacionamento Fácil na Região" },
+    { icon: Shower, name: "Vestiários com chuveiro quente" },
+    { icon: Lock, name: "Armários individuais" },
+    { icon: Wifi, name: "Wi-Fi" },
+    { icon: MapPin, name: "Estacionamento na região" },
   ];
 
   return (
@@ -37,13 +37,13 @@ export const FacilityGallery: React.FC = () => {
         {/* Technical Section Header */}
         <div className="max-w-3xl space-y-2 mb-16">
           <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-            INFRAESTRUTURA FÍSICA E COMODIDADES
+            AMBIENTES E EQUIPAMENTOS
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
-            Espaço Projetado para o <span className="text-emerald-700">Seu Desempenho</span>
+            Conheça nossa <span className="text-emerald-700">estrutura de treino</span>
           </h2>
           <p className="text-base sm:text-lg font-sans text-slate-600 leading-relaxed">
-            Localizado no Jardim Campos Elíseos em Campinas, nosso espaço une infraestrutura de alta performance com a conveniência que você precisa.
+            Áreas destinadas ao trabalho de força, deslocamentos esportivos e mobilidade. Imagens ilustrativas.
           </p>
         </div>
 
@@ -57,6 +57,8 @@ export const FacilityGallery: React.FC = () => {
               <div className="relative crosshair-corner h-64 overflow-hidden bg-slate-900">
                 <img
                   src={item.image}
+                  srcSet={`${item.image.replace("1280", "640")} 640w, ${item.image} 1280w`}
+                  sizes="(min-width: 768px) 33vw, 100vw"
                   alt={item.title}
                   loading="lazy"
                   width="800"

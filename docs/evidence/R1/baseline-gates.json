@@ -1,0 +1,18 @@
+{
+  "summarySha256": "3a9c7e56103ecad79f202c5b4ac8e3695333bcaeeafa944de39caadefaad7fa0",
+  "evaluatorSha256": "9d02e7ec67db39c968d94416eba5465fb5ed1fd1ccfa54d5626c31eb4dca514d",
+  "automatedGatesPassed": false,
+  "failures": [
+    "360px: 7 targets below 44px",
+    "360px: 35 first-viewport words exceeds 25",
+    "390px: 7 targets below 44px",
+    "390px: 35 first-viewport words exceeds 25",
+    "768px: 7 targets below 44px",
+    "768px: 42 first-viewport words exceeds 25",
+    "1024px: 12 targets below 44px",
+    "1024px: 49 first-viewport words exceeds 25",
+    "1440px: 13 targets below 44px",
+    "1440px: 49 first-viewport words exceeds 25"
+  ],
+  "manualVisualReviewRequired": true
+}

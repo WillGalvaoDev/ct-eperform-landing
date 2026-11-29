@@ -1,0 +1,26 @@
+﻿[
+    {
+        "check":  "check:toolchain",
+        "exit":  0
+    },
+    {
+        "check":  "typecheck",
+        "exit":  0
+    },
+    {
+        "check":  "lint",
+        "exit":  0
+    },
+    {
+        "check":  "test:infra",
+        "exit":  0
+    },
+    {
+        "check":  "build",
+        "exit":  0
+    },
+    {
+        "check":  "test",
+        "exit":  1
+    }
+]

@@ -1,0 +1,416 @@
+﻿COMMAND: npm@11.13.0 run check:toolchain
+npm.cmd : npm notice run eperform-ct@1.0.0 npx
+At line:2 char:233
++ ... ks.log.txt; & npm.cmd exec --package=npm@11.13.0 -- npm run $check 2> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm notice run eperform-ct@1.0.0 npx:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm notice run npm run check:toolchain
+npm warn Unknown env config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+npm warn Unknown env config "global-ignore-file". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+npm warn Unknown user config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+
+> eperform-ct@1.0.0 check:toolchain
+> node scripts/check-toolchain.mjs
+
+Node 24.16.0; npm 11.13.0
+COMMAND: npm@11.13.0 run typecheck
+npm.cmd : npm notice run eperform-ct@1.0.0 npx
+At line:2 char:233
++ ... ks.log.txt; & npm.cmd exec --package=npm@11.13.0 -- npm run $check 2> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm notice run eperform-ct@1.0.0 npx:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm notice run npm run typecheck
+npm warn Unknown env config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+npm warn Unknown env config "global-ignore-file". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+npm warn Unknown user config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+
+> eperform-ct@1.0.0 typecheck
+> tsc --noEmit && tsc --noEmit -p tsconfig.tests.json
+
+COMMAND: npm@11.13.0 run lint
+npm.cmd : npm notice run eperform-ct@1.0.0 npx
+At line:2 char:233
++ ... ks.log.txt; & npm.cmd exec --package=npm@11.13.0 -- npm run $check 2> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm notice run eperform-ct@1.0.0 npx:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm notice run npm run lint
+npm warn Unknown env config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+npm warn Unknown env config "global-ignore-file". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+npm warn Unknown user config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+
+> eperform-ct@1.0.0 lint
+> eslint . --ext ts,tsx,mjs --report-unused-disable-directives --max-warnings 0
+
+COMMAND: npm@11.13.0 run test:infra
+npm.cmd : npm notice run eperform-ct@1.0.0 npx
+At line:2 char:233
++ ... ks.log.txt; & npm.cmd exec --package=npm@11.13.0 -- npm run $check 2> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm notice run eperform-ct@1.0.0 npx:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm notice run npm run test:infra
+npm warn Unknown env config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+npm warn Unknown env config "global-ignore-file". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+npm warn Unknown user config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+
+> eperform-ct@1.0.0 test:infra
+> node --test scripts/serve-build.test.mjs scripts/baseline-gates.test.mjs
+
+✔ identity transform is at rest; 95 passes but does not waive manual review (1.0918ms)
+✔ performance threshold, missing data and visual failures cannot turn green (0.8119ms)
+✔ static validator serves only its root and rejects foreign origins/methods (43.1297ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 124.9158
+COMMAND: npm@11.13.0 run build
+npm.cmd : npm notice run eperform-ct@1.0.0 npx
+At line:2 char:233
++ ... ks.log.txt; & npm.cmd exec --package=npm@11.13.0 -- npm run $check 2> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm notice run eperform-ct@1.0.0 npx:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm notice run npm run build
+npm warn Unknown env config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+npm warn Unknown env config "global-ignore-file". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+npm warn Unknown user config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+
+> eperform-ct@1.0.0 build
+> tsc && vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 1567 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   4.53 kB │ gzip:  1.67 kB
+dist/assets/index-CvZW_9OP.css   33.65 kB │ gzip:  6.32 kB
+dist/assets/index-DmsgBfnw.js   217.76 kB │ gzip: 63.31 kB
+✓ built in 1.83s
+COMMAND: npm@11.13.0 run test
+npm.cmd : npm notice run eperform-ct@1.0.0 npx
+At line:2 char:233
++ ... ks.log.txt; & npm.cmd exec --package=npm@11.13.0 -- npm run $check 2> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm notice run eperform-ct@1.0.0 npx:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm notice run npm run test
+npm warn Unknown env config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+npm warn Unknown env config "global-ignore-file". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+npm warn Unknown user config "allow-scripts". This will stop working in the next major version of npm. See `npm help 
+npmrc` for supported config options.
+
+> eperform-ct@1.0.0 test
+> playwright test
+
+[WebServer] (node:20152) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 16 tests using 1 worker
+
+(node:20764) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [mobile] › tests\landing.spec.ts:30:1 › menu por largura navega até uma seção e o menu móvel fecha com Escape ou ao escolher um link (1.4s)
+  ok  2 [mobile] › tests\landing.spec.ts:66:1 › links internos apontam para seções com IDs únicos (694ms)
+  ok  3 [mobile] › tests\landing.spec.ts:79:1 › FAQ abre, alterna e fecha respostas com estado e região acessíveis (586ms)
+  ok  4 [mobile] › tests\landing.spec.ts:109:1 › modal exibe os detalhes da modalidade e fecha com Escape ou pelo botão (1.2s)
+  x   5 [mobile] › tests\landing.spec.ts:134:3 › foco no modal › Tab circula do último controle ao primeiro dentro do modal (5.7s)
+(node:21160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   6 [mobile] › tests\landing.spec.ts:144:3 › foco no modal › Shift+Tab circula do primeiro controle ao último dentro do modal (5.7s)
+(node:13852) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   7 [mobile] › tests\landing.spec.ts:149:3 › foco no modal › Escape devolve o foco ao botão que abriu o modal (6.0s)
+(node:19320) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  8 [mobile] › tests\landing.spec.ts:156:1 › links de conversão usam o número e os atributos de WhatsApp aprovados (1.2s)
+(node:30232) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  9 [desktop] › tests\landing.spec.ts:30:1 › menu por largura navega até uma seção e o menu móvel fecha com Escape ou ao escolher um link (792ms)
+  ok 10 [desktop] › tests\landing.spec.ts:66:1 › links internos apontam para seções com IDs únicos (441ms)
+  ok 11 [desktop] › tests\landing.spec.ts:79:1 › FAQ abre, alterna e fecha respostas com estado e região acessíveis (691ms)
+  ok 12 [desktop] › tests\landing.spec.ts:109:1 › modal exibe os detalhes da modalidade e fecha com Escape ou pelo botão (1.1s)
+  x  13 [desktop] › tests\landing.spec.ts:134:3 › foco no modal › Tab circula do último controle ao primeiro dentro do modal (5.5s)
+(node:16104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  14 [desktop] › tests\landing.spec.ts:144:3 › foco no modal › Shift+Tab circula do primeiro controle ao último dentro do modal (5.5s)
+(node:21744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  15 [desktop] › tests\landing.spec.ts:149:3 › foco no modal › Escape devolve o foco ao botão que abriu o modal (5.7s)
+(node:11720) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 16 [desktop] › tests\landing.spec.ts:156:1 › links de conversão usam o número e os atributos de WhatsApp aprovados (1.0s)
+
+
+  1) [mobile] › tests\landing.spec.ts:134:3 › foco no modal › Tab circula do último controle ao primeiro dentro do modal 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true }) with timeout 5000ms
+      - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })
+        14 × locator resolved to <button aria-label="Fechar Modal" class="absolute top-4 right-4 p-2.5 bg-slate-100 text-slate-700 hover:text-slate-950 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 min-w-[44px] min-h-[44px] flex items-center justify-center">…</button>
+           - unexpected value "inactive"
+
+
+      139 |     await expect(dialog.getByRole('link', { name: /^agendar no whatsapp$/i })).toBeFocused();
+      140 |     await page.keyboard.press('Tab');
+    > 141 |     await expect(dialog.getByRole('button', { name: 'Fechar Modal', exact: true })).toBeFocused();
+          |                                                                                     ^
+      142 |   });
+      143 |
+      144 |   test('Shift+Tab circula do primeiro controle ao último dentro do modal', async ({ page }) => {
+        at C:\Users\wsgon\OneDrive\Desktop\AI Hive\eperform-ct\tests\landing.spec.ts:141:85
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\playwright\results\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-mobile\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-mobile\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\playwright\results\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-mobile\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [mobile] › tests\landing.spec.ts:144:3 › foco no modal › Shift+Tab circula do primeiro controle ao último dentro do modal 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i }) with timeout 5000ms
+      - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })
+        14 × locator resolved to <a target="_blank" rel="noopener noreferrer" href="https://wa.me/5519995971292?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform." class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-ink text-brand-signal hover:bg-slate-900 text-xs font-bold uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px]">…</a>
+           - unexpected value "inactive"
+
+
+      144 |   test('Shift+Tab circula do primeiro controle ao último dentro do modal', async ({ page }) => {
+      145 |     await page.keyboard.press('Shift+Tab');
+    > 146 |     await expect(serviceDialog(page).getByRole('link', { name: /^agendar no whatsapp$/i })).toBeFocused();
+          |                                                                                             ^
+      147 |   });
+      148 |
+      149 |   test('Escape devolve o foco ao botão que abriu o modal', async ({ page }) => {
+        at C:\Users\wsgon\OneDrive\Desktop\AI Hive\eperform-ct\tests\landing.spec.ts:146:93
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\playwright\results\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-mobile\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-mobile\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\playwright\results\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-mobile\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [mobile] › tests\landing.spec.ts:149:3 › foco no modal › Escape devolve o foco ao botão que abriu o modal 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first() with timeout 5000ms
+      - waiting for locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()
+        14 × locator resolved to <button class="text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center">VER DETALHES</button>
+           - unexpected value "inactive"
+
+
+      150 |     await page.keyboard.press('Escape');
+      151 |     await expect(serviceDialog(page)).toBeHidden();
+    > 152 |     await expect(serviceDetails(page)).toBeFocused();
+          |                                        ^
+      153 |   });
+      154 | });
+      155 |
+        at C:\Users\wsgon\OneDrive\Desktop\AI Hive\eperform-ct\tests\landing.spec.ts:152:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-mobile\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\playwright\results\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-mobile\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-mobile\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\playwright\results\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-mobile\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [desktop] › tests\landing.spec.ts:134:3 › foco no modal › Tab circula do último controle ao primeiro dentro do modal 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true }) with timeout 5000ms
+      - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('button', { name: 'Fechar Modal', exact: true })
+        14 × locator resolved to <button aria-label="Fechar Modal" class="absolute top-4 right-4 p-2.5 bg-slate-100 text-slate-700 hover:text-slate-950 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 min-w-[44px] min-h-[44px] flex items-center justify-center">…</button>
+           - unexpected value "inactive"
+
+
+      139 |     await expect(dialog.getByRole('link', { name: /^agendar no whatsapp$/i })).toBeFocused();
+      140 |     await page.keyboard.press('Tab');
+    > 141 |     await expect(dialog.getByRole('button', { name: 'Fechar Modal', exact: true })).toBeFocused();
+          |                                                                                     ^
+      142 |   });
+      143 |
+      144 |   test('Shift+Tab circula do primeiro controle ao último dentro do modal', async ({ page }) => {
+        at C:\Users\wsgon\OneDrive\Desktop\AI Hive\eperform-ct\tests\landing.spec.ts:141:85
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\playwright\results\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-desktop\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-desktop\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\playwright\results\landing-foco-no-modal-Tab--da301-ao-primeiro-dentro-do-modal-desktop\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [desktop] › tests\landing.spec.ts:144:3 › foco no modal › Shift+Tab circula do primeiro controle ao último dentro do modal 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i }) with timeout 5000ms
+      - waiting for getByRole('dialog', { name: 'Treinamento de Força & Condicionamento', exact: true }).getByRole('link', { name: /^agendar no whatsapp$/i })
+        14 × locator resolved to <a target="_blank" rel="noopener noreferrer" href="https://wa.me/5519995971292?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20f%C3%ADsica%20e%20conhecer%20o%20CT%20E%20Perform." class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-ink text-brand-signal hover:bg-slate-900 text-xs font-bold uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px]">…</a>
+           - unexpected value "inactive"
+
+
+      144 |   test('Shift+Tab circula do primeiro controle ao último dentro do modal', async ({ page }) => {
+      145 |     await page.keyboard.press('Shift+Tab');
+    > 146 |     await expect(serviceDialog(page).getByRole('link', { name: /^agendar no whatsapp$/i })).toBeFocused();
+          |                                                                                             ^
+      147 |   });
+      148 |
+      149 |   test('Escape devolve o foco ao botão que abriu o modal', async ({ page }) => {
+        at C:\Users\wsgon\OneDrive\Desktop\AI Hive\eperform-ct\tests\landing.spec.ts:146:93
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\playwright\results\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-desktop\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-desktop\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\playwright\results\landing-foco-no-modal-Shif-120d2-e-ao-último-dentro-do-modal-desktop\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [desktop] › tests\landing.spec.ts:149:3 › foco no modal › Escape devolve o foco ao botão que abriu o modal 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first() with timeout 5000ms
+      - waiting for locator('#servicos').getByRole('button', { name: /^ver detalhes$/i }).first()
+        14 × locator resolved to <button class="text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center">VER DETALHES</button>
+           - unexpected value "inactive"
+
+
+      150 |     await page.keyboard.press('Escape');
+      151 |     await expect(serviceDialog(page)).toBeHidden();
+    > 152 |     await expect(serviceDetails(page)).toBeFocused();
+          |                                        ^
+      153 |   });
+      154 | });
+      155 |
+        at C:\Users\wsgon\OneDrive\Desktop\AI Hive\eperform-ct\tests\landing.spec.ts:152:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: artifacts\playwright\results\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-desktop\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts\playwright\results\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-desktop\trace.zip
+    Usage:
+
+        npx playwright show-trace artifacts\playwright\results\landing-foco-no-modal-Esca-a5637--ao-botão-que-abriu-o-modal-desktop\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6 failed
+    [mobile] › tests\landing.spec.ts:134:3 › foco no modal › Tab circula do último controle ao primeiro dentro do modal 
+    [mobile] › tests\landing.spec.ts:144:3 › foco no modal › Shift+Tab circula do primeiro controle ao último dentro do modal 
+    [mobile] › tests\landing.spec.ts:149:3 › foco no modal › Escape devolve o foco ao botão que abriu o modal 
+    [desktop] › tests\landing.spec.ts:134:3 › foco no modal › Tab circula do último controle ao primeiro dentro do modal 
+    [desktop] › tests\landing.spec.ts:144:3 › foco no modal › Shift+Tab circula do primeiro controle ao último dentro do modal 
+    [desktop] › tests\landing.spec.ts:149:3 › foco no modal › Escape devolve o foco ao botão que abriu o modal 
+  10 passed (48.2s)

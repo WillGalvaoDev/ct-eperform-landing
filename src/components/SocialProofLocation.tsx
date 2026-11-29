@@ -1,6 +1,6 @@
 import React from 'react';
-import { TESTIMONIALS, CLIENT_INFO } from '../data/mockData';
-import { Star, MapPin, Phone, Clock, ExternalLink, ShieldCheck } from 'lucide-react';
+import { CLIENT_INFO } from '../data/mockData';
+import { MapPin, Phone, Clock, ExternalLink, ShieldCheck } from 'lucide-react';
 
 export const SocialProofLocation: React.FC = () => {
   return (
@@ -12,13 +12,13 @@ export const SocialProofLocation: React.FC = () => {
           <div className="space-y-3 text-center md:text-left max-w-xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-900 border border-slate-700 text-amber-400 font-mono text-xs font-bold uppercase">
               <ShieldCheck className="w-4 h-4 text-amber-400" />
-              <span>PARCERIA OFICIAL WELLHUB</span>
+              <span>PARCERIA WELLHUB</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-display font-bold text-white uppercase tracking-tight">
-              Treine Conosco Utilizando Seu <span className="text-amber-400">Wellhub (Gympass)</span>
+              Treine com seu <span className="text-amber-400">Wellhub (Gympass)</span>
             </h3>
             <p className="text-sm text-slate-300 font-sans leading-relaxed">
-              Aceitamos o plano <strong>Gold Partner</strong>. Faça o check-in na plataforma e agende seu horário presencial de treino individualizado pelo WhatsApp.
+              O CT aceita o plano <strong>Gold</strong>. Consulte sua elegibilidade no aplicativo e combine seu horário pelo WhatsApp.
             </p>
           </div>
 
@@ -36,55 +36,8 @@ export const SocialProofLocation: React.FC = () => {
               rel="noopener noreferrer"
               className="px-6 py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono font-bold text-xs uppercase tracking-wider transition-colors min-h-[44px] flex items-center justify-center border-b-2 border-amber-700"
             >
-              Agendar Check-in no WhatsApp
+              Agendar pelo WhatsApp
             </a>
-          </div>
-        </div>
-
-        {/* Testimonials Grid */}
-        <div className="space-y-12">
-          <div className="max-w-2xl space-y-2">
-            <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-              EVIDÊNCIA & PROVA SOCIAL
-            </span>
-            <h2 className="text-3xl sm:text-4xl font-display font-bold uppercase text-slate-900 tracking-tight">
-              O Que Dizem Nossos <span className="text-emerald-700">Alunos & Atletas</span>
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {TESTIMONIALS.map((testi) => (
-              <div
-                key={testi.id}
-                className="p-8 bg-white border border-slate-200 space-y-4 flex flex-col justify-between shadow-subtle hover:border-emerald-600 transition-colors"
-              >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-1 text-amber-500">
-                      {[...Array(testi.rating)].map((_, i) => (
-                        <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
-                      ))}
-                    </div>
-                    <span className="text-xs font-mono font-bold text-slate-500">
-                      5.0 / 5.0
-                    </span>
-                  </div>
-
-                  <span className="inline-block px-2.5 py-1 bg-slate-100 text-emerald-800 text-xs font-mono font-bold border border-slate-200">
-                    {testi.highlight}
-                  </span>
-
-                  <p className="text-sm text-slate-700 italic leading-relaxed">
-                    "{testi.quote}"
-                  </p>
-                </div>
-
-                <div className="pt-4 border-t border-slate-100 font-mono">
-                  <p className="text-sm font-bold text-slate-900">{testi.author}</p>
-                  <p className="text-xs text-slate-500">{testi.role} • {testi.modality}</p>
-                </div>
-              </div>
-            ))}
           </div>
         </div>
 
@@ -99,7 +52,7 @@ export const SocialProofLocation: React.FC = () => {
                   FICHA DE LOCALIZAÇÃO
                 </span>
                 <h3 className="text-2xl font-display font-bold uppercase text-slate-900 mt-1">
-                  Venha Conhecer o CT E Perform
+                  Endereço e horários
                 </h3>
               </div>
 
@@ -109,7 +62,7 @@ export const SocialProofLocation: React.FC = () => {
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900 uppercase text-xs">Endereço:</p>
+                    <p className="font-bold text-slate-900 uppercase text-xs">Endereço</p>
                     <p className="font-sans text-slate-800">{CLIENT_INFO.address}</p>
                     <p className="font-sans text-slate-800">{CLIENT_INFO.neighborhood} — Campinas/SP</p>
                     <p className="text-xs text-slate-500">CEP: {CLIENT_INFO.zip}</p>
@@ -121,7 +74,7 @@ export const SocialProofLocation: React.FC = () => {
                     <Clock className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900 uppercase text-xs">Horário de Funcionamento:</p>
+                    <p className="font-bold text-slate-900 uppercase text-xs">Atendimento</p>
                     <p className="font-sans text-slate-800">Seg a Sex: <span className="font-mono text-emerald-800 font-bold">{CLIENT_INFO.schedule.weekdaysMorning}</span> • <span className="font-mono text-emerald-800 font-bold">{CLIENT_INFO.schedule.weekdaysAfternoon}</span></p>
                     <p className="text-xs text-slate-500 font-sans">{CLIENT_INFO.schedule.weekend}</p>
                   </div>
@@ -132,7 +85,7 @@ export const SocialProofLocation: React.FC = () => {
                     <Phone className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900 uppercase text-xs">Atendimento Direct:</p>
+                    <p className="font-bold text-slate-900 uppercase text-xs">WhatsApp</p>
                     <p className="text-emerald-800 font-bold">{CLIENT_INFO.phone}</p>
                     <p className="text-xs text-slate-500 font-sans">Instagram: {CLIENT_INFO.instagram}</p>
                   </div>
@@ -157,7 +110,7 @@ export const SocialProofLocation: React.FC = () => {
           <div className="lg:col-span-7 crosshair-corner border border-slate-200 bg-slate-100 min-h-[360px] relative shadow-subtle">
             <iframe
               title="Mapa de Localização CT E Perform Campinas"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3674.8872088523315!2d-47.094589!3d-22.917539!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8c88e5d0e7a2b%3A0x6b87640a34b9cf80!2sRua%20Ernesto%20Alves%20Filho%2C%2065%20-%20Jardim%20Novo%20Campos%20El%C3%ADseos%2C%20Campinas%20-%20SP%2C%2013060-057!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(CLIENT_INFO.fullAddress)}&output=embed&hl=pt-BR`}
               width="100%"
               height="100%"
               style={{ border: 0, minHeight: '380px' }}

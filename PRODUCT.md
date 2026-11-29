@@ -46,15 +46,15 @@ Distinguishes itself from crowded commercial gyms through rigorous applied biome
 Real and verified (`src/data/mockData.ts` `CLIENT_INFO`, `docs/01`–`03`): business name, address, phone/WhatsApp, hours, Instagram handle, service list, methodology pillars, Wellhub Gold partnership, founder identity. Confirmed with the user as a real client, not a demo project — treat these facts as binding.
 
 Confirmed gaps that future work must not paper over:
-- **Photography is placeholder.** Every image currently in the site (Hero, Services, Team) is generic Unsplash stock, not real CT E Perform facility/coach/athlete photography. `docs/02-content-inventory.md` describes specific real assets (e.g. `/images/hero-ct-eperform.webp`, `coach-eduardo-junior.webp`) that do not exist in `public/images` — only `wellhub-gold-badge.svg` is real. Do not present stock photos as authentic CT E Perform imagery, and do not invent more fake asset paths; real photography is expected eventually but is not on hand yet.
-- **Testimonials are placeholder.** The three student/athlete quotes in `src/data/mockData.ts` (Gabriel Mendonça, Mariana Alencar, Lucas Silveira) are authored placeholder copy, not collected real reviews, despite being displayed under a "PROVA SOCIAL REAL" (real social proof) heading. They must be replaced with real testimonials before launch, and future work must not add more invented quotes.
+- **Media supplied on 2026-11-28.** The user supplied ten photographs, a hero video and a copy revision and authorized their use. Responsive WebP derivatives and a muted MP4 are local assets; sources and hashes are in `docs/evidence/media/sources.json`. Originals remain untouched. Supply and permission to use do not establish that these depict the CT or Eduardo. Facility imagery is identified as illustrative; the team image has a neutral description and no name overlay. Do not claim documentary authenticity or invent credentials.
+- **Testimonials removed by explicit authorization.** Fictional student quotes and their data/types have been removed. The unverified quote attributed to the founder was also removed; future testimonials require a real, approved source. The Wellhub badge and previously confirmed business facts remain.
 
 ## Product Principles
 
 1. Every conversion path leads to a WhatsApp booking for the initial assessment — never add competing or diluting CTAs.
 2. Protect the appointment-only, uncrowded positioning; avoid copy that reads like a high-volume commercial gym.
 3. Keep the technical/scientific voice (biomechanics, periodization, individualized load) over generic motivational fitness language.
-4. Treat current stock photography and testimonials as known placeholders, not finished assets — surface the gap rather than quietly extending it with more invented content.
+4. Preserve the distinction between supplied illustrative media and verified business facts; never add invented quotes or identify people in photographs without confirmation.
 5. Keep content in pt-BR and consistent with the real, verified business facts in `CLIENT_INFO`.
 
 ## Accessibility & Inclusion

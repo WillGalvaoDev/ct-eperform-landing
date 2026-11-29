@@ -15,15 +15,15 @@ export const CTASection: React.FC = () => {
             <div className="lg:col-span-8 space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-950 text-brand-signal font-mono text-xs font-bold uppercase border border-slate-700">
                 <ShieldCheck className="w-4 h-4" />
-                <span>AGENDAMENTO PRESENCIAL EXCLUSIVO</span>
+                <span>PRIMEIRO ATENDIMENTO</span>
               </div>
 
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-white tracking-tight leading-tight">
-                Pronto para Elevar Seu Nível de <span className="text-brand-signal">Treino e Performance?</span>
+                Agende sua <span className="text-brand-signal">avaliação inicial</span>
               </h2>
 
               <p className="text-base sm:text-lg font-sans text-slate-300 max-w-2xl font-normal leading-relaxed">
-                Agende sua Avaliação Biomecânica Inicial no CT E Perform em Campinas e conheça a nossa estrutura presencial.
+                Converse com nossa equipe, informe seu objetivo e consulte os horários disponíveis para conhecer o CT.
               </p>
 
               <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 text-xs font-mono text-slate-400 pt-2">
@@ -46,7 +46,7 @@ export const CTASection: React.FC = () => {
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-brand-signal hover:bg-emerald-400 text-brand-ink font-mono font-bold text-sm uppercase tracking-wider shadow-flat transition-all focus:outline-none focus:ring-2 focus:ring-brand-signal min-h-[48px] border-b-2 border-slate-900 group"
               >
                 <MessageSquare className="w-5 h-5 fill-brand-ink/20" />
-                <span>Falar no WhatsApp Agora</span>
+                <span>Falar pelo WhatsApp</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
 

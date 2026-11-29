@@ -2,10 +2,10 @@ import React from 'react';
 
 export const HeroSpecBar: React.FC = () => {
   const specs = [
-    { label: 'ATENDIMENTO', value: '100% Por Agendamento' },
-    { label: 'DIAGNÓSTICO', value: 'Avaliação Biomecânica', highlight: true },
-    { label: 'SUPERVISÃO', value: 'Eduardo Junior (Head Coach)' },
-    { label: 'CONVÊNIO', value: 'Wellhub Gold Partner', accent: true },
+    { label: 'ATENDIMENTO', value: 'Horários Reservados' },
+    { label: 'AVALIAÇÃO', value: 'Análise Biomecânica', highlight: true },
+    { label: 'RESPONSÁVEL', value: 'Eduardo Junior' },
+    { label: 'PARCERIA', value: 'Wellhub Gold', accent: true },
   ];
 
   return (

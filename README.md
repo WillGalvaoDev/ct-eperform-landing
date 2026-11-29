@@ -1,8 +1,10 @@
 # CT E Perform — Landing Page
 
+> **Continuidade e governança:** comece por [`AGENTS.md`](AGENTS.md) e pelo [estado atual](docs/project-state.md). A pré-etapa e R2–R6 estão autorizadas; os resultados e pendências de publicação estão no estado. Consulte o [runbook de operação](docs/operations.md). As métricas históricas abaixo não comprovam a versão atual.
+
 Landing page de alta performance para o **Centro de Treinamento E Perform**, centro de força, condicionamento e preparação física esportiva em Campinas – SP, liderado pelo treinador Eduardo Junior.
 
-![Stack](https://img.shields.io/badge/React-18.3-000?logo=react) ![Vite](https://img.shields.io/badge/Vite-5.4-000?logo=vite) ![TypeScript](https://img.shields.io/badge/TypeScript-5.5_strict-000?logo=typescript) ![Tailwind](https://img.shields.io/badge/Tailwind-3.4-000?logo=tailwindcss)
+![Stack](https://img.shields.io/badge/React-18.3-000?logo=react) ![Vite](https://img.shields.io/badge/Vite-6.4-000?logo=vite) ![TypeScript](https://img.shields.io/badge/TypeScript-5.9_strict-000?logo=typescript) ![Tailwind](https://img.shields.io/badge/Tailwind-3.4-000?logo=tailwindcss)
 
 ---
 
@@ -42,14 +44,14 @@ O produto (usuários, posicionamento, fatos verificados e pendências) está reg
 | Tecnologia | Uso |
 |---|---|
 | **React 18.3** | Biblioteca de UI |
-| **TypeScript 5.5** (`strict`) | Tipagem estática |
-| **Vite 5.4** | Build e dev server |
+| **TypeScript 5.9** (`strict`) | Tipagem estática |
+| **Vite 6.4** | Build e dev server |
 | **Tailwind CSS 3.4** | Estilos e design tokens |
 | **lucide-react** | Ícones SVG |
-| **ESLint 8** | Análise estática (`--max-warnings 0`) |
+| **ESLint 10** | Análise estática (`--max-warnings 0`) |
 | **PostCSS + Autoprefixer** | Pipeline de CSS |
 
-Sem biblioteca de animação: toda a motion é CSS, por decisão de performance.
+Sem biblioteca de animação: motion em CSS e vídeo nativo na hero, com pausa acessível e pôster estático para movimento reduzido.
 
 ---
 
@@ -69,7 +71,7 @@ src/
 
 **Princípios:**
 
-- **Conteúdo separado de apresentação.** Endereço, telefone, horários, serviços, FAQ e depoimentos vivem em `src/data/mockData.ts`. Nenhum componente contém dados do cliente hardcoded — trocar uma informação é editar um arquivo.
+- **Conteúdo separado de apresentação, parcialmente.** Os dados principais vivem em `src/data/mockData.ts`, mas há conteúdo próprio e duplicado nos componentes. Alterar fatos exige busca transversal; ver riscos no [estado atual](docs/project-state.md).
 - **Um componente por seção.** Cada bloco da estratégia de página corresponde a um componente, o que mantém `App.tsx` legível como um índice da página.
 - **Tokens no Tailwind.** Cores e fontes vivem em `tailwind.config.js` (`brand.ink`, `brand.paper`, `brand.signal`), não espalhadas em classes arbitrárias.
 
@@ -94,16 +96,17 @@ src/
 
 ## Executando localmente
 
-**Pré-requisitos:** Node.js 18+ e npm.
+**Toolchain fixada e verificada em R1:** Node.js 24.16.0 e npm 11.13.0, com instalação limpa pelo lock. Se o npm do sistema for diferente, use `npm exec --package=npm@11.13.0 -- npm <comando>` sem alterar a instalação global.
 
 ```bash
 git clone <url-do-repositorio>
 cd eperform-ct
-npm install
-npm run dev
+npm ci --ignore-scripts
+npm run build
+npm run serve:build
 ```
 
-A aplicação sobe em `http://localhost:3000`.
+A validação serve somente `dist/` em `http://127.0.0.1:4173`. Enquanto R-03 estiver aberto, utilize esse servidor estático para inspeção; não exponha os servidores Vite de desenvolvimento/preview.
 
 ### Scripts disponíveis
 
@@ -114,6 +117,13 @@ A aplicação sobe em `http://localhost:3000`.
 | `npm run preview` | Serve o build de produção localmente |
 | `npm run lint` | ESLint (`--max-warnings 0`) |
 | `npm run typecheck` | Checagem de tipos sem emitir arquivos |
+| `npm run check:toolchain` | Verifica Node/npm efetivos |
+| `npm run test:infra` | Testa fronteira do servidor e critérios da baseline |
+| `npm test` | Regressão Playwright mobile/desktop sobre build; há seis falhas conhecidas de foco |
+| `npm run measure` | Capturas em cinco larguras e três Lighthouse por perfil; meta Performance ≥95 |
+| `npm run serve:build` | Servidor estático local restrito ao build, com gzip |
+
+Para os testes/medições, instale o navegador com `npm exec -- playwright install chromium` e gere o build antes. Execute teste e medição sequencialmente; ambos gerenciam seu próprio servidor. Consulte resultados e limitações nas [evidências R1](docs/evidence/R1/README.md).
 
 ---
 
@@ -128,7 +138,7 @@ O script roda `tsc` **antes** do `vite build`: um erro de tipo quebra o build, o
 Para validar o resultado antes de publicar:
 
 ```bash
-npm run preview
+npm run serve:build
 ```
 
 ---
@@ -210,7 +220,7 @@ O que este projeto demonstra tecnicamente:
 
 ## Licença
 
-Este repositório ainda não define uma licença. Ver a recomendação em [`docs/repository-cleanup-report.md`](docs/repository-cleanup-report.md).
+Este repositório contém a licença [MIT](LICENSE). A recomendação de adicionar uma licença em `docs/repository-cleanup-report.md` é histórica e já foi atendida.
 
 ---
 

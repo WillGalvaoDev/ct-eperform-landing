@@ -16,7 +16,9 @@ export const Team: React.FC = () => {
             <div className="relative crosshair-corner border border-slate-300 bg-slate-900 text-white shadow-elevated group">
               <img
                 src={leader.image}
-                alt={leader.name}
+                srcSet={`${leader.image.replace('1280', '640')} 640w, ${leader.image} 1280w`}
+                sizes="(min-width: 1024px) 42vw, 100vw"
+                alt="Pessoa junto a equipamento de treino"
                 loading="lazy"
                 width="800"
                 height="1000"
@@ -25,18 +27,18 @@ export const Team: React.FC = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-brand-ink via-transparent to-transparent"></div>
               
               <div className="absolute top-4 right-4 px-3 py-1 bg-brand-ink text-brand-signal text-xs font-mono font-bold uppercase">
-                HEAD COACH / CREF
+                PREPARAÇÃO FÍSICA
               </div>
 
               <div className="absolute bottom-6 left-6 right-6 p-4 bg-brand-ink/95 border border-slate-800 space-y-1 font-mono">
                 <span className="text-[10px] text-brand-signal font-bold uppercase tracking-widest block">
-                  LIDERANÇA TÉCNICA
+                  TREINAMENTO DE FORÇA
                 </span>
                 <h3 className="text-xl font-display font-bold uppercase text-white">
-                  {leader.name}
+                  Técnica e acompanhamento
                 </h3>
                 <p className="text-xs text-slate-400 font-sans">
-                  Idealizador da Metodologia CT E Perform
+                  Imagem ilustrativa
                 </p>
               </div>
             </div>
@@ -45,11 +47,11 @@ export const Team: React.FC = () => {
           {/* Leader Info Column */}
           <div className="lg:col-span-7 space-y-6">
             <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-              LIDERANÇA TÉCNICA E RESPONSABILIDADE
+              EQUIPE
             </span>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
-              Supervisão de Quem <span className="text-emerald-700">Entende de Performance</span>
+              Quem conduz <span className="text-emerald-700">seu treinamento</span>
             </h2>
 
             <p className="text-slate-700 font-sans leading-relaxed text-base sm:text-lg">
@@ -59,7 +61,7 @@ export const Team: React.FC = () => {
             {/* Specialties Matrix */}
             <div className="space-y-3 pt-2">
               <h3 className="text-xs font-mono font-bold text-slate-900 uppercase tracking-wider">
-                ÁREAS DE DOMÍNIO TÉCNICO:
+                ÁREAS DE ATUAÇÃO
               </h3>
               <div className="flex flex-wrap gap-2.5 font-mono">
                 {leader.specialties.map((spec, idx) => (
@@ -72,16 +74,6 @@ export const Team: React.FC = () => {
                   </span>
                 ))}
               </div>
-            </div>
-
-            {/* Quote Technical Statement */}
-            <div className="p-6 bg-white border-l-4 border-emerald-700 border border-slate-200 space-y-2">
-              <p className="text-sm font-sans italic text-slate-800 leading-relaxed">
-                "Não prescrevemos exercícios por moda. Cada movimento deve ter um propósito claro de ganhos funcionais e proteção articular para a sua rotina."
-              </p>
-              <p className="text-xs font-mono font-bold text-emerald-800 uppercase">
-                — Eduardo Junior, Head Coach & Fundador
-              </p>
             </div>
 
             {/* Contact Action */}

@@ -2,6 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer components {
+  .redesign-section { @apply relative py-16 lg:py-24; }
+  .redesign-container { @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8; }
+  .redesign-heading { @apply font-display font-extrabold italic tracking-tight text-brand-forest text-3xl sm:text-4xl lg:text-5xl; line-height: 1.08; }
+  .redesign-intro { @apply text-base leading-relaxed text-slate-700; }
+  .redesign-kicker { @apply text-sm font-semibold uppercase tracking-[0.16em] text-emerald-800; }
+  .redesign-card { @apply rounded-2xl border border-brand-border bg-white shadow-subtle; }
+  .redesign-button { @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-brand-signal px-5 py-3 text-sm font-bold text-brand-ink transition-colors hover:bg-lime-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700; }
+  .redesign-pill { @apply inline-flex items-center gap-2 rounded-full border px-3 py-1 text-sm font-medium; }
+  .redesign-wave { background-image: radial-gradient(ellipse at 110% 110%, transparent 55%, rgba(145,190,40,.3) 55.1%, transparent 55.4%, transparent 60%, rgba(145,190,40,.25) 60.1%, transparent 60.4%); }
+}
+
 @layer base {
   html {
     color-scheme: light dark;

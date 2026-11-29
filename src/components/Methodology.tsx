@@ -1,71 +1,54 @@
-import React from 'react';
+import { Activity, Target, Dumbbell, ShieldCheck, type LucideIcon } from 'lucide-react';
 import { PILLARS } from '../data/mockData';
-import { Activity, Target, Dumbbell, ShieldCheck } from 'lucide-react';
 
-export const Methodology: React.FC = () => {
-  const getIcon = (name: string) => {
-    switch (name) {
-      case 'Activity': return <Activity className="w-5 h-5 text-emerald-700" />;
-      case 'Target': return <Target className="w-5 h-5 text-emerald-700" />;
-      case 'Dumbbell': return <Dumbbell className="w-5 h-5 text-emerald-700" />;
-      case 'ShieldCheck': return <ShieldCheck className="w-5 h-5 text-emerald-700" />;
-      default: return <Activity className="w-5 h-5 text-emerald-700" />;
-    }
-  };
+const pillarIcons: Partial<Record<string, LucideIcon>> = {
+  Activity,
+  Target,
+  Dumbbell,
+  ShieldCheck,
+};
 
+export function Methodology() {
   return (
-    <section id="metodologia" className="py-24 lg:py-32 bg-brand-paper relative border-t border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Technical Section Header */}
-        <div className="max-w-3xl space-y-2 mb-20">
-          <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-            ETAPAS DO TREINAMENTO
-          </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
-            Da avaliação à <span className="text-emerald-700">evolução física</span>
+    <section id="metodologia" aria-labelledby="methodology-heading" className="redesign-section">
+      <div className="redesign-container">
+        <div className="mb-8 grid gap-4 md:mb-10 md:grid-cols-2 md:items-center md:gap-10">
+          <h2 id="methodology-heading" className="redesign-heading text-brand-ink">
+            Da avaliação à <span className="text-emerald-800">evolução física</span>
           </h2>
-          <p className="text-base sm:text-lg text-slate-600 font-sans leading-relaxed">
+          <p className="redesign-intro max-w-lg md:border-l-2 md:border-lime-400 md:pl-6">
             O programa segue quatro etapas que orientam a escolha dos exercícios, a progressão e os períodos de recuperação.
           </p>
         </div>
 
-        {/* 4 Step Scoreboard Process Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {PILLARS.map((pillar, idx) => (
-            <div
-              key={idx}
-              className="p-8 bg-white border border-slate-200 flex flex-col justify-between space-y-6 relative group hover:border-emerald-600 shadow-subtle transition-all duration-300"
-            >
-              {/* Scoreboard Numeral & Icon */}
-              <div className="flex items-center justify-between border-b border-slate-100 pb-4">
-                <span className="text-4xl font-mono font-extrabold text-slate-900 group-hover:text-emerald-700 transition-colors">
-                  {pillar.number}
-                </span>
-                <div className="w-9 h-9 bg-brand-ink text-brand-signal flex items-center justify-center">
-                  {getIcon(pillar.iconName)}
+        <ol role="list" className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:pb-9">
+          {PILLARS.map((pillar, index) => {
+            const Icon = pillarIcons[pillar.iconName] ?? Activity;
+            const first = index === 0;
+
+            return (
+              <li key={pillar.number} className="relative lg:after:absolute lg:after:left-1/2 lg:after:top-full lg:after:h-7 lg:after:w-[calc(100%+1.25rem)] lg:after:rounded-b-[2rem] lg:after:border-b lg:after:border-l lg:after:border-r lg:after:border-lime-400 lg:last:after:hidden">
+                <div className={`redesign-card h-full border px-5 pb-6 pt-5 sm:px-6 ${first ? 'border-emerald-800 bg-gradient-to-br from-brand-forest to-brand-ink text-white' : 'border-brand-border bg-white'}`}>
+                  <div className="mb-5 flex items-center justify-between gap-2">
+                    <span aria-hidden="true" className={`font-display text-4xl font-black italic tabular-nums ${first ? 'text-brand-signal' : 'text-brand-forest'}`}>
+                      {pillar.number}
+                    </span>
+                    <Icon aria-hidden="true" className={`size-8 ${first ? 'text-brand-signal' : 'text-emerald-800'}`} />
+                  </div>
+                  <h3 className="font-display text-xl font-black italic leading-tight">{pillar.title}</h3>
+                  <p className={`mt-2 text-sm font-semibold ${first ? 'text-lime-100' : 'text-emerald-800'}`}>
+                    {pillar.subtitle}
+                  </p>
+                  <p className={`mt-3 text-base leading-relaxed ${first ? 'text-white' : 'text-brand-body'}`}>
+                    {pillar.description}
+                  </p>
                 </div>
-              </div>
-
-              <div className="space-y-2">
-                <span className="text-[10px] font-mono font-bold text-emerald-800 uppercase tracking-widest block">
-                  ETAPA {pillar.number}
-                </span>
-                <h3 className="text-xl font-display uppercase font-bold text-slate-900 leading-tight">
-                  {pillar.title}
-                </h3>
-                <p className="text-xs font-mono text-slate-500">
-                  {pillar.subtitle}
-                </p>
-                <p className="text-sm font-sans text-slate-600 leading-relaxed pt-2">
-                  {pillar.description}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-
+                <span aria-hidden="true" className="absolute -bottom-2 left-1/2 z-10 hidden size-3.5 -translate-x-1/2 rounded-full border-2 border-brand-forest bg-brand-signal ring-2 ring-white lg:block" />
+              </li>
+            );
+          })}
+        </ol>
       </div>
     </section>
   );
-};
+}

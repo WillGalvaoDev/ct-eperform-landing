@@ -2,6 +2,8 @@
 
 ## Comece aqui
 
+Etapa vigente: [R7 — redesign](docs/tasks/R7.md), autorizada pelo usuário após R6. As referências fornecidas substituem a direção anterior nas seções afetadas; preservam-se mídia existente, hero e gates. Leia também este contrato na retomada.
+
 1. Leia [estado e retomada](docs/project-state.md), [produto](PRODUCT.md) e [governança](docs/agent-governance.md). Consulte os documentos de design apenas para o escopo afetado.
 2. Confira `git status --short`, branch, HEAD e diff antes de agir. Preserve alterações preexistentes; não sobrescreva trabalho de outra sessão.
 3. O usuário autorizou em 2026-11-28 a **pré-etapa de mídia/copy e a sequência R2–R6 até conclusão**, incluindo integração/publicação no host existente. Siga o [contrato vigente](docs/tasks/R2-R6.md); prossiga autonomamente e consulte somente mudança de escopo. O [contrato R1](docs/tasks/R1.md) permanece histórico. Autorização não dispensa gates nem auditoria.

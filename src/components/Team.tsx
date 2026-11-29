@@ -1,98 +1,68 @@
 import React from 'react';
 import { TEAM, CLIENT_INFO } from '../data/mockData';
-import { ShieldCheck, MessageSquare } from 'lucide-react';
+import { ArrowRight, MessageSquare, ShieldCheck } from 'lucide-react';
 
 export const Team: React.FC = () => {
   const leader = TEAM[0];
 
   return (
-    <section id="equipe" className="py-24 lg:py-32 bg-brand-paper relative border-t border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          
-          {/* Leader Photo Column with Calibration Crosshairs */}
-          <div className="lg:col-span-5">
-            <div className="relative crosshair-corner border border-slate-300 bg-slate-900 text-white shadow-elevated group">
+    <section id="equipe" className="redesign-section">
+      <div className="redesign-container">
+        <div className="grid overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-950 to-brand-ink text-white shadow-elevated md:grid-cols-[4fr_5fr] md:items-stretch">
+          <figure className="relative min-h-72 overflow-hidden bg-brand-signal pb-1 md:min-h-0 md:[clip-path:polygon(0_0,100%_0,82%_100%,0_100%)]">
+            <div className="absolute inset-x-0 bottom-1 top-0 md:[clip-path:polygon(0_0,99%_0,81%_100%,0_100%)]">
               <img
                 src={leader.image}
                 srcSet={`${leader.image.replace('1280', '640')} 640w, ${leader.image} 1280w`}
-                sizes="(min-width: 1024px) 42vw, 100vw"
+                sizes="(min-width: 768px) 45vw, 100vw"
                 alt="Pessoa junto a equipamento de treino"
                 loading="lazy"
-                width="800"
-                height="1000"
-                className="w-full h-[400px] sm:h-[480px] object-cover object-top group-hover:scale-105 transition-transform duration-700 opacity-95 grayscale-[10%]"
+                width={800}
+                height={1000}
+                className="h-full w-full object-cover object-top"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-brand-ink via-transparent to-transparent"></div>
-              
-              <div className="absolute top-4 right-4 px-3 py-1 bg-brand-ink text-brand-signal text-xs font-mono font-bold uppercase">
-                PREPARAÇÃO FÍSICA
-              </div>
-
-              <div className="absolute bottom-6 left-6 right-6 p-4 bg-brand-ink/95 border border-slate-800 space-y-1 font-mono">
-                <span className="text-[10px] text-brand-signal font-bold uppercase tracking-widest block">
-                  TREINAMENTO DE FORÇA
-                </span>
-                <h3 className="text-xl font-display font-bold uppercase text-white">
-                  Técnica e acompanhamento
-                </h3>
-                <p className="text-xs text-slate-400 font-sans">
-                  Imagem ilustrativa
-                </p>
-              </div>
+              <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-brand-ink/65 via-transparent to-transparent" />
             </div>
-          </div>
+            <figcaption className="absolute bottom-4 left-4 rounded-lg bg-brand-ink px-3 py-1.5 text-xs text-white md:bottom-5 md:left-5">
+              Imagem ilustrativa
+            </figcaption>
+          </figure>
 
-          {/* Leader Info Column */}
-          <div className="lg:col-span-7 space-y-6">
-            <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-              EQUIPE
-            </span>
-
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
-              Quem conduz <span className="text-emerald-700">seu treinamento</span>
+          <div className="space-y-5 p-6 sm:p-8 md:py-10 md:pl-0 md:pr-7 lg:py-12 lg:pr-10">
+            <p className="redesign-kicker text-brand-signal">Equipe</p>
+            <h2 className="redesign-heading text-white">
+              Quem conduz <span className="block text-brand-signal">seu treinamento</span>
             </h2>
-
-            <p className="text-slate-700 font-sans leading-relaxed text-base sm:text-lg">
+            <p className="max-w-xl text-base leading-relaxed text-emerald-50">
               {leader.bio}
             </p>
 
-            {/* Specialties Matrix */}
-            <div className="space-y-3 pt-2">
-              <h3 className="text-xs font-mono font-bold text-slate-900 uppercase tracking-wider">
-                ÁREAS DE ATUAÇÃO
+            <div className="space-y-3">
+              <h3 className="redesign-kicker text-brand-signal">
+                Áreas de atuação
               </h3>
-              <div className="flex flex-wrap gap-2.5 font-mono">
-                {leader.specialties.map((spec, idx) => (
-                  <span
-                    key={idx}
-                    className="px-3 py-1.5 bg-white border border-slate-300 text-xs font-bold text-slate-800 flex items-center gap-1.5"
-                  >
-                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-700" />
+              <ul className="flex flex-wrap gap-2">
+                {leader.specialties.map((spec) => (
+                  <li key={spec} className="redesign-pill gap-1.5 border-white/40 bg-white/5 text-white">
+                    <ShieldCheck aria-hidden="true" className="h-4 w-4 shrink-0 text-brand-signal" />
                     <span>{spec}</span>
-                  </span>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
 
-            {/* Contact Action */}
-            <div className="pt-4 font-mono">
-              <a
-                href={CLIENT_INFO.whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3.5 bg-brand-ink text-brand-signal hover:bg-slate-900 text-xs font-bold uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px] transition-all border-b-2 border-brand-signal"
-              >
-                <MessageSquare className="w-4 h-4" />
-                <span>Conversar com a Equipe no WhatsApp</span>
-              </a>
-            </div>
-
+            <a
+              href={CLIENT_INFO.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="redesign-button px-4 py-2.5 focus-visible:outline-white"
+            >
+              <MessageSquare aria-hidden="true" className="h-4 w-4 shrink-0" />
+              <span>Conversar com a Equipe no WhatsApp</span>
+              <ArrowRight aria-hidden="true" className="h-4 w-4 shrink-0" />
+            </a>
           </div>
-
         </div>
-
       </div>
     </section>
   );

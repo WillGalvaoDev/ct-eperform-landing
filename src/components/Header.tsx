@@ -29,7 +29,7 @@ export const Header: React.FC = () => {
     { name: 'MODALIDADES', href: '#servicos' },
     { name: 'ESTRUTURA', href: '#estrutura' },
     { name: 'EQUIPE', href: '#equipe' },
-    { name: 'CONTATO & FAQ', href: '#contato' },
+    { name: 'CONTATO', href: '#contato' },
   ];
 
   return (

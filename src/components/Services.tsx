@@ -70,103 +70,79 @@ export const Services: React.FC = () => {
   }, [selectedService]);
 
   return (
-    <section id="servicos" className="py-24 lg:py-32 bg-brand-paper relative border-t border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Section Header */}
-        <div className="max-w-3xl space-y-2 mb-16">
-          <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-            MODALIDADES DE TREINO
-          </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
-            Programas de <span className="text-emerald-700">preparação física</span>
+    <section id="servicos" className="redesign-section border-t border-brand-border">
+      <div className="redesign-container">
+        <div className="mb-8 grid gap-4 md:mb-12 md:grid-cols-2 md:items-center md:gap-12">
+          <h2 className="redesign-heading text-slate-950">
+            Programas de <span className="block text-emerald-800">preparação física</span>
           </h2>
-          <p className="text-base sm:text-lg font-sans text-slate-600 leading-relaxed">
+          <p className="redesign-intro max-w-md md:border-l-2 md:border-lime-500 md:pl-6">
             Conheça as modalidades e as capacidades trabalhadas em cada programa.
           </p>
         </div>
 
-        {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {SERVICES.map((service) => (
-            <div
-              key={service.id}
-              className="bg-white border border-slate-200 overflow-hidden flex flex-col justify-between shadow-subtle hover:border-emerald-600 transition-all duration-300 group"
-            >
-              {/* Card Thumbnail with Technical Tag */}
-              <div className="relative h-60 overflow-hidden bg-slate-900">
+            <article key={service.id} className="redesign-card group flex flex-col overflow-hidden bg-white">
+              <div className="relative aspect-[16/9] overflow-hidden bg-brand-ink">
                 <img
                   src={service.image}
-                    srcSet={`${service.image?.replace("1280", "640")} 640w, ${service.image} 1280w`}
-                    sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  srcSet={service.image ? `${service.image.replace('1280', '640')} 640w, ${service.image} 1280w` : undefined}
+                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                   alt={service.title}
                   loading="lazy"
-                  width="800"
-                  height="500"
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-90 grayscale-[15%]"
+                  width={800}
+                  height={500}
+                  className="h-full w-full object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-brand-ink via-transparent to-transparent"></div>
-                
-                {/* Technical Tag Label */}
-                {service.badge && (
-                  <div className="absolute top-4 left-4 px-2.5 py-1 bg-brand-ink border border-slate-700 text-brand-signal text-[11px] font-mono font-bold uppercase tracking-wider">
-                    {service.badge}
-                  </div>
-                )}
-                
-                <div className="absolute bottom-3 left-4 right-4">
-                  <span className="text-[11px] font-mono font-bold text-emerald-400 uppercase tracking-widest block">
-                    {service.category}
-                  </span>
-                </div>
+                <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-brand-ink/85 via-transparent to-transparent" />
+                <span className="absolute bottom-3 left-3 max-w-[calc(100%-1.5rem)] rounded-lg bg-brand-ink px-3 py-1.5 font-mono text-xs font-bold uppercase text-brand-signal">
+                  {service.category}
+                </span>
               </div>
 
-              {/* Card Content */}
-              <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
-                <div className="space-y-2">
-                  <h3 className="text-xl font-display uppercase font-bold text-slate-900 group-hover:text-emerald-800 transition-colors leading-snug">
-                    {service.title}
-                  </h3>
-                  <p className="text-sm font-sans text-slate-600 leading-relaxed">
-                    {service.shortDescription}
-                  </p>
-                </div>
+              <div className="flex flex-1 flex-col px-5 pb-4 pt-5 lg:px-6">
+                <h3 className="font-display text-xl font-bold leading-tight tracking-tight text-slate-950 lg:text-2xl">
+                  {service.title}
+                </h3>
+                <p className="mt-3 text-base leading-relaxed text-slate-700">
+                  {service.shortDescription}
+                </p>
 
-                {/* Key Benefits Preview */}
-                <div className="space-y-2 pt-3 border-t border-slate-100 font-sans">
-                  {service.benefits.slice(0, 2).map((benefit, idx) => (
-                    <div key={idx} className="flex items-center gap-2 text-xs text-slate-700 font-medium">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
-                      <span className="line-clamp-1">{benefit}</span>
-                    </div>
+                <ul className="mt-4 flex-1 space-y-2 text-sm font-medium text-slate-800">
+                  {service.benefits.slice(0, 2).map((benefit) => (
+                    <li key={benefit} className="flex items-start gap-2">
+                      <CheckCircle2 aria-hidden="true" className="mt-px h-4 w-4 shrink-0 text-emerald-700" />
+                      <span>{benefit}</span>
+                    </li>
                   ))}
-                </div>
+                </ul>
 
-                {/* Actions */}
-                <div className="pt-4 flex items-center justify-between gap-3 border-t border-slate-100 font-mono">
+                <div className="mt-5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
                   <button
+                    type="button"
                     onClick={(event) => {
                       triggerRef.current = event.currentTarget;
                       setSelectedService(service);
                     }}
-                    className="text-xs font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px] flex items-center"
+                    className="inline-flex min-h-11 items-center py-2 font-mono text-sm font-bold uppercase text-slate-950 underline decoration-slate-400 underline-offset-4 hover:text-emerald-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
                   >
-                    VER DETALHES
+                    Ver detalhes
                   </button>
 
                   <a
                     href={CLIENT_INFO.whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3.5 py-2.5 bg-brand-ink text-brand-signal hover:bg-slate-900 font-bold text-xs uppercase tracking-wider transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 min-h-[44px]"
+                    className="redesign-button min-h-11 px-4 py-2 uppercase"
                   >
-                    <span>AGENDAR</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
+                    <span>Agendar</span>
+                    <ArrowRight aria-hidden="true" className="h-4 w-4" />
                   </a>
                 </div>
               </div>
 
-            </div>
+            </article>
           ))}
         </div>
 
@@ -185,7 +161,7 @@ export const Services: React.FC = () => {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-2xl bg-white border border-slate-300 space-y-6 p-6 sm:p-8 max-h-[90vh] overflow-y-auto shadow-elevated"
+            className="redesign-card relative max-h-[90vh] w-full max-w-2xl space-y-6 overflow-y-auto p-6 shadow-elevated sm:p-8"
           >
             
             <button
@@ -205,7 +181,7 @@ export const Services: React.FC = () => {
               </h3>
             </div>
 
-            <p className="text-sm sm:text-base font-sans text-slate-700 leading-relaxed">
+            <p className="text-base leading-relaxed text-slate-700">
               {selectedService.fullDescription}
             </p>
 
@@ -213,7 +189,7 @@ export const Services: React.FC = () => {
               <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wider">
                 PÚBLICO RECOMENDADO:
               </h4>
-              <p className="text-xs font-sans text-slate-700 font-medium">
+              <p className="font-sans text-base font-medium text-slate-700">
                 {selectedService.targetAudience}
               </p>
             </div>
@@ -224,7 +200,7 @@ export const Services: React.FC = () => {
               </h4>
               <div className="space-y-2 font-sans">
                 {selectedService.benefits.map((benefit, idx) => (
-                  <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
+                  <div key={idx} className="flex items-start gap-2.5 text-base text-slate-700">
                     <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
                     <span>{benefit}</span>
                   </div>

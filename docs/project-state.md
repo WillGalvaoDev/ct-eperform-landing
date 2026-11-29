@@ -89,7 +89,7 @@ O índice e README passam a apontar o estado atual; informações de licença, c
 
 **Encaminhamento histórico ao fechar R1:** foco, dependências, visual e operação aguardavam autorização. Essa restrição foi superada pela autorização R2–R6 abaixo; as falhas de R1 permanecem evidência de partida.
 
-## Continuidade atual — entrega publicada
+## Continuidade da entrega R2–R6 — publicada
 
 Produto integrado pela [PR #1](https://github.com/WillGalvaoDev/ct-eperform-landing/pull/1), merge `49c7043576f7b3d2bba7e06a4d3b62f72af0b181`. Fonte funcional `40ac87d`; `ee172f5` corrige a execução Linux do Lighthouse sem modificar o produto. Baseline comercial segura: deployment `ct-eperform-landing-9bq9lomi4-willgalvao.vercel.app`, alias público https://ct-eperform-landing.vercel.app/. Alterações posteriores de evidência não modificam essa fonte funcional.
 
@@ -118,3 +118,13 @@ Recuperação: alias exclusivo `ct-eperform-recovery-check.vercel.app`, A→B→
 Pendências e riscos residuais: confirmar remoção do alias de ensaio; disponibilidade de Maps/fontes continua dependência externa monitorada; identidade das fotos não verificada e corretamente ilustrativa; métricas de campo dependem de tráfego real. Não há correção de produto conhecida bloqueante. Próxima ação após confirmação: remover apenas o alias de ensaio pelo comando autorizado pelo CLI e registrar a limpeza.
 
 Continuidade Git: fonte/evidências integradas por PR, sem reescrever histórico. A tarefa preexistente `docs/task-remove-section-numbering-and-navbar-location.md` permanece intacta e não rastreada (SHA256 `31F4AB8522CD589D1679C42D98C598F580738036CC89FBCAB0FA3CD395469E07`). O fechamento documental pode avançar HEAD sem alterar a versão funcional acima. Não incluir credenciais, cookies, `.env.local` ou `.vercel` em commits.
+
+## Continuidade atual — R7 em execução após recuperação de energia
+
+Base `6ccd019e8048202cf34cf09dfdccc517a7a6fea7`, branch `codex/redesign-r7`. A solicitação mais recente autoriza redesign pelas cinco referências de Downloads, remoção de Parâmetros de avaliação e Informações práticas, manutenção das fotos atuais e placeholders Pexels nos novos espaços. [Contrato e verificações R7](tasks/R7.md).
+
+Integridade em 2026-11-29: Git fsck exit 0, nenhum objeto corrompido ou lock encontrado; blob solto não indica corrupção. Typecheck e quatro testes de infraestrutura aprovados. Testes R7 não commitados recuperados; arquivo preexistente preservado com hash inalterado. Nenhuma mudança R7 publicada. Os resultados R6 acima não validam o novo diff.
+
+Próxima ação: concluir integração dos layouts e mídia, executar regressão/medição nas cinco larguras e auditorias independentes, depois CI/publicação conforme autorização vigente. Aceite R7 ainda pendente. Limpeza do alias temporário R6 permanece aguardando a confirmação humana específica já solicitada; não tentar contornar o bloqueio do CLI.
+
+Atualização R7: redesign integrado localmente e auditado; 34 E2E PASS, toolchain/typecheck/lint/infra/build PASS, audit zero. Medição integral PASS em cinco larguras; medianas Lighthouse 100/100 performance/acessibilidade mobile e desktop. Foto anterior preservada em cada seção mantida; seis placeholders locais novos. Correção auditada da medição rola explicitamente até o mapa lazy antes de verificar seus controles/tiles. Próxima ação: commit/PR, CI protegida e publicação no host existente. Evidência: `evidence/R7/verification.md` e `evidence/R7/local-baseline.json`.

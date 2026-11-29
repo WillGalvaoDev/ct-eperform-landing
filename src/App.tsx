@@ -5,11 +5,9 @@ import { BrandPositioning } from './components/BrandPositioning';
 import { TargetAudience } from './components/TargetAudience';
 import { Methodology } from './components/Methodology';
 import { Services } from './components/Services';
-import { Technology } from './components/Technology';
 import { FacilityGallery } from './components/FacilityGallery';
 import { Team } from './components/Team';
 import { SocialProofLocation } from './components/SocialProofLocation';
-import { FAQ } from './components/FAQ';
 import { CTASection } from './components/CTASection';
 import { Footer } from './components/Footer';
 import { QuickWhatsAppFloat } from './components/QuickWhatsAppFloat';
@@ -25,11 +23,9 @@ export function App() {
         <TargetAudience />
         <Methodology />
         <Services />
-        <Technology />
         <FacilityGallery />
         <Team />
         <SocialProofLocation />
-        <FAQ />
         <CTASection />
       </main>
       <Footer />

@@ -65,3 +65,6 @@ $RECYCLE.BIN/
 .impeccable/hook.cache.json
 .impeccable/live/sessions/
 .impeccable/sketches/
+
+.vercel
+.env*

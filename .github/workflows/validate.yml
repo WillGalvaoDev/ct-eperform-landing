@@ -36,7 +36,12 @@ jobs:
       - run: npm test
       - name: Production baseline (preserve failing gates)
         if: ${{ !cancelled() && steps.build.outcome == 'success' }}
-        run: npm run measure
+        # Ubuntu's AppArmor profile permits Chrome's sandbox at this system path.
+        env:
+          CHROME_PATH: /opt/google/chrome/chrome
+        run: |
+          "$CHROME_PATH" --version
+          npm run measure
       - name: Upload diagnostics
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

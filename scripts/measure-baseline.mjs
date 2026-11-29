@@ -9,6 +9,7 @@ import { evaluateBaseline } from './baseline-gates.mjs';
 
 const run = promisify(execFile);
 const output = resolve('artifacts/baseline');
+const lighthouseChromePath = process.env.CHROME_PATH || chromium.executablePath();
 await mkdir(output, { recursive: true });
 const sha = execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 const lockSha256 = createHash('sha256').update(await readFile('package-lock.json')).digest('hex');
@@ -56,6 +57,13 @@ try {
       await section.locator('img').evaluateAll(images => Promise.all(images.map(img => img.decode().catch(() => undefined))));
       if (await section.locator('iframe').count()) {
         await page.frameLocator('iframe').getByText('Abrir no Maps', { exact: true }).waitFor({ timeout: 30_000 });
+        const mapFrame = page.frames().find(frame => frame.url().includes('google.com/maps/embed'));
+        if (!mapFrame) throw new Error('Google Maps frame did not load');
+        await mapFrame.waitForLoadState('networkidle', { timeout: 30_000 });
+        await mapFrame.waitForFunction(() => {
+          const tiles = [...document.images].filter(image => image.src.includes('/maps/vt?'));
+          return tiles.length >= 4 && tiles.every(image => image.complete && image.naturalWidth > 0);
+        });
         await section.locator('iframe').screenshot({ path: `${output}/${width}-map.png` });
       }
     }
@@ -129,7 +137,7 @@ try {
       ];
       try {
         const { stdout, stderr } = await run(process.execPath, args, {
-          env: { ...process.env, CHROME_PATH: chromium.executablePath() }, timeout: 120_000, maxBuffer: 4 * 1024 * 1024,
+          env: { ...process.env, CHROME_PATH: lighthouseChromePath }, timeout: 120_000, maxBuffer: 4 * 1024 * 1024,
         });
         await writeFile(`${output}/${profile}-${iteration}.log.txt`, stdout + stderr);
         const report = JSON.parse(await readFile(reportPath, 'utf8'));
@@ -138,6 +146,7 @@ try {
           lcp: report.audits['largest-contentful-paint'].numericValue,
           cls: report.audits['cumulative-layout-shift'].numericValue,
           tbt: report.audits['total-blocking-time'].numericValue,
+          hostUserAgent: report.environment?.hostUserAgent ?? null,
           runtimeError: report.runtimeError || null,
           failedAudits: Object.entries(report.audits).filter(([, a]) => a.score !== null && a.score < 1).map(([id, a]) => ({ id, title: a.title, score: a.score })),
         };
@@ -160,6 +169,7 @@ try {
   failed = !evaluation.automatedGatesPassed;
   await writeFile(`${output}/summary.json`, JSON.stringify({ date: new Date().toISOString(), sha, lockSha256,
     node: process.version, browserVersion, lighthouse: '13.6.0', url, distManifest, validationManifest, trackedDiffSha256,
+    lighthouseBrowserSource: process.env.CHROME_PATH ? 'CHROME_PATH' : 'Playwright Chromium',
     limitations: 'Local static server with negotiated gzip for text, no field INP. Screenshots DPR1; Lighthouse mobile DPR3. New browser/Lighthouse versions differ from historical report. No prior approved visual golden.',
     observations, runs, medians, ...evaluation }, null, 2));
   console.log(JSON.stringify({ medians, automatedGatesPassed: !failed }));

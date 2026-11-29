@@ -1,0 +1,1053 @@
+{
+  "date": "2026-11-29T16:09:01.842Z",
+  "sha": "a682eec1898fe512ac3b62781974fd131bb0e95c",
+  "lockSha256": "e86e33b2cde6de9e21a8c51f59aa224904717db175ef87c66c6d8b613f808159",
+  "node": "v24.16.0",
+  "browserVersion": "159.0.8154.6",
+  "lighthouse": "13.6.0",
+  "url": "http://127.0.0.1:4173/",
+  "distManifest": [
+    {
+      "path": "dist/assets/index-B8D4O9Jc.css",
+      "sha256": "650aaeb0582e8ebe4970c4c25dd9d04daeb3fe19f78e06955198aca3237bdad4"
+    },
+    {
+      "path": "dist/assets/index-DkqFDQvO.js",
+      "sha256": "c4355728aa50c0e80bb4e3b16f281ab6379c7b3e751c1ce1773e73813273ea21"
+    },
+    {
+      "path": "dist/images/content/facility-1-1280.webp",
+      "sha256": "4bd365ea0243316237918dd163a0b3076631a169f8f7a0ccbe20021247bef541"
+    },
+    {
+      "path": "dist/images/content/facility-1-640.webp",
+      "sha256": "401cb6b873861a6f9e850a828f42921f9c4526c7cfbb0d8915f1e584d680abc3"
+    },
+    {
+      "path": "dist/images/content/facility-2-1280.webp",
+      "sha256": "63f7a4ed56def4e6445a56d1e36834b5ce9652c3bd75c5d5a52ba4f38ba55526"
+    },
+    {
+      "path": "dist/images/content/facility-2-640.webp",
+      "sha256": "119eaea49eaa9bc36bf54a9d8dadcaa55471e819692e449979e5a6e8214fd089"
+    },
+    {
+      "path": "dist/images/content/facility-3-1280.webp",
+      "sha256": "76499c355030217ad7fcd9d1bb2b0e16a6649cc00bef26cbe1ae6a696e823d41"
+    },
+    {
+      "path": "dist/images/content/facility-3-640.webp",
+      "sha256": "b282663912d2475fed551f97e1091aae11980844b201df39c66555b105e0bdca"
+    },
+    {
+      "path": "dist/images/content/hero-poster.webp",
+      "sha256": "fdc9f7a41a803e2f6883b98314cad45814faf17dd6cc06cb4dc844a9668c5ddc"
+    },
+    {
+      "path": "dist/images/content/service-1-1280.webp",
+      "sha256": "8f57dbdcf5821f3a2f8d06c66dad431cddaa97027aa94b4564990fb9c4f8c1ad"
+    },
+    {
+      "path": "dist/images/content/service-1-640.webp",
+      "sha256": "432991d06f53fb640c6b4ee358ace04a4a94fa4357451232c5009f1f00a930b7"
+    },
+    {
+      "path": "dist/images/content/service-2-1280.webp",
+      "sha256": "81ca0b45722d6cb056520124eb53ed0dfacf55cbf009272e37086663a0f1db47"
+    },
+    {
+      "path": "dist/images/content/service-2-640.webp",
+      "sha256": "af38a35d46f3d77766b8ee6ee7db1b23b4e9bd332549bb366678d04159015aae"
+    },
+    {
+      "path": "dist/images/content/service-3-1280.webp",
+      "sha256": "7f904bfe4c6304f46941487a731df4f83767d22082106f1e70f29d83c8025c3a"
+    },
+    {
+      "path": "dist/images/content/service-3-640.webp",
+      "sha256": "55ba8cd106c14591ae9ec7688043f88787c0e8d0bd67a9e5681e92fd367cff56"
+    },
+    {
+      "path": "dist/images/content/service-4-1280.webp",
+      "sha256": "4c5e4add066f7e21c883bdfa5a6b480401e49515358687bb26b9b97e6d28c1f7"
+    },
+    {
+      "path": "dist/images/content/service-4-640.webp",
+      "sha256": "5a4f6d5534fa13d92a1906b479682b33be6e325ef513f99824096d634de42e47"
+    },
+    {
+      "path": "dist/images/content/service-5-1280.webp",
+      "sha256": "532905ec68c94b39153003700d6de83ce9b3aec2c0c65159ee7b6167e1b40110"
+    },
+    {
+      "path": "dist/images/content/service-5-640.webp",
+      "sha256": "93fd47c3e232c82e0916ac060298490ab6fc8435af80371db8a71f79c355bb57"
+    },
+    {
+      "path": "dist/images/content/team-1280.webp",
+      "sha256": "806be3e843b7e4321792b94c3103a72d777348fbfc89977ff76bc65c5d8f448e"
+    },
+    {
+      "path": "dist/images/content/team-640.webp",
+      "sha256": "ac9a756c800db34ea3f3f1a206c0a2ebdf4cbcc48bdcb8e54c29e419be06b651"
+    },
+    {
+      "path": "dist/images/content/technology-1280.webp",
+      "sha256": "443b19154d8f9fe592b10a903cba60c68c91af0e613379b0eb302ab8a275ebb4"
+    },
+    {
+      "path": "dist/images/content/technology-640.webp",
+      "sha256": "394c3dcdfd036923cb22a73b1c2717fe1ef8432d11791197f53ebb6b005f7af1"
+    },
+    {
+      "path": "dist/images/redesign/audience-active.webp",
+      "sha256": "e474e2d4d99652113ccbb9c2e12f4c2a87579a7e9d280f5da11f004a86619b8e"
+    },
+    {
+      "path": "dist/images/redesign/audience-athlete.webp",
+      "sha256": "0b493be1d784149b546121e64a605531d7eda9cda5a7cd431b6c1d292f8fd33d"
+    },
+    {
+      "path": "dist/images/redesign/audience-recovery.webp",
+      "sha256": "590cc73f576d003005c10a5bc660deab68190bf3d36dbd47157866d526a3b312"
+    },
+    {
+      "path": "dist/images/redesign/cta-gym.webp",
+      "sha256": "bae0ff0b3f3fdbe5d9de05a22507e605987b34529051552269536ae2917e56cc"
+    },
+    {
+      "path": "dist/images/redesign/facility-overview.webp",
+      "sha256": "9a58afdced8a8281006329c750a2dd5d5e2fc40b68aaffc4f516ffbe44db3814"
+    },
+    {
+      "path": "dist/images/redesign/kettlebell.webp",
+      "sha256": "20a766725cdced3c6744da89c71e792fbbf73a2494573d11b8f39b7bf16c087e"
+    },
+    {
+      "path": "dist/images/social.jpg",
+      "sha256": "b66ecc5ac5951d7ee8d1780a4e9ff29501faf04b80be82b408578f23949b29dc"
+    },
+    {
+      "path": "dist/images/wellhub-gold-badge.svg",
+      "sha256": "d42b13dcb7d7649f8eae4b36eae50a98c43840457d2210414c1b4e7584d696d1"
+    },
+    {
+      "path": "dist/index.html",
+      "sha256": "8b6f8e5629980768cf177f596565e52fcd05c6d14e270833aac7115b94a19077"
+    },
+    {
+      "path": "dist/robots.txt",
+      "sha256": "51f76bda2f8918dffcb58d47b14391b3c736c484a51743d0b0843c6bc24cda4e"
+    },
+    {
+      "path": "dist/sitemap.xml",
+      "sha256": "7b2f1a18f21fe7e0fa976a2f2a02a22457d2fdf2f0dd9e00325f2425eb1012b5"
+    },
+    {
+      "path": "dist/video/hero.mp4",
+      "sha256": "9cdd36b3609a01200f71648b7bd4fd3edce3108019ff12b0c83c3c4753848769"
+    }
+  ],
+  "validationManifest": [
+    {
+      "path": "scripts/baseline-gates.mjs",
+      "sha256": "e5d28ca631db448163dc53945c5c702153bb9f021da1724df9ab35d86a52f422"
+    },
+    {
+      "path": "scripts/baseline-gates.test.mjs",
+      "sha256": "83c373dc2bcd00869fb37ba7a75c5be6f3bbdf2a217488f90fc75e6ee65c989c"
+    },
+    {
+      "path": "scripts/check-toolchain.mjs",
+      "sha256": "e25ff9cbd209105e38b7153621b6d00ba1313946470750d43cb4ffeed7bfc2a7"
+    },
+    {
+      "path": "scripts/measure-baseline.mjs",
+      "sha256": "ea89fbfcefc53a481255e90c323abbd12a98f6fa7c49d8fa9ccf38dbee6db8fa"
+    },
+    {
+      "path": "scripts/prepare-media.py",
+      "sha256": "748b5691c82656c1589c68f6cfcd1515db349b487bc09a96e355eec0f6913edb"
+    },
+    {
+      "path": "scripts/serve-build.mjs",
+      "sha256": "af9ede9e9ec9e517ec0fbdcdc47196a304df2f8c17323d8b87a3908b1ae692b4"
+    },
+    {
+      "path": "scripts/serve-build.test.mjs",
+      "sha256": "24f0498a3dc8c2c304514625889bae411a6253c55f35c92e630d6cc5aa8c66ea"
+    },
+    {
+      "path": "tests/content.spec.ts",
+      "sha256": "624a26ca5a828bb7375971a8f977363f9404d2069b6c688c54daf3c322a73d4b"
+    },
+    {
+      "path": "tests/landing.spec.ts",
+      "sha256": "27b3ee18c54d6ade9d865c6075071563035c745835a2984601fcf050cd1ab99e"
+    },
+    {
+      "path": "package.json",
+      "sha256": "b992346041640b039989b6d664c1b910edee88d2be923722d71a2a900464315e"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "e86e33b2cde6de9e21a8c51f59aa224904717db175ef87c66c6d8b613f808159"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "ba33a47b4b23081b33064454a5eb554e3772646bc4ae6d69e95f3b4ffd2537b3"
+    },
+    {
+      "path": "tsconfig.tests.json",
+      "sha256": "43c50bff5486a95ad25838fa4ce6fa687042b7439fe82f50a8480346e605f0e4"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "5ec6b76b92763bae9b393da2d1113ff0aea492cd50064be4aa6a07d5acbc7823"
+    }
+  ],
+  "trackedDiffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "lighthouseBrowserSource": "CHROME_PATH",
+  "limitations": "Local static server with negotiated gzip for text, no field INP. Screenshots DPR1; Lighthouse mobile DPR3. New browser/Lighthouse versions differ from historical report. No prior approved visual golden.",
+  "observations": [
+    {
+      "width": 360,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 360,
+          "height": 844
+        },
+        "scrollWidth": 360,
+        "heroHeadingWidth": 328,
+        "heroCTAHeight": 52,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "none",
+        "videoPlaying": true,
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "FORÇA,",
+          "CONDICIONAMENTO",
+          "E",
+          "PREPARAÇÃO",
+          "ESPORTIVA",
+          "AGENDAR",
+          "AVALIAÇÃO"
+        ],
+        "smallTargets": [],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/content/hero-poster.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-athlete.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-active.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-recovery.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-4-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-5-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/facility-overview.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/team-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/cta-gym.webp",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "none",
+        "videoCount": 0
+      }
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "heroHeadingWidth": 358,
+        "heroCTAHeight": 52,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "none",
+        "videoPlaying": true,
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "FORÇA,",
+          "CONDICIONAMENTO",
+          "E",
+          "PREPARAÇÃO",
+          "ESPORTIVA",
+          "AGENDAR",
+          "AVALIAÇÃO"
+        ],
+        "smallTargets": [],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/content/hero-poster.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-athlete.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-active.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-recovery.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-4-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-5-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/facility-overview.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/team-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/cta-gym.webp",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "none",
+        "videoCount": 0
+      }
+    },
+    {
+      "width": 768,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 900
+        },
+        "scrollWidth": 768,
+        "heroHeadingWidth": 720,
+        "heroCTAHeight": 52,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "none",
+        "videoPlaying": true,
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "FORÇA,",
+          "CONDICIONAMENTO",
+          "E",
+          "PREPARAÇÃO",
+          "ESPORTIVA",
+          "AGENDAR",
+          "AVALIAÇÃO"
+        ],
+        "smallTargets": [],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/content/hero-poster.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-athlete.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-active.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-recovery.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-4-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-5-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/facility-overview.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/team-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/cta-gym.webp",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "none",
+        "videoCount": 0
+      }
+    },
+    {
+      "width": 1024,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 900
+        },
+        "scrollWidth": 1024,
+        "heroHeadingWidth": 960,
+        "heroCTAHeight": 52,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "none",
+        "videoPlaying": true,
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "FORÇA,",
+          "CONDICIONAMENTO",
+          "E",
+          "PREPARAÇÃO",
+          "ESPORTIVA",
+          "AGENDAR",
+          "AVALIAÇÃO"
+        ],
+        "smallTargets": [],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/content/hero-poster.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-athlete.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-active.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-recovery.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-4-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-5-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/facility-overview.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/team-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/cta-gym.webp",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "none",
+        "videoCount": 0
+      }
+    },
+    {
+      "width": 1440,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "heroHeadingWidth": 1216,
+        "heroCTAHeight": 52,
+        "heroLinkCount": 1,
+        "normalImageAnimation": "none",
+        "videoPlaying": true,
+        "heroImageCoversSection": true,
+        "firstViewportWords": [
+          "E",
+          "CT",
+          "E",
+          "PERFORM",
+          "Campinas",
+          "SP",
+          "A",
+          "CIÊNCIA",
+          "DO",
+          "MOVIMENTO",
+          "FORÇA,",
+          "CONDICIONAMENTO",
+          "E",
+          "PREPARAÇÃO",
+          "ESPORTIVA",
+          "AGENDAR",
+          "AVALIAÇÃO"
+        ],
+        "smallTargets": [],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/content/hero-poster.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-athlete.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-active.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/audience-recovery.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-4-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/service-5-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/facility-overview.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-1-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-2-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/facility-3-640.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/content/team-1280.webp",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/wellhub-gold-badge.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/redesign/cta-gym.webp",
+            "loaded": true
+          }
+        ]
+      },
+      "reducedMotion": {
+        "headingOpacity": "1",
+        "imageAnimation": "none",
+        "imageTransform": "none",
+        "videoCount": 0
+      }
+    }
+  ],
+  "runs": [
+    {
+      "profile": "mobile",
+      "iteration": 1,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 1437.8822,
+      "cls": 0,
+      "tbt": 55.5,
+      "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.97
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.83
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.99
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "iteration": 2,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 1294.1127999999999,
+      "cls": 0,
+      "tbt": 19,
+      "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.98
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.98
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.99
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "iteration": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 1289.7174,
+      "cls": 0,
+      "tbt": 16,
+      "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.98
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.98
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.99
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "iteration": 1,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 351.6184,
+      "cls": 0,
+      "tbt": 0,
+      "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "iteration": 2,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 350.992,
+      "cls": 0,
+      "tbt": 0,
+      "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "iteration": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 350.2626,
+      "cls": 0,
+      "tbt": 0,
+      "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "runtimeError": null,
+      "failedAudits": [
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0.5
+        }
+      ]
+    }
+  ],
+  "medians": {
+    "mobile": {
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 1294.1127999999999,
+      "cls": 0,
+      "tbt": 19
+    },
+    "desktop": {
+      "performance": 100,
+      "accessibility": 100,
+      "lcp": 350.992,
+      "cls": 0,
+      "tbt": 0
+    }
+  },
+  "automatedGatesPassed": true,
+  "failures": [],
+  "manualVisualReviewRequired": true
+}

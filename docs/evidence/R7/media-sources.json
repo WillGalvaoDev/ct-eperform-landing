@@ -1,0 +1,80 @@
+[
+  {
+    "asset": "public/images/redesign/audience-athlete.webp",
+    "author": "Thomas Ronveaux",
+    "source": "https://www.pexels.com/photo/a-man-running-13159250/",
+    "download": "https://images.pexels.com/photos/13159250/pexels-photo-13159250.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "usage": "Illustrative placeholder; no identity or endorsement claimed",
+    "sourceSha256": "dc2dde59823e3bc5ce1dc4abddbdbba7a086f04c7c35d6e04e302e4709d0b4de",
+    "assetSha256": "0b493be1d784149b546121e64a605531d7eda9cda5a7cd431b6c1d292f8fd33d",
+    "width": 845,
+    "height": 1200,
+    "bytes": 58540
+  },
+  {
+    "asset": "public/images/redesign/audience-active.webp",
+    "author": "Wendell Stoyer",
+    "source": "https://www.pexels.com/photo/focused-female-athlete-preparing-for-workout-in-gym-31983581/",
+    "download": "https://images.pexels.com/photos/31983581/pexels-photo-31983581.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "usage": "Illustrative placeholder; no identity or endorsement claimed",
+    "sourceSha256": "df633c2ce8eb6ee755561055a63602bde45dcd9816683f81ab07264d136740c9",
+    "assetSha256": "e474e2d4d99652113ccbb9c2e12f4c2a87579a7e9d280f5da11f004a86619b8e",
+    "width": 901,
+    "height": 1200,
+    "bytes": 33826
+  },
+  {
+    "asset": "public/images/redesign/audience-recovery.webp",
+    "author": "Funkcines Terapijos Centras",
+    "source": "https://www.pexels.com/photo/physiotherapist-massaging-knee-20860607/",
+    "download": "https://images.pexels.com/photos/20860607/pexels-photo-20860607.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "usage": "Illustrative placeholder; no identity or endorsement claimed",
+    "sourceSha256": "04d9899505d53587f25c372d631fa8f5dfedcb720e097669bccc5703eabe4b45",
+    "assetSha256": "590cc73f576d003005c10a5bc660deab68190bf3d36dbd47157866d526a3b312",
+    "width": 1000,
+    "height": 667,
+    "bytes": 23872
+  },
+  {
+    "asset": "public/images/redesign/kettlebell.webp",
+    "author": "Daniel Liu",
+    "source": "https://www.pexels.com/photo/kettlebell-in-gym-19494977/",
+    "download": "https://images.pexels.com/photos/19494977/pexels-photo-19494977.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "usage": "Illustrative placeholder; no identity or endorsement claimed",
+    "sourceSha256": "957f1305766e19c9f6cde8a9108d2c1145f465d76c7fc0ef07438597c9cf6dab",
+    "assetSha256": "20a766725cdced3c6744da89c71e792fbbf73a2494573d11b8f39b7bf16c087e",
+    "width": 1000,
+    "height": 667,
+    "bytes": 29962
+  },
+  {
+    "asset": "public/images/redesign/facility-overview.webp",
+    "author": "TUBARONES PHOTOGRAPHY",
+    "source": "https://www.pexels.com/photo/equipments-inside-the-gym-9545909/",
+    "download": "https://images.pexels.com/photos/9545909/pexels-photo-9545909.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "usage": "Illustrative placeholder; no identity or endorsement claimed",
+    "sourceSha256": "976f7c2a3e2c8bc3aee9628bdeca4f1962db59bba79053223d42ce367aec5152",
+    "assetSha256": "9a58afdced8a8281006329c750a2dd5d5e2fc40b68aaffc4f516ffbe44db3814",
+    "width": 1000,
+    "height": 667,
+    "bytes": 72326
+  },
+  {
+    "asset": "public/images/redesign/cta-gym.webp",
+    "author": "Eyecon Design",
+    "source": "https://www.pexels.com/photo/an-empty-gym-17211446/",
+    "download": "https://images.pexels.com/photos/17211446/pexels-photo-17211446.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "license": "https://www.pexels.com/license/",
+    "usage": "Illustrative placeholder; no identity or endorsement claimed",
+    "sourceSha256": "9719a974fbe1e1793f3794597d19370bea1552ebbb1f131a55527db3faf2e013",
+    "assetSha256": "bae0ff0b3f3fdbe5d9de05a22507e605987b34529051552269536ae2917e56cc",
+    "width": 1600,
+    "height": 960,
+    "bytes": 203296
+  }
+]

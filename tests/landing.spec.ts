@@ -120,34 +120,17 @@ test('links internos apontam para seções com IDs únicos', async ({ page }) =>
   }
 });
 
-test('FAQ abre, alterna e fecha respostas com estado e região acessíveis', async ({ page }) => {
-  const bookingQuestion = 'Como reservo um horário?';
-  const wellhubQuestion = 'Posso utilizar meu plano Wellhub?';
-  const booking = page.getByRole('button', { name: /Como reservo um horário\?/ });
-  const wellhub = page.getByRole('button', { name: /Posso utilizar meu plano Wellhub\?/ });
-  const bookingAnswer = page.getByRole('region', { name: bookingQuestion, exact: true });
-  const wellhubAnswer = page.getByRole('region', { name: wellhubQuestion, exact: true });
+test('R7 remove a seção de parâmetros de avaliação', async ({ page }) => {
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await expect(page.getByText(/^parâmetros de avaliação$/i)).toHaveCount(0);
+  await expect(page.getByRole('heading', { name: /^o que acompanha sua evolução$/i })).toHaveCount(0);
+});
 
-  await expect(booking).toHaveAttribute('aria-expanded', 'true');
-  await expect(bookingAnswer).toBeVisible();
-  await expect(bookingAnswer).toContainText('mediante agendamento');
-  await expect(booking).toHaveAttribute('aria-controls', /\S+/);
-  await expect(bookingAnswer).toHaveAttribute('id', (await booking.getAttribute('aria-controls')) ?? '');
-  await expect(wellhub).toHaveAttribute('aria-expanded', 'false');
-  await expect(wellhubAnswer).toBeHidden();
-
-  await wellhub.press('Enter');
-  await expect(booking).toHaveAttribute('aria-expanded', 'false');
-  await expect(bookingAnswer).toBeHidden();
-  await expect(wellhub).toHaveAttribute('aria-expanded', 'true');
-  await expect(wellhubAnswer).toBeVisible();
-  await expect(wellhubAnswer).toContainText('plano Gold');
-  await expect(wellhub).toHaveAttribute('aria-controls', /\S+/);
-  await expect(wellhubAnswer).toHaveAttribute('id', (await wellhub.getAttribute('aria-controls')) ?? '');
-
-  await wellhub.press('Space');
-  await expect(wellhub).toHaveAttribute('aria-expanded', 'false');
-  await expect(wellhubAnswer).toBeHidden();
+test('R7 remove a seção de informações práticas e o FAQ', async ({ page }) => {
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await expect(page.getByText(/^informações práticas$/i)).toHaveCount(0);
+  await expect(page.getByRole('heading', { name: /^perguntas frequentes$/i })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: /Como reservo um horário|Posso utilizar meu plano Wellhub/i })).toHaveCount(0);
 });
 
 test('modal exibe os detalhes da modalidade e fecha com Escape ou pelo botão', async ({ page }) => {
@@ -234,11 +217,33 @@ test('modal isola o fundo e restaura foco e estado anterior em todas as formas d
 });
 
 test('links de conversão usam o número e os atributos de WhatsApp aprovados', async ({ page }) => {
-  const outlets = page.getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais$/i, includeHidden: true })
+  const outlets = page.getByRole('link', { name: /whatsapp|^agendar(?: avaliação)?$|^saber mais(?: sobre .+)?$/i, includeHidden: true })
     .or(page.locator('a[href*="wa.me" i], a[href*="whatsapp" i]'));
-  await expect(outlets).toHaveCount(17);
+  await expect(outlets.first()).toBeAttached();
   for (const link of await outlets.all()) {
     await expectWhatsAppLink(link);
+  }
+
+  // Conversion must survive in each principal surface, irrespective of added CTAs.
+  const principalSurfaces = [
+    page.getByRole('banner'),
+    page.locator('main > section').filter({ has: page.getByRole('heading', { level: 1 }) }),
+    page.locator('#equipe'),
+    page.locator('#contato'),
+    page.locator('main > section').last(),
+    page.getByRole('contentinfo'),
+  ];
+  for (const surface of principalSurfaces) {
+    const links = surface.locator('a[href*="wa.me"]');
+    await expect(links.first()).toBeAttached();
+  }
+
+  for (const [section, cardCount] of [['#publico', 4], ['#servicos', 5]] as const) {
+    const cards = page.locator(section).getByRole('article');
+    await expect(cards).toHaveCount(cardCount);
+    for (const card of await cards.all()) {
+      await expect(card.locator('a[href*="wa.me"]')).toHaveCount(1);
+    }
   }
 
   const header = page.getByRole('banner');

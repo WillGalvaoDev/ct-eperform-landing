@@ -90,3 +90,47 @@ test('revisão preserva os cinco serviços e os três ambientes e remove relatos
   await expect(page.getByText(/Gabriel Mendonça|Mariana Alencar|Lucas Silveira/i)).toHaveCount(0);
   await expect(page.getByText(/prova social real|relatos de quem treina aqui/i)).toHaveCount(0);
 });
+
+test('R7 preserva exatamente as fotos existentes nas seções que já tinham mídia', async ({ page }) => {
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  const services = Array.from({ length: 5 }, (_, index) => `/images/content/service-${index + 1}-1280.webp`);
+  const facilities = Array.from({ length: 3 }, (_, index) => `/images/content/facility-${index + 1}-1280.webp`);
+  const servicePhotos = page.locator('#servicos img');
+  const facilityPhotos = page.locator('#estrutura img[src^="/images/content/facility-"]');
+  await expect(servicePhotos).toHaveCount(services.length);
+  await expect(facilityPhotos).toHaveCount(facilities.length);
+  expect(await servicePhotos.evaluateAll(images => images.map(image => image.getAttribute('src')))).toEqual(services);
+  expect(await facilityPhotos.evaluateAll(images => images.map(image => image.getAttribute('src')))).toEqual(facilities);
+  await expect(page.locator('#equipe img')).toHaveCount(1);
+  await expect(page.locator('#equipe img')).toHaveAttribute('src', '/images/content/team-1280.webp');
+  const hero = heroSection(page);
+  await expect(hero.locator('img')).toHaveAttribute('src', '/images/content/hero-poster.webp');
+  await expect(hero.locator('video')).toHaveAttribute('poster', '/images/content/hero-poster.webp');
+  await expect(hero.locator('video')).toHaveAttribute('src', '/video/hero.mp4');
+});
+
+test('R7 adiciona imagens ilustrativas locais nos seis novos espaços', async ({ page }) => {
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+
+  const audience = page.locator('#publico');
+  const pictures = [
+    { section: audience, fileName: 'audience-athlete' },
+    { section: audience, fileName: 'audience-active' },
+    { section: audience, fileName: 'audience-recovery' },
+    { section: page.locator('#estrutura'), fileName: 'facility-overview' },
+    { section: page.locator('main > section').last(), fileName: 'cta-gym' },
+  ];
+  const illustrations = page.locator('main img[src^="/images/redesign/"]');
+  await expect(illustrations).toHaveCount(pictures.length);
+  for (const { section, fileName } of pictures) {
+    const illustration = section.locator(`img[src="/images/redesign/${fileName}.webp"]`);
+    await expect(illustration).toHaveCount(1);
+    await expect(illustration).toBeVisible();
+  }
+
+  const backgrounds = page.locator('#posicionamento *');
+  const showsKettlebell = (page.viewportSize()?.width ?? 0) >= 1024;
+  await expect.poll(() => backgrounds.evaluateAll(elements => elements.some(element =>
+    getComputedStyle(element).backgroundImage.includes('/images/redesign/kettlebell.webp'),
+  ))).toBe(showsKettlebell);
+});

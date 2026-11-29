@@ -60,3 +60,7 @@ Confirmed gaps that future work must not paper over:
 ## Accessibility & Inclusion
 
 WCAG AA/AAA contrast, semantic HTML5 landmarks, `aria-expanded`/`aria-label` on interactive elements, and visible focus rings are already implemented (`docs/05-final-report.md`); preserve these standards in future work.
+
+## R7 — mudança visual autorizada
+
+As referências fornecidas em 2026-11-29 orientam o redesign das seções abaixo do hero. Parâmetros de avaliação e Informações práticas/FAQ saem da landing page por solicitação explícita; fatos operacionais seguem presentes no contato. As fotos existentes das seções mantidas continuam em uso. Imagens adicionais são placeholders ilustrativos Pexels locais, registrados em `docs/evidence/R7/media-sources.json`; não identificam clientes, profissionais ou instalações do CT. O rótulo de público Wellhub foi harmonizado para Gold, conforme o plano confirmado neste documento e o selo oficial.

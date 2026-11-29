@@ -1,117 +1,82 @@
-import React from 'react';
-import { Trophy, Activity, HeartPulse, ShieldCheck, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { CLIENT_INFO } from '../data/mockData';
 
-export const TargetAudience: React.FC = () => {
-  const audiences = [
-    {
-      num: "01",
-      title: "Atletas e esportistas",
-      subtitle: "Futebol, lutas e corrida",
-      description: "Para quem precisa desenvolver capacidades físicas exigidas pela sua modalidade e se preparar para treinos e competições.",
-      icon: Trophy,
-      tag: "PREPARAÇÃO ESPORTIVA",
-    },
-    {
-      num: "02",
-      title: "Adultos ativos",
-      subtitle: "Saúde, força e composição corporal",
-      description: "Para quem deseja ganhar força, melhorar o condicionamento ou retomar uma rotina regular de exercícios.",
-      icon: Activity,
-      tag: "APTIDÃO FÍSICA",
-    },
-    {
-      num: "03",
-      title: "Pós-reabilitação",
-      subtitle: "Joelho, coluna, ombro e tornozelo",
-      description: "Para quem recebeu liberação profissional após uma lesão e precisa retomar os exercícios de forma gradual.",
-      icon: HeartPulse,
-      tag: "RETORNO AO TREINO",
-    },
-    {
-      num: "04",
-      title: "Alunos Wellhub Gold+",
-      subtitle: "Acesso pelo Wellhub",
-      description: "Para beneficiários que desejam utilizar seu plano no CT. Consulte a elegibilidade e os horários disponíveis.",
-      icon: ShieldCheck,
-      tag: "BENEFÍCIO CORPORATIVO",
-    },
-  ];
+const audiences = [
+  {
+    title: 'Atletas e esportistas',
+    subtitle: 'Futebol, lutas e corrida',
+    description: 'Para quem precisa desenvolver capacidades físicas exigidas pela sua modalidade e se preparar para treinos e competições.',
+    tag: 'Preparação esportiva',
+    image: '/images/redesign/audience-athlete.webp',
+  },
+  {
+    title: 'Adultos ativos',
+    subtitle: 'Saúde, força e composição corporal',
+    description: 'Para quem deseja ganhar força, melhorar o condicionamento ou retomar uma rotina regular de exercícios.',
+    tag: 'Aptidão física',
+    image: '/images/redesign/audience-active.webp',
+  },
+  {
+    title: 'Pós-reabilitação',
+    subtitle: 'Joelho, coluna, ombro e tornozelo',
+    description: 'Para quem recebeu liberação profissional após uma lesão e precisa retomar os exercícios de forma gradual.',
+    tag: 'Retorno ao treino',
+    image: '/images/redesign/audience-recovery.webp',
+  },
+  {
+    title: 'Alunos Wellhub Gold',
+    subtitle: 'Acesso pelo Wellhub',
+    description: 'Para beneficiários que desejam utilizar seu plano no CT. Consulte a elegibilidade e os horários disponíveis.',
+    tag: 'Benefício corporativo',
+    image: '/images/wellhub-gold-badge.svg',
+    isWellhub: true,
+  },
+];
 
+export function TargetAudience() {
   return (
-    <section className="py-24 lg:py-32 bg-white relative border-t border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
-          <div className="space-y-2 max-w-xl">
-            <span className="text-xs font-mono text-emerald-800 uppercase tracking-widest font-bold block">
-              PERFIS DE ATENDIMENTO
-            </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display uppercase font-bold text-slate-900 tracking-tight">
-              Para quem é o <span className="text-emerald-700">CT E Perform?</span>
-            </h2>
-          </div>
-          <p className="text-slate-600 max-w-md text-sm font-sans leading-relaxed">
+    <section id="publico" aria-labelledby="audience-heading" className="redesign-section pt-8 lg:pt-10">
+      <div className="redesign-container">
+        <div className="mb-8 grid gap-4 md:mb-10 md:grid-cols-2 md:items-center md:gap-10">
+          <h2 id="audience-heading" className="redesign-heading text-brand-ink">
+            Para quem é o <span className="text-emerald-800">CT E Perform?</span>
+          </h2>
+          <p className="redesign-intro max-w-lg md:border-l-2 md:border-lime-400 md:pl-6">
             Da preparação para competições à retomada da atividade física, atendemos pessoas em diferentes estágios de treinamento.
           </p>
         </div>
 
-        {/* Tabular Roster List (Escalação com Régua Técnica) */}
-        <div className="divide-y divide-slate-200 border-t border-b border-slate-200">
-          {audiences.map((item) => {
-            const IconComponent = item.icon;
-            return (
-              <div
-                key={item.num}
-                className="py-8 px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center hover:bg-slate-50 transition-colors group"
-              >
-                {/* Number & Icon */}
-                <div className="lg:col-span-1 flex items-center gap-3">
-                  <span className="text-2xl font-mono font-bold text-slate-500 group-hover:text-emerald-800 transition-colors">
-                    {item.num}
-                  </span>
-                  <div className="w-8 h-8 bg-brand-ink text-brand-signal flex items-center justify-center shrink-0">
-                    <IconComponent className="w-4 h-4" />
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {audiences.map(item => (
+            <article key={item.title} className="redesign-card flex flex-col overflow-hidden border border-lime-400/60 bg-white">
+              <div className="relative aspect-[2/1] overflow-hidden bg-brand-ink after:absolute after:inset-x-0 after:bottom-0 after:h-3 after:bg-white after:[clip-path:polygon(0_100%,100%_0,100%_100%)]">
+                {item.isWellhub ? (
+                  <div className="grid h-full place-items-center bg-[radial-gradient(ellipse_at_center,_#256b27,_#0a130f_75%)] p-5">
+                    <img src={item.image} alt="Selo de parceiro Wellhub Gold" width={240} height={60} className="h-auto max-w-full" loading="lazy" decoding="async" />
                   </div>
-                </div>
-
-                {/* Title & Tag */}
-                <div className="lg:col-span-4 space-y-1">
-                  <span className="text-[10px] font-mono font-bold text-emerald-800 uppercase tracking-wider block">
-                    {item.tag}
-                  </span>
-                  <h3 className="text-xl font-bold font-display uppercase text-slate-900 group-hover:text-emerald-800 transition-colors">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs font-mono text-slate-500">
-                    {item.subtitle}
-                  </p>
-                </div>
-
-                {/* Description */}
-                <div className="lg:col-span-5 text-sm text-slate-600 font-sans leading-relaxed">
-                  {item.description}
-                </div>
-
-                {/* Action CTA */}
-                <div className="lg:col-span-2 flex justify-start lg:justify-end">
-                  <a
-                    href={CLIENT_INFO.whatsappUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-xs font-mono font-bold text-slate-900 hover:text-emerald-800 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-600 py-2 min-h-[44px]"
-                  >
-                    <span>SABER MAIS</span>
-                    <ArrowRight className="w-4 h-4 text-emerald-700" />
-                  </a>
-                </div>
+                ) : (
+                  <img src={item.image} alt="" className="size-full object-cover" loading="lazy" decoding="async" />
+                )}
               </div>
-            );
-          })}
+              <div className="flex grow flex-col px-5 pb-4 pt-3">
+                <p className="mb-2 font-mono text-xs font-bold uppercase tracking-wide text-emerald-800">{item.tag}</p>
+                <h3 className="font-display text-xl font-black leading-tight">{item.title}</h3>
+                <p className="mt-2 text-sm font-medium text-brand-body">{item.subtitle}</p>
+                <p className="mb-3 mt-3 text-base leading-relaxed text-brand-body">{item.description}</p>
+                <a
+                  href={CLIENT_INFO.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Saber mais sobre atendimento para ${item.title.toLocaleLowerCase('pt-BR')}`}
+                  className="mt-auto inline-flex min-h-11 items-center gap-2 self-start rounded-sm font-mono text-sm font-bold uppercase text-brand-forest underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
+                >
+                  Saber mais <ArrowRight aria-hidden="true" className="size-4" />
+                </a>
+              </div>
+            </article>
+          ))}
         </div>
-
       </div>
     </section>
   );
-};
+}

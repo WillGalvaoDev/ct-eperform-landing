@@ -56,6 +56,9 @@ try {
       await section.scrollIntoViewIfNeeded();
       await section.locator('img').evaluateAll(images => Promise.all(images.map(img => img.decode().catch(() => undefined))));
       if (await section.locator('iframe').count()) {
+        // A tall contact section can leave the lazy map partly outside the viewport.
+        // Exercise the map itself before requiring its rendered controls and tiles.
+        await section.locator('iframe').scrollIntoViewIfNeeded();
         await page.frameLocator('iframe').getByText('Abrir no Maps', { exact: true }).waitFor({ timeout: 30_000 });
         const mapFrame = page.frames().find(frame => frame.url().includes('google.com/maps/embed'));
         if (!mapFrame) throw new Error('Google Maps frame did not load');
